@@ -106,7 +106,10 @@ def read_xlsx(path):
         width = max(len(r) for r in rows)
         types = [collections.Counter() for _ in range(width)]
         fmts = [collections.Counter() for _ in range(width)]
-        for r in ws.iter_rows():
+        h = guess_header(rows)
+        for i, r in enumerate(ws.iter_rows()):
+            if i <= h:   # banner and header rows are not data
+                continue
             for j, c in enumerate(r):
                 if c.value not in (None, ""):
                     types[j][c.data_type] += 1
