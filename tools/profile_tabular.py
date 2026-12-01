@@ -72,7 +72,7 @@ def profile_rows(rows, types=None, fmts=None):
             "char_issues": dict(issues),
             "data_types": dict(types[j]) if types else {}, "number_formats": dict(fmts[j]) if fmts else {},
         })
-    return {"header_row_guess": h + 1, "first_rows_raw": [[None if c is None else str(c)[:40] for c in r] for r in rows[:10]],
+    return {"header_row_guess": h + 1, "first_rows_raw": [["" if c is None else str(c)[:40] for c in r] for r in rows[:10]],
             "n_rows": len(body), "n_cols": len(header), "columns": cols}
 
 
