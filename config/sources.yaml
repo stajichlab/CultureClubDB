@@ -1,0 +1,12 @@
+# Source registry. `public: false` sources are built into a separate bundle
+# (internal/ on the HPCC, outside git) and are never written to site/data/public.
+# The toggle is a BUILD-time decision: nothing "hidden" is ever shipped to the browser.
+sources:
+  nrrl_fungi:      {label: "NRRL Fungi catalog",       kind: xlsx, public: true}
+  nrrl_prokaryote: {label: "NRRL Prokaryote catalog",  kind: xlsx, public: true}
+  nrrl_patent:     {label: "NRRL Patent deposit catalog", kind: xlsx, public: true}
+  NRRL_2014_internal:
+    label: "NRRL internal isolates DB export (2014-08-12)"
+    kind: csv
+    file: isolatesDB_nrrl_8-12-14.csv   # lives on the HPCC under ~/projects/NRRL/internal/, never committed
+    public: false

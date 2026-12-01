@@ -1,0 +1,12 @@
+# Internal / raw data never goes in this public repo
+raw/
+internal/
+site/data/internal/
+bench/
+*.xlsx
+!tests/fixtures/*.xlsx
+isolatesDB_nrrl_*.csv
+*.csv.gz
+.venv/
+__pycache__/
+.pytest_cache/
