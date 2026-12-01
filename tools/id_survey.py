@@ -36,6 +36,7 @@ def main():
     ap.add_argument("--internal")
     a = ap.parse_args()
     keys, codes = {}, collections.defaultdict(collections.Counter)
+    a_alias = {}  # (num,suffix) of legacy A-nnnn tokens inside cross-reference cells -> set of owning accession keys
     for name, path in (("fungi", a.fungi), ("prokaryote", a.prokaryote), ("patent", a.patent)):
         hdr, rows = read_xlsx(path)
         xref = next(i for i, h in enumerate(hdr) if h.startswith("cross reference"))
@@ -55,6 +56,9 @@ def main():
             ks.add((m["prefix"] or "", int(m["num"]), m["suffix"]))
             for tok in str(r[xref] or "").split("="):
                 t = tok.strip()
+                am = re.match(r"^(?:NRRL\s*)?A-?(\d+)([A-Z]?)$", t.upper())
+                if am:
+                    a_alias.setdefault((name, int(am[1]), am[2]), set()).add((m['prefix'] or '', int(m['num']), m['suffix']))
                 mm = re.match(r"^([A-Za-z][A-Za-z-]*?)[\s-]?\d", t)
                 codes[name][mm.group(1).upper() if mm else ("(blank)" if not t else "(other)")] += 1
         keys[name] = ks
@@ -72,6 +76,16 @@ def main():
                 ks.add((m["prefix"] or "", int(m["num"]), m["suffix"]))
         keys["internal2014"] = ks
         print(f"== internal2014: rows={len(ks)} prefixes={dict(pref)} unparsed={len(bad)} {bad[:8]}")
+    if "internal2014" in keys:
+        ia = {(n, s_) for p, n, s_ in keys["internal2014"] if p == "A"}
+        ib = {(n, s_) for p, n, s_ in keys["internal2014"] if p == ""}
+        for src in ("fungi", "prokaryote", "patent"):
+            al = {(n, s_) for (nm, n, s_) in a_alias if nm == src}
+            print(f"== internal A-keys found as A- alias tokens in {src} cross-reference: {len(ia & al)} of {len(ia)} (alias tokens in {src}: {len(al)})")
+        pubbare = {(n, s_) for p, n, s_ in keys["fungi"] if p == ""}
+        print(f"== internal bare keys that are bare fungi accessions: {len(ib & pubbare)} of {len(ib)}")
+        pubn = {(n, s_) for p, n, s_ in keys["fungi"]}
+        print(f"== internal A-keys whose number equals some fungi accession number (any prefix): {len(ia & pubn)} of {len(ia)}")
     names = list(keys)
     print("== overlaps (shared normalized accession keys)")
     for i, x in enumerate(names):
