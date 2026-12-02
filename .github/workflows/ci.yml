@@ -15,4 +15,4 @@ jobs:
         with:
           node-version: 24
       - run: uv run pytest -q
-      - run: node --test tests/js
+      - run: node --test "tests/js/*.test.mjs"
