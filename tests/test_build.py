@@ -91,3 +91,16 @@ def test_old_names_are_columns_and_lookups(tmp_path):
     assert ("mortierella glauca", "old", "NRRL:1235") in hits           # old name finds the strain
     assert ("mucor sp", "xref_name", "NRRL:1235") in hits
     assert ("absidia glauca", "current", "NRRL:1235") in hits
+
+
+def test_internal_flags_named(tmp_path):
+    import csv
+    p = tmp_path / "i.csv"
+    with open(p, "w", newline="") as fh:
+        csv.writer(fh).writerow(["777", "NRRL", "Absidia", "anomala", "", "", "TRUE", "1963-12-04", "x", "", "", "", "", "FALSE", "TRUE", "TRUE"])
+    from cultureclubdb.build import read_rows, INTERNAL
+    import yaml
+    cols = yaml.safe_load(open("schema/columns.yaml"))
+    d = next(read_rows(p, INTERNAL, cols))
+    assert d["extra"] == {"collection": "NRRL", "type_strain": True, "nrrl_catalog": False, "nrrl_dead": True, "nrrl_lyo": True}
+    assert d["type_strain"] == "YES"

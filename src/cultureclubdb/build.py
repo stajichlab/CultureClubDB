@@ -123,7 +123,7 @@ def read_rows(path, source, cols):
                 d["extra"] = {name: cell(r[j]) for j, name in {**spec["extra_text"], **spec["flags"]}.items() if j < len(r)}
                 for j, name in spec["flags"].items():
                     if j < len(r):
-                        d["extra"][name] = cell(r[j]).upper() == "TRUE"
+                        d["extra"][name] = cell(r[j]).upper() in ("TRUE", "T", "1", "YES")
                 if d["extra"].get("type_strain"):
                     d["type_strain"] = "YES"
                 d["row"] = i
