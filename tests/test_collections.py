@@ -73,7 +73,8 @@ def test_load_and_site_rows(tmp_path):
     (root / "czeum" / "collection.yaml").write_text((Path(__file__).parent.parent / "collections/czeum/collection.yaml").read_text())
     got = load_collections(root)
     assert [c["meta"]["id"] for c in got] == ["fgsc"]                # czeum has no csv yet: skipped, not an error
-    assert describe(root) == ["czeum: pending (waiting for data. The site sits behind a Cloudflare bot challenge (HTTP 403), so it cannot be scraped. Ask the curators for a strain-ID/species export, or add czeum.csv (columns strain_id,species) from a manual save.)", "fgsc: 3 rows"]
+    d = describe(root)
+    assert d[0].startswith("czeum: pending") and d[1] == "fgsc: 3 rows"
     out = site_rows(got[0], 5)
     assert out[1] == {"a": "FGSC:A188", "n": "nidulans", "g": 0, "s": [5], "gp": "Schizophyllum; Wild types", "ri": "109",
                       "x": [["Reporting genes", "riboA1;wA3"], ["Alt. stock no.", "M1085"]]}

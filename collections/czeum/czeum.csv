@@ -1,0 +1,1400 @@
+strain_id,record_id,name,genus,species,order,substrate,collector,country
+AF03,AF03,,,,,,,
+AF06,AF06,,,,Rhizophydiales,,Allen Meyer,Bolivia
+AF07,AF07,,,,,,,
+AF11,AF11,,,,Lobulomycetales,,Allen Meyer,Peru
+AF14,AF14,,,,,,,
+AF16,AF16,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,,,
+AF17,AF17,,,,Lobulomycetales,,Allen Meyer,Peru
+AF20,AF20,,,,Chytridiales,,Allen Meyer,Bolivia
+AF28,AF28,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,,,
+AF29,AF29,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,,,
+AF30,AF30,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,,,
+AMFP1412,AMFP1412,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,,,
+ARG013,ARG013,Rhizophydium,Rhizophydium,,Rhizophydiales,pollen,Peter M. Letcher & Carlos G. Vélez,Argentina
+ARG014,ARG014,Rhizophydium,Rhizophydium,,Rhizophydiales,pollen,Peter M. Letcher & Carlos G. Vélez,Argentina
+ARG016,ARG016,Rhizophydium,Rhizophydium,,Rhizophydiales,pollen,Peter M. Letcher & Carlos G. Vélez,Argentina
+ARG024,ARG024,Gorgonomyces haynaldii,Gorgonomyces,haynaldii,Rhizophydiales,pollen,Peter M. Letcher & Carlos G. Vélez,Argentina
+ARG029,ARG029,Gorgonomyces,Gorgonomyces,,Rhizophydiales,pollen,Peter M. Letcher & Carlos G. Vélez,Argentina
+ARG030,ARG030,Nowakowskiella,Nowakowskiella,,Cladochytriales,,Peter M. Letcher & Carlos G. Vélez,Argentina
+ARG035,ARG035,Rhizophydium,Rhizophydium,,Rhizophydiales,pollen,Peter M. Letcher & Carlos G. Vélez,Argentina
+ARG036,ARG036,Gorgonomyces haynaldii,Gorgonomyces,haynaldii,Rhizophydiales,pollen,Peter M. Letcher & Carlos G. Vélez,Argentina
+ARG037,ARG037,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,Peter M. Letcher & Carlos G. Vélez,Argentina
+ARG041,ARG041,Chytriomyces,Chytriomyces,,Chytridiales,pollen,Peter M. Letcher & Carlos G. Vélez,Argentina
+ARG048,ARG048,Urceomyces sphaerocarpum,Urceomyces,sphaerocarpum,Rhizophydiales,pollen,María E. Barrantes & Carlos G. Vélez,Argentina
+ARG051,ARG051,Rhizophydium,Rhizophydium,,Rhizophydiales,pollen,Peter M. Letcher & Carlos G. Vélez,Argentina
+ARG052,ARG052,Rhizophydium,Rhizophydium,,Rhizophydiales,pollen,Peter M. Letcher & Carlos G. Vélez,Argentina
+ARG055,ARG055,Rhizophydium,Rhizophydium,,Rhizophydiales,pollen,Peter M. Letcher & Carlos G. Vélez,Argentina
+ARG062,ARG062,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,Peter M. Letcher & Carlos G. Vélez,Argentina
+ARG063,ARG063,Betamyces americaemeridionalis,Betamyces,americaemeridionalis,Rhizophydiales,pollen,Carlos G. Vélez,Argentina
+ARG066,ARG066,Chytridium lagenaria,Chytridium,lagenaria,Chytridiales,pollen,Peter M. Letcher & Carlos G. Vélez,Argentina
+ARG068,ARG068,Globomyces pollinis-pini,Globomyces,pollinis-pini,Rhizophydiales,pollen,Carlos G. Vélez,Argentina
+ARG069,ARG069,Globomyces pollinis-pini,Globomyces,pollinis-pini,Rhizophydiales,pollen,Peter M. Letcher & Carlos G. Vélez,Argentina
+ARG071,ARG071,Protrudomyces lateralis,Protrudomyces,lateralis,Rhizophydiales,pollen,Carlos G. Vélez & María E. Barrantes,Argentina
+ARG074,ARG074,,,,,,Peter M. Letcher & Carlos G. Vélez,Argentina
+ARG085,ARG085,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,Peter M. Letcher & Carlos G. Vélez,Argentina
+ARG090,ARG090,Boothiomyces,Boothiomyces,,Rhizophydiales,,Peter M. Letcher & Carlos G. Vélez,Argentina
+ARG091,ARG091,Gorgonomyces haynaldii,Gorgonomyces,haynaldii,Rhizophydiales,,Peter M. Letcher & Carlos G. Vélez,Argentina
+ARG094,ARG094,Gaertneriomyces semiglobifer,Gaertneriomyces,semiglobifer,Spizellomycetales,pollen,Peter M. Letcher & Carlos G. Vélez,Argentina
+ARG095,ARG095,Odontochytrium milleri,Odontochytrium,milleri,Chytridiales,pollen,Carlos G. Vélez & Gabriela Mataloni,Argentina
+ARG096,ARG096,Boothiomyces,Boothiomyces,,Rhizophydiales,,Peter M. Letcher & Carlos G. Vélez,Argentina
+ARG099,ARG099,Boothiomyces,Boothiomyces,,Rhizophydiales,,Peter M. Letcher & Carlos G. Vélez,Argentina
+ARG102,ARG102,Boothiomyces,Boothiomyces,,Rhizophydiales,,Peter M. Letcher & Carlos G. Vélez,Argentina
+ARG104,ARG104,Gorgonomyces haynaldii,Gorgonomyces,haynaldii,Rhizophydiales,,Peter M. Letcher & Carlos G. Vélez,Argentina
+ARG106,ARG106,Uebelmesseromyces,Uebelmesseromyces,,Rhizophydiales,,Peter M. Letcher & Carlos G. Vélez,Argentina
+ARG107,ARG107,Gorgonomyces haynaldii,Gorgonomyces,haynaldii,Rhizophydiales,,Peter M. Letcher & Carlos G. Vélez,Argentina
+ARG110,ARG110,Alphamyces chaetifer,Alphamyces,chaetifer,Rhizophydiales,,Peter M. Letcher & Carlos G. Vélez,Argentina
+ARG112,ARG112,Phlyctochytrium bullatum,Phlyctochytrium,bullatum,Chytridiales,pollen,Peter M. Letcher & Carlos G. Vélez,Argentina
+ARG114,ARG114,Rhizophydium,Rhizophydium,,Rhizophydiales,,Peter M. Letcher & Carlos G. Vélez,Argentina
+ARG116,ARG116,Delfinachytrium mesopotamicum,Delfinachytrium,mesopotamicum,Chytridiales,pollen,Carlos G. Vélez & Sabina Schultz,Argentina
+ARG118,ARG118,,,,,,Peter M. Letcher & Carlos G. Vélez,Argentina
+ARG119,ARG119,Gorgonomyces haynaldii,Gorgonomyces,haynaldii,Rhizophydiales,,Peter M. Letcher & Carlos G. Vélez,Argentina
+ARG120,ARG120,Gorgonomyces haynaldii,Gorgonomyces,haynaldii,Rhizophydiales,,Peter M. Letcher & Carlos G. Vélez,Argentina
+ARG121,ARG121,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,Peter M. Letcher & Carlos G. Vélez,Argentina
+ARG122,ARG122,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,Peter M. Letcher & Carlos G. Vélez,Argentina
+ARG123,ARG123,Avachytrium platense,Avachytrium,platense,Chytridiales,pollen,Peter M. Letcher & Carlos G. Vélez,Argentina
+ARG124,ARG124,Rhizophydium,Rhizophydium,,Rhizophydiales,,Peter M. Letcher & Carlos G. Vélez,Argentina
+ARG125,ARG125,Gorgonomyces haynaldii,Gorgonomyces,haynaldii,Rhizophydiales,,Peter M. Letcher & Carlos G. Vélez,Argentina
+ARG126,ARG126,Gorgonomyces haynaldii,Gorgonomyces,haynaldii,Rhizophydiales,,Peter M. Letcher & Carlos G. Vélez,Argentina
+ARG129,ARG129,Urceomyces sphaerocarpum,Urceomyces,sphaerocarpum,Rhizophydiales,,Peter M. Letcher & Carlos G. Vélez,Argentina
+ARG130,ARG130,Rhizophydium,Rhizophydium,,Rhizophydiales,,Peter M. Letcher & Carlos G. Vélez,Argentina
+ARLET_A,ARLET_A,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Alytes obstetricans,Matthew Fisher,France
+ARLET_K,ARLET_K,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Alytes obstetricans,Matthew Fisher,France
+ARLET_13No1,ARLET_13No1,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Alytes obstetricans,Matthew Fisher,France
+ATCC10982,ATCC10982,Allomyces anomalus,Allomyces,anomalus,Blastocladiales,,,
+ATCC10983,ATCC10983,Allomyces arbusculus,Allomyces,arbusculus,Blastocladiales,,,
+Australia_3,Australia_3,Allomyces macrogynus,Allomyces,macrogynus,Blastocladiales,,,Australia
+Australia_CaA,Australia_CaA,Allomyces,Allomyces,,Blastocladiales,,,Australia
+BAF041,BAF041,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,,,Brazil
+BEA,BEA,Allomyces,Allomyces,,Blastocladiales,,,
+Bd-EK19-8,Bd-EK19-8,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Erik Kalinka,Panama
+Bd-EK33-1,Bd-EK33-1,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Erik Kalinka,Panama
+Bd-EK42-2,Bd-EK42-2,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Erik Kalinka,Panama
+Bd-EK42-3,Bd-EK42-3,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Erik Kalinka,Panama
+Bd-EK45-1,Bd-EK45-1,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Erik Kalinka,Panama
+Bd-EK48-2,Bd-EK48-2,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Erik Kalinka,Panama
+Bd-EK50-3,Bd-EK50-3,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Erik Kalinka,Panama
+Bd-EK52-1,Bd-EK52-1,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Erik Kalinka,Panama
+Bd-EK52-2,Bd-EK52-2,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Erik Kalinka,Panama
+Bd-Sb2-1,Bd-Sb2-1,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Erik Kalinka,Panama
+Belgian_Congo_1,Belgian_Congo_1,Allomyces arbusculus,Allomyces,arbusculus,Blastocladiales,,,Democratic Republic of the Congo
+BritEast_Africa_2,BritEast_Africa_2,Allomyces anomalus,Allomyces,anomalus,Blastocladiales,,,
+Burma_3_35,Burma_3_35,Allomyces macrogynus,Allomyces,macrogynus,Blastocladiales,,,Myanmar/Burma
+Burma_1_C,Burma_1_C,Allomyces arbusculus,Allomyces,arbusculus,Blastocladiales,,,Myanmar/Burma
+Burma_1_Db,Burma_1_Db,Allomyces arbusculus,Allomyces,arbusculus,Blastocladiales,,,Myanmar/Burma
+Burma_1_F,Burma_1_F,Allomyces arbusculus,Allomyces,arbusculus,Blastocladiales,,,Myanmar/Burma
+CBS104.36,CBS104.36,Allomyces arbusculus,Allomyces,arbusculus,Blastocladiales,,,
+CC410FG,CC410FG,Spizellomyces,Spizellomyces,,Spizellomycetales,pollen,,Australia
+CH67,CH67,Gaertneriomyces spectabilis,Gaertneriomyces,spectabilis,Spizellomycetales,crop soil,Shu-Fen Chen,Taiwan
+CJB4,CJB4,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,,Imani D. Russell,United States
+CJB7,CJB7,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,,Imani D. Russell,United States
+CJB5-2,CJB5-2,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,,Imani D. Russell,United States
+CJB_5,CJB_5,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Lithobates muscosa/sierrae,Jamie Voyles,United States
+CLFT026,CLFT026,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hypsioboas faber,C. Lambertini,Brazil
+CLFT035,CLFT035,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hypsiboas faber,Kelly R. Zamudio,Brazil
+CLFT036,CLFT036,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hypsiboas faber,D. Rodriguez,Brazil
+CLFT037,CLFT037,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hypsiboas faber,Kelly R. Zamudio,Brazil
+CLFT038,CLFT038,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Bokermannohyla hylax,T. S. Jenkinson,Brazil
+CLFT039,CLFT039,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Bokermannohyla hylax,T. S. Jenkinson,Brazil
+CLFT040,CLFT040,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Bokermannohyla hylax,L. F. Toledo,Brazil
+CLFT041,CLFT041,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Bokermannohyla hylax,D. Rodriguez,Brazil
+CLFT043,CLFT043,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Bokermannohyla hylax,T. S. Jenkinson,Brazil
+CLFT044,CLFT044,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hylodes cardosoi,C. M. Betancourt,Brazil
+CLFT045,CLFT045,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hylodes cardosoi,T. S. Jenkinson,Brazil
+CLFT046,CLFT046,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Bokermannohyla hylax,C. M. Betancourt,Brazil
+CLFT047,CLFT047,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Bokermannohyla hylax,C. M. Betancourt,Brazil
+CLFT048,CLFT048,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hylodes meridionalis,C. M. Betancourt,Brazil
+CLFT049,CLFT049,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hylodes meridionalis,T. S. Jenkinson,Brazil
+CLFT050,CLFT050,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hylodes meridionalis,C. M. Betancourt,Brazil
+CLFT051,CLFT051,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hylodes meridionalis,T. S. Jenkinson,Brazil
+CLFT052,CLFT052,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hylodes meridionalis,C. M. Betancourt,Brazil
+CLFT053,CLFT053,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hylodes meridionalis,Kelly R. Zamudio,Brazil
+CLFT054,CLFT054,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hylodes meridionalis,D. Rodriguez,Brazil
+CLFT055,CLFT055,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hylodes meridionalis,Timothy Y. James,Brazil
+CLFT056,CLFT056,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hylodes meridionalis,T. S. Jenkinson,Brazil
+CLFT057,CLFT057,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hylodes meridionalis,C. M. Betancourt,Brazil
+CLFT058,CLFT058,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hylodes meridionalis,T. S. Jenkinson,Brazil
+CLFT060,CLFT060,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hylodes meridionalis,T. S. Jenkinson,Brazil
+CLFT061,CLFT061,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hylodes meridionalis,C. M. Betancourt,Brazil
+CLFT062,CLFT062,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hylodes meridionalis,C. M. Betancourt,Brazil
+CLFT063,CLFT063,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hylodes meridionalis,C. M. Betancourt,Brazil
+CLFT064,CLFT064,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hylodes meridionalis,C. M. Betancourt,Brazil
+CLFT065,CLFT065,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hylodes japi,C. M. Betancourt,Brazil
+CLFT066,CLFT066,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hylodes japi,Joyce E. Longcore,Brazil
+CLFT067,CLFT067,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hylodes japi,C. M. Betancourt,Brazil
+CLFT068,CLFT068,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hylodes japi,C. M. Betancourt,Brazil
+CLFT070,CLFT070,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hylodes japi,Joyce E. Longcore,Brazil
+CLFT071,CLFT071,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hylodes japi,C. M. Betancourt,Brazil
+CLFT073,CLFT073,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Aplastodiscus sp.,C. M. Betancourt,Brazil
+CLFT074,CLFT074,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,unidentified Anura sp.,C. M. Betancourt,Brazil
+CLFT075,CLFT075,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,unidentified Anura sp.,Timothy Y. James,Brazil
+CLFT076,CLFT076,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Bokermannohyla sp.,C. M. Betancourt,Brazil
+CLFT077,CLFT077,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Bokermannohyla sp.,C. M. Betancourt,Brazil
+CLFT078,CLFT078,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Bokermannohyla sp.,Timothy Y. James,Brazil
+CLFT079,CLFT079,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Bokermannohyla sp.,Timothy Y. James,Brazil
+CLFT080,CLFT080,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Bokermannohyla sp.,C. M. Betancourt,Brazil
+CLFT081,CLFT081,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,unidentified Anura sp.,C. M. Betancourt,Brazil
+CLFT082,CLFT082,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Bokermannohyla sp.,C. M. Betancourt,Brazil
+CLFT083,CLFT083,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Scinax hayii,C. M. Betancourt,Brazil
+CLFT084,CLFT084,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Bokermannohyla sp.,C. M. Betancourt,Brazil
+CLFT085,CLFT085,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,unidentified Anura sp.,C. M. Betancourt,Brazil
+CLFT086,CLFT086,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,unidentified Anura sp.,C. M. Betancourt,Brazil
+CLFT087,CLFT087,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Scinax hayii,C. M. Betancourt,Brazil
+CLFT088,CLFT088,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Scinax hayii,C. M. Betancourt & T. S. Jenkinson,Brazil
+CLFT095,CLFT095,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Aplastodiscus sp.,T. S. Jenkinson,Brazil
+CLFT096,CLFT096,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Aplastodiscus sp.,C. Lambertini,Brazil
+CLFT097,CLFT097,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Aplastodiscus sp.,A. V. Aguilar,Brazil
+CLFT098,CLFT098,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Aplastodiscus sp.,C. Lambertini,Brazil
+CLFT099,CLFT099,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Aplastodiscus sp.,T. S. Jenkinson,Brazil
+CLFT101,CLFT101,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Aplastodiscus sp.,A. V. Aguilar & T. S. Jenkinson,Brazil
+CLFT102,CLFT102,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Bokermannohyla sp.,T. S. Jenkinson,Brazil
+CLFT103,CLFT103,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Bokermannohyla sp.,A. V. Aguilar,Brazil
+CLFT104,CLFT104,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Bokermannohyla sp.,A. V. Aguilar,Brazil
+CLFT105,CLFT105,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Bokermannohyla sp.,T. S. Jenkinson,Brazil
+CLFT108,CLFT108,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Bokermannohyla sp.,T. S. Jenkinson,Brazil
+CLFT110,CLFT110,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Bokermannohyla sp.,A. V. Aguilar,Brazil
+CLFT113,CLFT113,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Bokermannohyla sp.,T. S. Jenkinson,Brazil
+CLFT114,CLFT114,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Bokermannohyla sp.,A. V. Aguilar,Brazil
+CLFT115,CLFT115,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Bokermannohyla sp.,A. V. Aguilar,Brazil
+CLFT116,CLFT116,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Bokermannohyla sp.,T. S. Jenkinson,Brazil
+CLFT117,CLFT117,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Bokermannohyla sp.,C. Lambertini,Brazil
+CLFT119,CLFT119,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Bokermannohyla sp.,A. V. Aguilar,Brazil
+CLFT123,CLFT123,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Bokermannohyla sp.,C. Lambertini,Brazil
+CLFT124,CLFT124,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Bokermannohyla sp.,A. V. Aguilar,Brazil
+CLFT126,CLFT126,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Phyllomedusa sp.,A. V. Aguilar,Brazil
+CLFT127,CLFT127,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Dendropsophus minutus,Timothy Y. James,Brazil
+CLFT129,CLFT129,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Aplastodiscus sp.,Timothy Y. James,Brazil
+CLFT130,CLFT130,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Scinax fuscovarius,A. V. Aguilar,Brazil
+CLFT131,CLFT131,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Lithobates catesbeianus,T. S. Jenkinson,Brazil
+CLFT133,CLFT133,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Phyllomedusa sp.,A. V. Aguilar,Brazil
+CLFT134,CLFT134,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Phyllomedusa sp.,T. S. Jenkinson,Brazil
+CLFT135,CLFT135,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Scinax fuscovarius,Kelly R. Zamudio,Brazil
+CLFT137,CLFT137,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hylodes cardosoi,T. S. Jenkinson,Brazil
+CLFT138,CLFT138,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hylodes cardosoi,C. Lambertini,Brazil
+CLFT139,CLFT139,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hylodes cardosoi,T. S. Jenkinson,Brazil
+CLFT141,CLFT141,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hylodes cardosoi,L. F. Moreno de Lima,Brazil
+CLFT142,CLFT142,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Crossodactylus schmidti,Paula P. Morao,Brazil
+CLFT143,CLFT143,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hylodes cardosoi,T. S. Jenkinson,Brazil
+CLFT144,CLFT144,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hylodes cardosoi,T. S. Jenkinson,Brazil
+CLFT148,CLFT148,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hylodes cardosoi,T. S. Jenkinson,Brazil
+CLFT149,CLFT149,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hylodes cardosoi,T. S. Jenkinson,Brazil
+CLFT150,CLFT150,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hylodes cardosoi,Paula P. Morao,Brazil
+CLFT151,CLFT151,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hylodes cardosoi,Paula P. Morao,Brazil
+CLFT152,CLFT152,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Crossodactylus schmidti,T. S. Jenkinson,Brazil
+CLFT153,CLFT153,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hylodes cardosoi,T. S. Jenkinson,Brazil
+CLFT156,CLFT156,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,,,
+CLFT157,CLFT157,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,,,
+CLFT159,CLFT159,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,,,
+CLFT163,CLFT163,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,,,
+CLFT167,CLFT167,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,,T. S. Jenkinson,Brazil
+CLFT169,CLFT169,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,,,Brazil
+CLFT184,CLFT184,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,,,Brazil
+CLFT188,CLFT188,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,,,Brazil
+CLFT191,CLFT191,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,,,Brazil
+CLFT024-2,CLFT024-2,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hylodes cardosoi,L. F. Toledo & C. A. Viera,Brazil
+Cali8 meiospore2,Cali8 meiospore2,Allomyces arbusculus,Allomyces,arbusculus,,,,United States
+Cali8 wild,Cali8 wild,Allomyces arbusculus,Allomyces,arbusculus,,,,United States
+California_01,California_01,Allomyces javanicus,Allomyces,javanicus,Blastocladiales,,,United States
+California_06,California_06,Allomyces anomalus,Allomyces,anomalus,Blastocladiales,,,United States
+California_07,California_07,Allomyces arbusculus,Allomyces,arbusculus,Blastocladiales,,,United States
+California_08,California_08,Allomyces arbusculus,Allomyces,arbusculus,Blastocladiales,,,United States
+California_12,California_12,Allomyces javanicus,Allomyces,javanicus,Blastocladiales,,,United States
+Cameroon_1,Cameroon_1,Allomyces anomalus,Allomyces,anomalus,Blastocladiales,,,Cameroon
+Campana_13,Campana_13,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Colostethus panamansis,Jamie Voyles,Panama
+Campana_24,Campana_24,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Colostethus panamansis,Jamie Voyles,Panama
+Costa_Rica_18,Costa_Rica_18,Allomyces arbusculus,Allomyces,arbusculus,Blastocladiales,,,Costa Rica
+Costa_Rica_57A,Costa_Rica_57A,Allomyces arbusculus,Allomyces,arbusculus,Blastocladiales,,,Costa Rica
+Cuba_S_07,Cuba_S_07,Allomyces javanicus,Allomyces,javanicus,Blastocladiales,,,Cuba
+Cuba_S_20,Cuba_S_20,Allomyces arbusculus,Allomyces,arbusculus,Blastocladiales,,,Cuba
+Cuba_S_22,Cuba_S_22,Allomyces javanicus,Allomyces,javanicus,Blastocladiales,,,Cuba
+Cuba_S_28,Cuba_S_28,Allomyces arbusculus,Allomyces,arbusculus,Blastocladiales,,,Cuba
+Cuba_S_44,Cuba_S_44,Allomyces arbusculus,Allomyces,arbusculus,Blastocladiales,,,Cuba
+Cuba_S_47,Cuba_S_47,Allomyces arbusculus,Allomyces,arbusculus,Blastocladiales,,,Cuba
+Denmark_1,Denmark_1,Allomyces arbusculus,Allomyces,arbusculus,Blastocladiales,,,Denmark
+E-S1,E-S1,Allomyces arbusculus,Allomyces,arbusculus,Blastocladiales,,,
+EinfBR211A41,EinfBR211A41,Spizellomyces punctatus,Spizellomyces,punctatus,,Entrosphora infrequens,,
+EinfIN21543,EinfIN21543,Spizellomyces punctatus,Spizellomyces,punctatus,,Entrosphora infrequens,,
+El_Salvador_1,El_Salvador_1,Allomyces arbusculus,Allomyces,arbusculus,Blastocladiales,,,El Salvador
+FGSC054,FGSC054,Allomyces arbusculus,Allomyces,arbusculus,Blastocladiales,,,
+FGSC059,FGSC059,Allomyces arbusculus,Allomyces,arbusculus,Blastocladiales,,,
+FGSC060,FGSC060,Allomyces arbusculus,Allomyces,arbusculus,Blastocladiales,,,
+FGSC065,FGSC065,Allomyces arbusculus,Allomyces,arbusculus,Blastocladiales,,,
+FGSC071,FGSC071,Allomyces arbusculus,Allomyces,arbusculus,Blastocladiales,,,
+FGSC077,FGSC077,Allomyces macrogynus,Allomyces,macrogynus,Blastocladiales,,,
+FGSC113,FGSC113,Allomyces,Allomyces,,,,,
+FGSC121,FGSC121,Allomyces macrogynus,Allomyces,macrogynus,Blastocladiales,,,
+FGSC150,FGSC150,Allomyces,Allomyces,,,,,
+FGSC203,FGSC203,Allomyces macrogynus,Allomyces,macrogynus,Blastocladiales,,,
+FGSC204,FGSC204,Allomyces macrogynus,Allomyces,macrogynus,Blastocladiales,,,
+FGSC208,FGSC208,Allomyces macrogynus,Allomyces,macrogynus,Blastocladiales,,,
+FGSC211,FGSC211,Allomyces macrogynus,Allomyces,macrogynus,Blastocladiales,,,
+FGSC216,FGSC216,Allomyces macrogynus,Allomyces,macrogynus,Blastocladiales,,,
+FGSC219,FGSC219,Allomyces arbusculus,Allomyces,arbusculus,Blastocladiales,,,
+FGSC224,FGSC224,Allomyces macrogynus,Allomyces,macrogynus,Blastocladiales,,,
+FGSC233,FGSC233,Allomyces macrogynus,Allomyces,macrogynus,Blastocladiales,,,
+FGSC235,FGSC235,Allomyces macrogynus,Allomyces,macrogynus,Blastocladiales,,,
+FGSC249,FGSC249,Allomyces macrogynus,Allomyces,macrogynus,Blastocladiales,,,
+FGSC250,FGSC250,Allomyces macrogynus,Allomyces,macrogynus,Blastocladiales,,,
+FGSC256,FGSC256,Allomyces macrogynus,Allomyces,macrogynus,Blastocladiales,,,
+FMB_3,FMB_3,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Lithobates sphenocephalus,Jamie Voyles,United States
+Fi_C2,Fi_C2,Allomyces arbusculus,Allomyces,arbusculus,Blastocladiales,,,
+Fiji_F1,Fiji_F1,Allomyces arbusculus,Allomyces,arbusculus,Blastocladiales,,,Fiji
+Fla_2,Fla_2,Allomyces,Allomyces,,Blastocladiales,,,
+Florida_F1,Florida_F1,Allomyces arbusculus,Allomyces,arbusculus,Blastocladiales,,,United States
+Florida_F2,Florida_F2,Allomyces arbusculus,Allomyces,arbusculus,Blastocladiales,,,United States
+FmosCA12726,FmosCA12726,Spizellomyces punctatus,Spizellomyces,punctatus,,Funneliformis mosseae,,
+GHJ CCIBt 4391,GHJ CCIBt 4391,Cladochytrium,Cladochytrium,,Cladochytriales,,Gustavo Henrique Jeronimo,
+GHJ CCIBt 4427,GHJ CCIBt 4427,Cladochytrium replicatum,Cladochytrium,replicatum,Cladochytriales,,Gustavo Henrique Jeronimo,
+GHJ CCIBt 4692,GHJ CCIBt 4692,Cladochytrium,Cladochytrium,,Cladochytriales,,Gustavo Henrique Jeronimo,
+GHJ CCIBt 4013-1,GHJ CCIBt 4013-1,Cladochytrium tenue,Cladochytrium,tenue,Cladochytriales,water and soil,Gustavo Henrique Jeronimo,Brazil
+GHJA11,GHJA11,Boothiomyces,Boothiomyces,,Rhizophydiales,,,
+HBBd1,HBBd1,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Cryptobranchus alleganiensis,Rebecca Hardman & Louise Rollins-Smith,United States
+IA042,IA042,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Alytes obstetricans,Trent Garner,Spain
+IDR-729,IDR-729,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Lithobates catesbeianus,Imani D. Russell,United States
+IDR-771,IDR-771,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Pseudacris regilla,Imani D. Russell,United States
+IDR-824,IDR-824,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Pseudacris regilla,Imani D. Russell,United States
+IDR-884,IDR-884,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Pseudacris regilla,Imani D. Russell,United States
+IDR-911,IDR-911,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Pseudacris regilla,Imani D. Russell,United States
+IDR-928,IDR-928,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Pseudacris regilla,Imani D. Russell,United States
+IDR-980,IDR-980,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Pseudacris regilla,Imani D. Russell,United States
+IDR-983,IDR-983,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Pseudacris regilla,Imani D. Russell,United States
+IDR-1003,IDR-1003,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Pseudacris regilla,Imani D. Russell,United States
+IDR-1096,IDR-1096,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Lithobates catesbeianus,Imani D. Russell,United States
+IDR-1097,IDR-1097,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Lithobates catesbeianus,Imani D. Russell,United States
+IDR-1190,IDR-1190,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Pseudacris regilla,Imani D. Russell,United States
+IDR-1207,IDR-1207,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Pseudacris regilla,Imani D. Russell,United States
+IDR-1224,IDR-1224,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Pseudacris regilla,Imani D. Russell,United States
+IDR-1225,IDR-1225,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Pseudacris regilla,Imani D. Russell,United States
+IDR-1500,IDR-1500,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Rana muscosa,Imani D. Russell,United States
+IDR-1502,IDR-1502,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Rana muscosa,Imani D. Russell,United States
+IDR-1508,IDR-1508,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Rana muscosa,Imani D. Russell,United States
+Illinois_2,Illinois_2,Allomyces arbusculus,Allomyces,arbusculus,Blastocladiales,,,United States
+India_3,India_3,Allomyces moniliformis,Allomyces,moniliformis,Blastocladiales,,,India
+India_4,India_4,Allomyces javanicus,Allomyces,javanicus,Blastocladiales,,,India
+India_B2,India_B2,Allomyces javanicus,Allomyces,javanicus,Blastocladiales,,,India
+JA01,JA01,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,Jonathan Antonetti,United States
+JA03,JA03,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,Jonathan Antonetti,United States
+JA04,JA04,Rhizoclosmatium globosum,Rhizoclosmatium,globosum,Chytridiales,chitin,Jonathan Antonetti,United States
+JA05,JA05,Rhizoclosmatium globosum,Rhizoclosmatium,globosum,Chytridiales,chitin,Jonathan Antonetti,United States
+JA07,JA07,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,Jonathan Antonetti,United States
+JA08,JA08,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,snake skin,Jonathan Antonetti,United States
+JA09,JA09,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,Jonathan Antonetti,United States
+JA10,JA10,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,cellulose,Jonathan Antonetti,United States
+JA11,JA11,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,keratin,Jonathan Antonetti,United States
+JA12,JA12,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,Jonathan Antonetti,United States
+JA14,JA14,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,cellulose,Jonathan Antonetti,United States
+JA19,JA19,Rhizoclosmatium globosum,Rhizoclosmatium,globosum,Chytridiales,pollen,Jonathan Antonetti,United States
+JA22,JA22,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,Jonathan Antonetti,United States
+JA23,JA23,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,cellulose,Jonathan Antonetti,United States
+JA24,JA24,Boothiomyces,Boothiomyces,,Rhizophydiales,pollen,Jonathan Antonetti,United States
+JA26,JA26,Kappamyces,Kappamyces,,Rhizophydiales,pollen,Stephen L. Stephenson,Brazil
+JA27,JA27,Rhizophydium,Rhizophydium,,Rhizophydiales,pollen,Stephen L. Stephenson,Brazil
+JA28,JA28,Pseudorhizidium,Pseudorhizidium,,Chytridiales,pollen,Stephen L. Stephenson,Brazil
+JA30,JA30,Entophlyctis,Entophlyctis,,Chytridiales,keratin,Stephen L. Stephenson,Brazil
+JA31,JA31,Boothiomyces,Boothiomyces,,Rhizophydiales,pollen,Jonathan Antonetti,United States
+JA32,JA32,Boothiomyces,Boothiomyces,,Rhizophydiales,pollen,Jonathan Antonetti,United States
+JA33,JA33,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,Jonathan Antonetti,United States
+JA34,JA34,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,Jonathan Antonetti,United States
+JA37,JA37,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,keratin,Jonathan Antonetti,United States
+JA38,JA38,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,keratin,Jonathan Antonetti,United States
+JA43,JA43,Kappamyces,Kappamyces,,Rhizophydiales,cellulose,Stephen L. Stephenson,Brazil
+JA44,JA44,Rhizophydium,Rhizophydium,,Rhizophydiales,pollen,Stephen L. Stephenson,Brazil
+JA45,JA45,Terramyces,Terramyces,,Rhizophydiales,cellulose,Stephen L. Stephenson,Brazil
+JA48,JA48,,,,Spizellomycetales,cellulose,Stephen L. Stephenson,Laos
+JA50,JA50,Gaertneriomyces semiglobifer,Gaertneriomyces,semiglobifer,Spizellomycetales,pollen,,
+JA51,JA51,,,,,pollen,Jonathan Antonetti,Laos
+JA54,JA54,,,,,pollen,Stephen L. Stephenson,Laos
+JA56,JA56,Kappamyces,Kappamyces,,Rhizophydiales,pollen,Jonathan Antonetti,United States
+JA60,JA60,,,,,pollen,Jonathan Antonetti,United States
+JA67,JA67,Kappamyces,Kappamyces,,Rhizophydiales,pollen,,
+JA71,JA71,Rhizoclosmatium globosum,Rhizoclosmatium,globosum,Chytridiales,cellulose,Jonathan Antonetti,United States
+JA72,JA72,Rhizoclosmatium,Rhizoclosmatium,,Chytridiales,cellulose,Jonathan Antonetti,United States
+JA73,JA73,Rhizoclosmatium,Rhizoclosmatium,,Chytridiales,chitin,Jonathan Antonetti,United States
+JA74,JA74,Rhizoclosmatium globosum,Rhizoclosmatium,globosum,Chytridiales,chitin,Jonathan Antonetti,United States
+JEL0005,JEL0005,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,,Joyce E. Longcore,United States
+JEL0006,JEL0006,Rhizoclosmatium globosum,Rhizoclosmatium,globosum,Chytridiales,chitin,Joyce E. Longcore,United States
+JEL0022,JEL0022,Nowakowskiella,Nowakowskiella,,Cladochytriales,soil,Joyce E. Longcore,United States
+JEL0024,JEL0024,Catenochytridium,Catenochytridium,,Cladochytriales,cellophane,Joyce E. Longcore,United States
+JEL0027,JEL0027,Endochytrium,Endochytrium,,Cladochytriales,Eriocaulon,Joyce E. Longcore,United States
+JEL0029,JEL0029,Siphonaria,Siphonaria,,Chytridiales,exuviae,Joyce E. Longcore,United States
+JEL0030,JEL0030,Podochytrium dentatum,Podochytrium,dentatum,Chytridiales,chitin,,United States
+JEL0036,JEL0036,Nephrochytrium aurantium,Nephrochytrium,aurantium,Cladochytriales,Sparganium,Joyce E. Longcore,United States
+JEL0043,JEL0043,Chytriomyces,Chytriomyces,,Chytridiales,chitin,Joyce E. Longcore,United States
+JEL0046,JEL0046,Nowakowskiella elegans,Nowakowskiella,elegans,Cladochytriales,,Joyce E. Longcore,United States
+JEL0047,JEL0047,Phlyctochytrium planicorne,Phlyctochytrium,planicorne,Chytridiales,Oedogonium,Joyce E. Longcore,United States
+JEL0048,JEL0048,Physocladia,Physocladia,,Chytridiales,Sphagnum,Joyce E. Longcore,United States
+JEL0049,JEL0049,Endochytrium,Endochytrium,,Cladochytriales,Typha,Joyce E. Longcore,United States
+JEL0050,JEL0050,Dogmamyces elongatus,Dogmamyces,elongatus,Cladochytriales,onion skin,Joyce E. Longcore,United States
+JEL0055,JEL0055,Boothiomyces sphaerotheca,Boothiomyces,sphaerotheca,Rhizophydiales,,Donald J. S. Barr,
+JEL0058,JEL0058,Cladochytrium,Cladochytrium,,Cladochytriales,Eriocaulon,Joyce E. Longcore,United States
+JEL0059,JEL0059,Fayochytriomyces spinosus,Fayochytriomyces,spinosus,Chytridiales,onion skin,Joyce E. Longcore,United States
+JEL0063,JEL0063,Chytriomyces,Chytriomyces,,Chytridiales,chitin,Joyce E. Longcore,United States
+JEL0065,JEL0065,Siphonaria,Siphonaria,,Chytridiales,exuviae,Joyce E. Longcore,United States
+JEL0070,JEL0070,Endochytrium,Endochytrium,,Cladochytriales,Eriocaulon,Joyce E. Longcore,United States
+JEL0072,JEL0072,,,,Cladochytriales,Oedogonium,Marilyn R. N. Mollicone,United States
+JEL0075,JEL0075,Endochytrium,Endochytrium,,Cladochytriales,Eriocaulon,B. Neubauer,United States
+JEL0078,JEL0078,Nowakowskiella,Nowakowskiella,,Cladochytriales,cellophane,Katherine Webber,United States
+JEL0080,JEL0080,Phlyctorhiza endogena,Phlyctorhiza,endogena,Chytridiales,exuviae,Jerry R. Longcore,United States
+JEL0085,JEL0085,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,snake skin,Linda Kam,United States
+JEL0091,JEL0091,Chytriomyces,Chytriomyces,,Chytridiales,chitin,B. Neubauer,United States
+JEL0093,JEL0093,Arkaya lepida,Arkaya,lepida,Polychytriales,snake skin,Linda Kam,United States
+JEL0095,JEL0095,Thoreauomyces humboldtii,Thoreauomyces,humboldtii,Spizellomycetales,pollen,Joyce E. Longcore,United States
+JEL0102,JEL0102,Siphonaria petersenii,Siphonaria,petersenii,Chytridiales,exuviae,Joyce E. Longcore,United States
+JEL0109,JEL0109,Polychytrium aggregatum,Polychytrium,aggregatum,Polychytriales,chitin,Joyce E. Longcore,United States
+JEL0112,JEL0112,Entophlyctis,Entophlyctis,,Chytridiales,Utricularia,Joyce E. Longcore,United States
+JEL0117,JEL0117,Rhizoclosmatium,Rhizoclosmatium,,Chytridiales,chitin,Joyce E. Longcore,United States
+JEL0119,JEL0119,Gaertneriomyces,Gaertneriomyces,,Spizellomycetales,pollen,Katherine Webber,United States
+JEL0120,JEL0120,Entophlyctis luteolus,Entophlyctis,luteolus,Chytridiales,onion skin,Joyce E. Longcore,United States
+JEL0121,JEL0121,Kochiomyces,Kochiomyces,,Spizellomycetales,pollen,Dan Manter,United States
+JEL0128,JEL0128,Rhizoclosmatium umbonatum var. sphaericum,Rhizoclosmatium,umbonatum var. sphaericum,Chytridiales,onion skin,Joyce E. Longcore,United States
+JEL0129,JEL0129,Entophlyctis luteolus,Entophlyctis,luteolus,Chytridiales,onion skin,Joyce E. Longcore,United States
+JEL0132,JEL0132,Gallinipes,Gallinipes,,Spizellomycetales,pollen,Dan Manter,United States
+JEL0136,JEL0136,Rhizophydium brooksianum,Rhizophydium,brooksianum,Rhizophydiales,pollen,Joyce E. Longcore,United States
+JEL0137,JEL0137,Physocladia obscura,Physocladia,obscura,Chytridiales,chitin,Joyce E. Longcore,United States
+JEL0138,JEL0138,Rhizophydium,Rhizophydium,,Rhizophydiales,pollen,Jerry R. Longcore,United States
+JEL0141,JEL0141,Kochiomyces dichotomus,Kochiomyces,dichotomus,Spizellomycetales,pollen,Joyce E. Longcore,United States
+JEL0142,JEL0142,Homolaphlyctis polyrhiza,Homolaphlyctis,polyrhiza,Rhizophydiales,onion skin,Joyce E. Longcore,United States
+JEL0144,JEL0144,Cladochytrium,Cladochytrium,,Cladochytriales,cellophane,Joyce E. Longcore,United States
+JEL0145,JEL0145,Catenochytridium,Catenochytridium,,Cladochytriales,onion skin,Joyce E. Longcore,United States
+JEL0148,JEL0148,Gallinipes danensis,Gallinipes,danensis,Spizellomycetales,,Franz Lang,
+JEL0151,JEL0151,Gorgonomyces haynaldii,Gorgonomyces,haynaldii,Rhizophydiales,Lyngbya,Joyce E. Longcore,United States
+JEL0153,JEL0153,Cladochytrium,Cladochytrium,,Cladochytriales,onion skin,K. Gibbs,United States
+JEL0154,JEL0154,Nowakowskiella,Nowakowskiella,,Cladochytriales,cellophane,Joyce E. Longcore,United States
+JEL0174,JEL0174,Entophlyctis,Entophlyctis,,Chytridiales,heat-treated Rhizoclonium,Marilyn R. N. Mollicone,United States
+JEL0176,JEL0176,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,snake skin,Marilyn R. N. Mollicone,United States
+JEL0178,JEL0178,Lobulomyces angularis,Lobulomyces,angularis,Lobulomycetales,cellophane,Marilyn R. N. Mollicone,United States
+JEL0182,JEL0182,Obelidium,Obelidium,,Chytridiales,chitin,Marilyn R. N. Mollicone,United States
+JEL0183,JEL0183,Gonapodya,Gonapodya,,Monoblepharidales,duckweed,Joyce E. Longcore,United States
+JEL0186,JEL0186,Asterophlyctis michiganensis,Asterophlyctis,michiganensis,Chytridiales,chitin,Marilyn R. N. Mollicone,United States
+JEL0187,JEL0187,,,,Chytridiales,onion skin,Marilyn R. N. Mollicone,United States
+JEL0191,JEL0191,Septochytrium variabile,Septochytrium,variabile,Cladochytriales,Eriocaulon,Joyce E. Longcore,Canada
+JEL0194,JEL0194,Catenaria anguillulae,Catenaria,anguillulae,Blastocladiales,,Mel Fuller,United States
+JEL0197,JEL0197,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Blue poison dart frog (Dendrobates tinctorius),D.K. Nickel & A. Pessier,United States
+JEL0198,JEL0198,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Black and Green Poison Dart Frog (Dendrobates auratus),Joyce E. Longcore,United States
+JEL0199,JEL0199,,,,Spizellomycetales,,Nancy Nickerson,Canada
+JEL0203,JEL0203,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Tomato frog (Dyscophus spp.) skin,Joyce E. Longcore,United States
+JEL0205,JEL0205,Sonoraphlyctis ranzonii,Sonoraphlyctis,ranzonii,Rhizophlyctidales,Pushaw water & kimwipe agar,Catherine A. Lozupone,United States
+JEL0206,JEL0206,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,White's Tree Frog (Litoria caerulea),Joyce E. Longcore,United States
+JEL0210,JEL0210,Spizellomyces,Spizellomyces,,Spizellomycetales,pollen,Joyce E. Longcore,Puerto Rico
+JEL0213,JEL0213,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Rana muscosa,G. Fellers,United States
+JEL0214,JEL0214,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Rana muscosa,G. Fellers,United States
+JEL0216,JEL0216,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Rana muscosa,G. Fellers,United States
+JEL0217,JEL0217,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Rana muscosa,G. Fellers,United States
+JEL0221,JEL0221,Pseudorhizidium endosporangiatum,Pseudorhizidium,endosporangiatum,Chytridiales,soil,Joyce E. Longcore,United States
+JEL0222,JEL0222,Rhizophydium globosum,Rhizophydium,globosum,Rhizophydiales,pollen,Joyce E. Longcore,United States
+JEL0223,JEL0223,Operculomyces laminatus,Operculomyces,laminatus,Rhizophydiales,snake skin,Joyce E. Longcore,United States
+JEL0225,JEL0225,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Xenopus tropicalis,Joyce E. Longcore,
+JEL0226,JEL0226,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Leopard frog (Lithobates / Rana spp.),Tom Jones,United States
+JEL0227,JEL0227,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Leopard frog (Lithobates / Rana spp.),Tom Jones,United States
+JEL0228,JEL0228,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Leopard frog (Lithobates / Rana spp.),Tom Jones,United States
+JEL0229,JEL0229,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hyla arenicolor,Mike Sredl,United States
+JEL0230,JEL0230,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Rana yavapaiensis,Mike Sredl,United States
+JEL0231,JEL0231,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Rana yavapaiensis,Mike Sredl,United States
+JEL0232,JEL0232,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Rana yavapaiensis,Mike Sredl,United States
+JEL0233,JEL0233,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Rana yavapaiensis,Mike Sredl,United States
+JEL0234,JEL0234,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Rana yavapaiensis,Mike Sredl,United States
+JEL0235,JEL0235,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Rana yavapaiensis,Mike Sredl,United States
+JEL0236,JEL0236,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Rana yavapaiensis,Mike Sredl,United States
+JEL0237,JEL0237,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Rana yavapaiensis,Mike Sredl,United States
+JEL0238,JEL0238,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Rana yavapaiensis,Mike Sredl,United States
+JEL0240,JEL0240,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Xenopus tropicalis,Ben Stubbs,
+JEL0242,JEL0242,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Xenopus tropicalis,Ben Stubbs,
+JEL0243,JEL0243,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Xenopus tropicalis,Ben Stubbs,
+JEL0244,JEL0244,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Xenopus tropicalis,Ben Stubbs,
+JEL0245,JEL0245,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Xenopus tropicalis,Ben Stubbs,
+JEL0246,JEL0246,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Xenopus tropicalis,Ben Stubbs,
+JEL0247,JEL0247,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Xenopus tropicalis,Ben Stubbs,
+JEL0248,JEL0248,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Xenopus tropicalis,Ben Stubbs,
+JEL0250,JEL0250,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Xenopus tropicalis,Ben Stubbs,
+JEL0251,JEL0251,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Xenopus tropicalis,Ben Stubbs,
+JEL0252,JEL0252,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Xenopus tropicalis,Ben Stubbs,
+JEL0253,JEL0253,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Limnodynastes dumerilii,Lee Berger,Australia
+JEL0254,JEL0254,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Lithobates pipiens,Joyce E. Longcore,United States
+JEL0255,JEL0255,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Lithobates pipiens,Joyce E. Longcore,United States
+JEL0256,JEL0256,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Lithobates pipiens,Joyce E. Longcore,United States
+JEL0257,JEL0257,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Lithobates clamitans,Joyce E. Longcore,United States
+JEL0258,JEL0258,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Lithobates sylvaticus,Joyce E. Longcore,United States
+JEL0261,JEL0261,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Rana catesbeiana,Martin Oullet,Canada
+JEL0262,JEL0262,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Rana catesbeiana,Martin Oullet,Canada
+JEL0264,JEL0264,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Rana catesbeiana,Martin Oullet,Canada
+JEL0266,JEL0266,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Rana catesbeiana,Martin Oullet,Canada
+JEL0267,JEL0267,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Rana catesbeiana,Martin Oullet,Canada
+JEL0269,JEL0269,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Rana catesbeiana,Martin Oullet,Canada
+JEL0270,JEL0270,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Rana catesbeiana,G. Fellers,United States
+JEL0271,JEL0271,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Rana catesbeiana,G. Fellers,United States
+JEL0272,JEL0272,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Rana catesbeiana,G. Fellers,United States
+JEL0273,JEL0273,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Bufo boreas,Mark Jones,United States
+JEL0274,JEL0274,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Bufo boreas,Mark Jones,United States
+JEL0275,JEL0275,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Bufo boreas,Mark Jones,United States
+JEL0276,JEL0276,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Bufo boreas,Mark Jones,United States
+JEL0277,JEL0277,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Ambystoma tigrinum,Elizabeth Davidson,United States
+JEL0279,JEL0279,,,,Chytridiales,onion skin,Joyce E. Longcore,United States
+JEL0281,JEL0281,Terramyces subangulosum,Terramyces,subangulosum,Rhizophydiales,pollen,Joyce E. Longcore,United States
+JEL0283,JEL0283,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Rana pipiens,Joyce E. Longcore,United States
+JEL0284,JEL0284,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Rana pipiens,Elizabeth Davidson,United States
+JEL0285,JEL0285,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Lithobates palustris,Jerry R. Longcore,United States
+JEL0286,JEL0286,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Rana clamitans,Jerry R. Longcore,United States
+JEL0288,JEL0288,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Rana pipiens,Jerry R. Longcore,United States
+JEL0291,JEL0291,Globomyces pollinis-pini,Globomyces,pollinis-pini,Rhizophydiales,pollen,Joyce E. Longcore,United States
+JEL0292,JEL0292,Rhizophydium,Rhizophydium,,Rhizophydiales,pollen,Joyce E. Longcore,United States
+JEL0293,JEL0293,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Blue poison dart frog (Dendrobates tinctorius),Joyce E. Longcore,United States
+JEL0295,JEL0295,Endochytrium,Endochytrium,,Cladochytriales,Eriocaulon,Joyce E. Longcore,United States
+JEL0297,JEL0297,Rhizophlyctis,Rhizophlyctis,,Rhizophlyctidales,pollen,Joyce E. Longcore,United States
+JEL0306,JEL0306,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Rana clamitans,Joyce E. Longcore,United States
+JEL0307,JEL0307,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Smooth sided toad,Joyce E. Longcore,United States
+JEL0308,JEL0308,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Pristimantis caryophyllaceus,Peter Murphy,Panama
+JEL0310,JEL0310,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Smilisca phaeota,Peter Murphy,Panama
+JEL0312,JEL0312,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Smilisca sila,Peter Murphy,Panama
+JEL0313,JEL0313,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Smilisca sila,Peter Murphy,Panama
+JEL0318,JEL0318,Rhizophlyctis rosea,Rhizophlyctis,rosea,Rhizophlyctidales,soil,Joyce E. Longcore,United States
+JEL0319,JEL0319,,,,Cladochytriales,grass,Joyce E. Longcore,United States
+JEL0322,JEL0322,Catenochytridium,Catenochytridium,,Cladochytriales,Oedogonium,Joyce E. Longcore,United States
+JEL0331,JEL0331,Diplophlyctis,Diplophlyctis,,Cladochytriales,onion skin,Joyce E. Longcore,United States
+JEL0333,JEL0333,Gallinipes pseudodichotomus,Gallinipes,pseudodichotomus,Spizellomycetales,pollen,Joyce E. Longcore,United States
+JEL0334,JEL0334,,,,Leptomitales,pollen,Joyce E. Longcore,United States
+JEL0339,JEL0339,Catenaria,Catenaria,,Blastocladiales,pollen,Joyce E. Longcore,United States
+JEL0341,JEL0341,,,,Chytridiales,pollen,Joyce E. Longcore,United States
+JEL0345,JEL0345,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,Jeff Piotrowski,United States
+JEL0347,JEL0347,Rhizoclosmatium,Rhizoclosmatium,,Chytridiales,chitin,Joyce E. Longcore,United States
+JEL0348,JEL0348,Boothiomyces,Boothiomyces,,Rhizophydiales,pollen,Joyce E. Longcore,United States
+JEL0350,JEL0350,Brevicalcar kilaueaense,Brevicalcar,kilaueaense,Spizellomycetales,pollen,Stephen L. Stephenson,Australia
+JEL0353,JEL0353,Dendrochytridium crassum,Dendrochytridium,crassum,Chytridiales,pollen,Stephen L. Stephenson,Australia
+JEL0356,JEL0356,Kappamyces,Kappamyces,,Rhizophydiales,soil,Joyce E. Longcore,United States
+JEL0357,JEL0357,Brevicalcar,Brevicalcar,,Spizellomycetales,,Stephen L. Stephenson,Australia
+JEL0359,JEL0359,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,"Green Frog (Lithobates, Rana clamitans)",Joyce E. Longcore,United States
+JEL0360,JEL0360,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Rana catesbeiana,Joyce E. Longcore,United States
+JEL0361,JEL0361,Brevicalcar,Brevicalcar,,Spizellomycetales,,Stephen L. Stephenson,Australia
+JEL0363,JEL0363,Blastocladiella,Blastocladiella,,Blastocladiales,pollen,,United States
+JEL0364,JEL0364,Dinochytrium kinnereticum,Dinochytrium,kinnereticum,Chytridiales,Peridinium,,Israel
+JEL0369,JEL0369,Clydaea vesicula,Clydaea,vesicula,Lobulomycetales,pollen,Joyce E. Longcore,United States
+JEL0371,JEL0371,Kochiomyces dichotomus,Kochiomyces,dichotomus,Spizellomycetales,pollen,Joyce E. Longcore,United States
+JEL0374,JEL0374,Lobulomyces poculatus,Lobulomyces,poculatus,Lobulomycetales,pollen,Stephen L. Stephenson,New Zealand
+JEL0376,JEL0376,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,pollen,Stephen L. Stephenson,New Zealand
+JEL0379,JEL0379,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,pollen,Stephen L. Stephenson,New Zealand
+JEL0381,JEL0381,Nowakowskiella,Nowakowskiella,,Cladochytriales,algae,Joyce E. Longcore,United States
+JEL0386,JEL0386,Allochytridium aureum,Allochytridium,aureum,Cladochytriales,Nitella,Joyce E. Longcore,United States
+JEL0387,JEL0387,Catenochytridium,Catenochytridium,,Cladochytriales,Nitella,Joyce E. Longcore,United States
+JEL0388,JEL0388,Phlyctochytrium planicorne,Phlyctochytrium,planicorne,Chytridiales,Oedogonium,Joyce E. Longcore,United States
+JEL0389,JEL0389,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,pollen,,New Zealand
+JEL0393,JEL0393,Terramyces,Terramyces,,Rhizophydiales,pollen,,New Zealand
+JEL0395,JEL0395,Terramyces,Terramyces,,Rhizophydiales,pollen,,New Zealand
+JEL0401,JEL0401,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,,,New Zealand
+JEL0402,JEL0402,Endochytrium ramosum,Endochytrium,ramosum,Cladochytriales,Cladophora,Joyce E. Longcore,United States
+JEL0404,JEL0404,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Rana catesbeiana,Jerry R. Longcore,United States
+JEL0405,JEL0405,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,cellophane,Joyce E. Longcore,United States
+JEL0407,JEL0407,Nowakowskiella,Nowakowskiella,,Cladochytriales,cellophane,Joyce E. Longcore,United States
+JEL0408,JEL0408,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,frog,Jamie Voyles,Panama
+JEL0410,JEL0410,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Pristimantis muscosus,Joyce E. Longcore,Panama
+JEL0412,JEL0412,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Sachatamia ilex,Joyce E. Longcore,Panama
+JEL0413,JEL0413,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hyloscirtus palmeri,Joyce E. Longcore,Panama
+JEL0414,JEL0414,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Strabomantis bufoniformis,Joyce E. Longcore,Panama
+JEL0415,JEL0415,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Craugastor noblei,Joyce E. Longcore,Panama
+JEL0416,JEL0416,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Silverstoneia nubicola,Joyce E. Longcore,Panama
+JEL0417,JEL0417,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hyalinobatrachium colymbiphylum,Joyce E. Longcore,Panama
+JEL0418,JEL0418,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Silverstoneia flotator,Joyce E. Longcore,Panama
+JEL0419,JEL0419,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Craugastor talamancae,Joyce E. Longcore,Panama
+JEL0420,JEL0420,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Pristimantis muscosus,Joyce E. Longcore,Panama
+JEL0421,JEL0421,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Atelopus zeteki,Joyce E. Longcore,Panama
+JEL0422,JEL0422,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Sachatamia albomaculata,Joyce E. Longcore,Panama
+JEL0423,JEL0423,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Agalychnis lemur,Joyce E. Longcore,Panama
+JEL0424,JEL0424,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Cochranella euknemos,Joyce E. Longcore,Panama
+JEL0425,JEL0425,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Rhaebo haematiticus,Joyce E. Longcore,Panama
+JEL0426,JEL0426,Nowakowskiella,Nowakowskiella,,Cladochytriales,,Joyce E. Longcore,United States
+JEL0428,JEL0428,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Rana catesbeiana,Barbara Han,Venezuela
+JEL0429,JEL0429,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Rana catesbeiana,Barbara Han,Venezuela
+JEL0430,JEL0430,Gallinipes pseudodichotomus,Gallinipes,pseudodichotomus,Spizellomycetales,pollen,Joyce E. Longcore,United States
+JEL0431,JEL0431,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Amietia fuscigula,Che Weldon,South Africa
+JEL0433,JEL0433,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Xenopus laevis,Che Weldon,South Africa
+JEL0434,JEL0434,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Xenopus laevis,Che Weldon,South Africa
+JEL0435,JEL0435,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Amietia fuscigula,Che Weldon,South Africa
+JEL0437,JEL0437,,,,,onion skin,,New Zealand
+JEL0440,JEL0440,Blastocladiella,Blastocladiella,,Blastocladiales,,Allen Meyer,United States
+JEL0441,JEL0441,Apodachlyella,Apodachlyella,,Leptomitales,,Joyce E. Longcore,United States
+JEL0442,JEL0442,Plerogone,Plerogone,,,,Joyce E. Longcore,United States
+JEL0476,JEL0476,Clydaea vesicula,Clydaea,vesicula,Lobulomycetales,,Peter M. Letcher,
+JEL0477,JEL0477,Cladochytrium,Cladochytrium,,Cladochytriales,,Marilyn R. N. Mollicone,United States
+JEL0479,JEL0479,Cladochytrium,Cladochytrium,,Cladochytriales,,Marilyn R. N. Mollicone,United States
+JEL0481,JEL0481,Chytriomyces appendiculatus,Chytriomyces,appendiculatus,Chytridiales,,Marilyn R. N. Mollicone,United States
+JEL0484,JEL0484,Catenochytridium,Catenochytridium,,Cladochytriales,,Marcia Siebenmann,United States
+JEL0488,JEL0488,Monoblepharis polymorpha,Monoblepharis,polymorpha,Monoblepharidales,,Marilyn R. N. Mollicone,United States
+JEL0510,JEL0510,Neokarlingia chitinophila,Neokarlingia,chitinophila,Polychytriales,chitin,D. Rabern Simmons,United States
+JEL0511,JEL0511,Lobulomyces poculatus,Lobulomyces,poculatus,Lobulomycetales,pollen,Joyce E. Longcore,United States
+JEL0513,JEL0513,Physocladia obscura,Physocladia,obscura,Chytridiales,,Joyce E. Longcore,United States
+JEL0516,JEL0516,Rhizoclosmatium umbonatum var. sphaericum,Rhizoclosmatium,umbonatum var. sphaericum,Chytridiales,chitin,Joyce E. Longcore,United States
+JEL0517,JEL0517,Synchytrium microbalum,Synchytrium,microbalum,Synchytriales,pollen,Joyce E. Longcore,United States
+JEL0518,JEL0518,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,pollen,Joyce E. Longcore,United States
+JEL0521,JEL0521,Cladochytrium,Cladochytrium,,Cladochytriales,pollen,Joyce E. Longcore,United States
+JEL0522,JEL0522,Lobulomyces angularis,Lobulomyces,angularis,Lobulomycetales,pollen,Beth Tipton,United States
+JEL0524,JEL0524,Wheelerophlyctis interior,Wheelerophlyctis,interior,Chytridiales,chitin,Joyce E. Longcore,United States
+JEL0525,JEL0525,Rhizophydium,Rhizophydium,,Rhizophydiales,pollen,Joyce E. Longcore,United States
+JEL0532,JEL0532,Rhizophlyctis rosea,Rhizophlyctis,rosea,Rhizophlyctidales,soil,Joyce E. Longcore,United States
+JEL0533,JEL0533,,,,Spizellomycetales,pollen,Joyce E. Longcore,United States
+JEL0534,JEL0534,Powellomyces hirtus,Powellomyces,hirtus,Spizellomycetales,pollen,Joyce E. Longcore,United States
+JEL0537,JEL0537,,,,Spizellomycetales,pollen,Joyce E. Longcore,United States
+JEL0538,JEL0538,Fimicolochytrium alabamae,Fimicolochytrium,alabamae,Spizellomycetales,pollen,Joyce E. Longcore,United States
+JEL0540,JEL0540,Powellomyces hirtus,Powellomyces,hirtus,Spizellomycetales,pollen,Joyce E. Longcore,United States
+JEL0541,JEL0541,Thoreauomyces humboldtii,Thoreauomyces,humboldtii,Spizellomycetales,pollen,D. Rabern Simmons,United States
+JEL0542,JEL0542,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,pollen,D. Rabern Simmons,United States
+JEL0543,JEL0543,Geranomyces tanneri,Geranomyces,tanneri,Spizellomycetales,pollen,Joyce E. Longcore,United States
+JEL0546,JEL0546,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,Joyce E. Longcore,United States
+JEL0547,JEL0547,Rhizophydium,Rhizophydium,,Rhizophydiales,pollen,Joyce E. Longcore,United States
+JEL0548,JEL0548,,,,Chytridiales,,Joyce E. Longcore,United States
+JEL0549,JEL0549,Alogomyces tanneri,Alogomyces,tanneri,Lobulomycetales,pollen,Joyce E. Longcore,United States
+JEL0550,JEL0550,Gaertneriomyces semiglobifer,Gaertneriomyces,semiglobifer,Spizellomycetales,pollen,Joyce E. Longcore,United States
+JEL0553,JEL0553,Gaertneriomyces semiglobifer,Gaertneriomyces,semiglobifer,Spizellomycetales,pollen,D. Rabern Simmons,United States
+JEL0554,JEL0554,Triparticalcar arcticum,Triparticalcar,arcticum,Spizellomycetales,pollen,Joyce E. Longcore,United States
+JEL0555,JEL0555,Triparticalcar arcticum,Triparticalcar,arcticum,Spizellomycetales,pollen,Joyce E. Longcore,United States
+JEL0556,JEL0556,Chytriomyces appendiculatus,Chytriomyces,appendiculatus,Chytridiales,chitin,Joyce E. Longcore,United States
+JEL0557,JEL0557,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,pollen,Joyce E. Longcore,United States
+JEL0558,JEL0558,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,pollen,D. Rabern Simmons,United States
+JEL0559,JEL0559,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,pollen,Joyce E. Longcore,United States
+JEL0560,JEL0560,Triparticalcar arcticum,Triparticalcar,arcticum,Spizellomycetales,pollen,Joyce E. Longcore,United States
+JEL0563,JEL0563,Geranomyces michiganensis,Geranomyces,michiganensis,Spizellomycetales,washed pollen,Joyce E. Longcore,United States
+JEL0564,JEL0564,Rhizophlyctis rosea,Rhizophlyctis,rosea,Rhizophlyctidales,onion skin,D. Rabern Simmons,United States
+JEL0565,JEL0565,Geranomyces michiganensis,Geranomyces,michiganensis,Spizellomycetales,pollen,Joyce E. Longcore,United States
+JEL0566,JEL0566,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,pollen,Joyce E. Longcore,United States
+JEL0567,JEL0567,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,pollen,Joyce E. Longcore,United States
+JEL0568,JEL0568,Kochiomyces dichotomus,Kochiomyces,dichotomus,Spizellomycetales,washed pollen,Joyce E. Longcore,United States
+JEL0569,JEL0569,Fimicolochytrium jonesii,Fimicolochytrium,jonesii,Spizellomycetales,pollen,Joyce E. Longcore,United States
+JEL0574,JEL0574,Endochytrium,Endochytrium,,Cladochytriales,Eriocaulon,Joyce E. Longcore,United States
+JEL0575,JEL0575,Catenophlyctis,Catenophlyctis,,Blastocladiales,pollen,Joyce E. Longcore,United States
+JEL0578,JEL0578,Protrudomyces,Protrudomyces,,Rhizophydiales,pollen,D. Rabern Simmons,United States
+JEL0579,JEL0579,Rhizophydium,Rhizophydium,,Rhizophydiales,pollen,Joyce E. Longcore,United States
+JEL0580,JEL0580,Rhizophydium,Rhizophydium,,Rhizophydiales,,Joyce E. Longcore,United States
+JEL0583,JEL0583,Gallinipes pseudodichotomus,Gallinipes,pseudodichotomus,Spizellomycetales,pollen,Joyce E. Longcore,United States
+JEL0585,JEL0585,Rozella,Rozella,,,Rhizoclosmatium,Joyce E. Longcore,United States
+JEL0587,JEL0587,Fimicolochytrium jonesii,Fimicolochytrium,jonesii,Spizellomycetales,pollen,Joyce E. Longcore,United States
+JEL0588,JEL0588,Fimicolochytrium alabamae,Fimicolochytrium,alabamae,Spizellomycetales,pollen,Joyce E. Longcore,United States
+JEL0590,JEL0590,Nephrochytrium,Nephrochytrium,,Cladochytriales,onion skin,Joyce E. Longcore,United States
+JEL0591,JEL0591,Catenochytridium,Catenochytridium,,Cladochytriales,onion skin,Joyce E. Longcore,United States
+JEL0592,JEL0592,Cladochytrium,Cladochytrium,,Cladochytriales,onion skin,Joyce E. Longcore,United States
+JEL0596,JEL0596,Cylindrochytridium johnstonii,Cylindrochytridium,johnstonii,Cladochytriales,onion skin,Joyce E. Longcore,United States
+JEL0599,JEL0599,Cladochytrium,Cladochytrium,,Cladochytriales,onion skin,D. Rabern Simmons,United States
+JEL0600,JEL0600,Zopfochytrium polystomum,Zopfochytrium,polystomum,Chytridiales,washed pollen,D. Rabern Simmons,United States
+JEL0602,JEL0602,Phlyctidium mycetophagum,Phlyctidium,mycetophagum,,soil,D. Rabern Simmons,United States
+JEL0604,JEL0604,Hyphochytrium,Hyphochytrium,,Hyphochytriales,pollen,Joyce E. Longcore,United States
+JEL0613,JEL0613,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,pollen,D. Rabern Simmons,United States
+JEL0614,JEL0614,Kappamyces,Kappamyces,,Rhizophydiales,pollen,D. Rabern Simmons,United States
+JEL0615,JEL0615,Powellomyces hirtus,Powellomyces,hirtus,Spizellomycetales,pollen,D. Rabern Simmons,United States
+JEL0617,JEL0617,,,,Spizellomycetales,,Joyce E. Longcore,United States
+JEL0618,JEL0618,Gallinipes,Gallinipes,,Spizellomycetales,,Joyce E. Longcore,United States
+JEL0620,JEL0620,Triparticalcar arcticum,Triparticalcar,arcticum,Spizellomycetales,pollen,Joyce E. Longcore,United States
+JEL0622,JEL0622,Hyphochytrium,Hyphochytrium,,Hyphochytriales,pollen,Joyce E. Longcore,United States
+JEL0623,JEL0623,Gaertneriomyces semiglobifer,Gaertneriomyces,semiglobifer,Spizellomycetales,Entomophaga,Ann Hayek,United States
+JEL0624,JEL0624,Gallinipes pseudodichotomus,Gallinipes,pseudodichotomus,Spizellomycetales,pollen,D. Rabern Simmons,United States
+JEL0625,JEL0625,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,frog,Joyce E. Longcore,United States
+JEL0626,JEL0626,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Lithobates catesbeianus,Tara Chesnutt,United States
+JEL0627,JEL0627,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Lithobates catesbeianus,Jerry R. Longcore,United States
+JEL0628,JEL0628,Triparticalcar arcticum,Triparticalcar,arcticum,Spizellomycetales,pollen,David Vallejo,United States
+JEL0629,JEL0629,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Lithobates catesbeianus,Jerry R. Longcore,United States
+JEL0630,JEL0630,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Lithobates catesbeianus,Tara Chesnutt,United States
+JEL0632,JEL0632,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,onion skin,David Vallejo,United States
+JEL0636,JEL0636,Septochytrium,Septochytrium,,Cladochytriales,onion skin,David Vallejo,United States
+JEL0640,JEL0640,,,,Spizellomycetales,pollen,Joyce E. Longcore,United States
+JEL0642,JEL0642,Triparticalcar,Triparticalcar,,Spizellomycetales,pollen,Joyce E. Longcore,
+JEL0643,JEL0643,Triparticalcar,Triparticalcar,,Spizellomycetales,pollen,Joyce E. Longcore,United States
+JEL0644,JEL0644,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Lithobates catesbeianus,James Bettaso,United States
+JEL0645,JEL0645,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Lithobates catesbeianus,James Bettaso,United States
+JEL0647,JEL0647,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Pseudacris regilla,G. Fellers,United States
+JEL0649,JEL0649,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hylodes ornatus,Felipe Toledo,Brazil
+JEL0650,JEL0650,Brevicalcar,Brevicalcar,,Spizellomycetales,pollen,Joyce E. Longcore,United States
+JEL0655,JEL0655,Gaertneriomyces,Gaertneriomyces,,Spizellomycetales,pollen,Joyce E. Longcore,United States
+JEL0656,JEL0656,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Pseudacris regilla,G. Fellers,United States
+JEL0657,JEL0657,Gaertneriomyces,Gaertneriomyces,,Spizellomycetales,pollen,Joyce E. Longcore,United States
+JEL0660,JEL0660,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Rana pipiens,Jonathan Scott,United States
+JEL0661,JEL0661,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Lithobates catesbeianus,Timothy Y. James,United States
+JEL0662,JEL0662,Gaertneriomyces,Gaertneriomyces,,Spizellomycetales,pollen,Joyce E. Longcore,United States
+JEL0663,JEL0663,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,,Lisa M. Schloegel,Brazil
+JEL0664,JEL0664,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,,Lisa M. Schloegel,Brazil
+JEL0665,JEL0665,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,,Lisa M. Schloegel,Brazil
+JEL0666,JEL0666,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Lithobates catesbeianus,Lisa M. Schloegel,Brazil
+JEL0667,JEL0667,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Lithobates catesbeianus,Lisa M. Schloegel,Brazil
+JEL0668,JEL0668,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Lithobates catesbeianus,Lisa M. Schloegel,Brazil
+JEL0669,JEL0669,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Lithobates catesbeianus,Lisa M. Schloegel,United States
+JEL0670,JEL0670,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Lithobates catesbeianus,Lisa M. Schloegel,United States
+JEL0671,JEL0671,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Lithobates catesbeianus,Lisa M. Schloegel,United States
+JEL0672,JEL0672,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Lithobates catesbeianus,Lisa M. Schloegel,United States
+JEL0673,JEL0673,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Lithobates catesbeianus,Lisa M. Schloegel & Victoria Vasquez,United States
+JEL0674,JEL0674,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Lithobates catesbeianus,Lisa M. Schloegel & Victoria Vasquez,United States
+JEL0676,JEL0676,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,pollen,Jerry R. Longcore,United States
+JEL0677,JEL0677,Cladochytrium,Cladochytrium,,Cladochytriales,alfalfa meal,W. Wallace Martin,United States
+JEL0678,JEL0678,Triparticalcar,Triparticalcar,,Spizellomycetales,pollen,D. Rabern Simmons,United States
+JEL0679,JEL0679,Triparticalcar,Triparticalcar,,Spizellomycetales,pollen,D. Rabern Simmons,United States
+JEL0680,JEL0680,Kappamyces,Kappamyces,,Rhizophydiales,pollen,D. Rabern Simmons,United States
+JEL0681,JEL0681,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,tadpole,Felipe Toledo,Brazil
+JEL0683,JEL0683,Triparticalcar,Triparticalcar,,Spizellomycetales,pollen,D. Rabern Simmons,United States
+JEL0684,JEL0684,Triparticalcar,Triparticalcar,,Spizellomycetales,pollen,D. Rabern Simmons,United States
+JEL0686,JEL0686,Rhizidiomyces,Rhizidiomyces,,Hyphochytriales,pollen,D. Rabern Simmons,United States
+JEL0687,JEL0687,Triparticalcar,Triparticalcar,,Spizellomycetales,pollen,D. Rabern Simmons,United States
+JEL0688,JEL0688,Triparticalcar,Triparticalcar,,Spizellomycetales,pollen,D. Rabern Simmons,United States
+JEL0690,JEL0690,Fimicolochytrium,Fimicolochytrium,,Spizellomycetales,pollen,D. Rabern Simmons,United States
+JEL0691,JEL0691,Fimicolochytrium,Fimicolochytrium,,Spizellomycetales,pollen,D. Rabern Simmons,United States
+JEL0692,JEL0692,Cladochytrium,Cladochytrium,,Cladochytriales,duckweed,Joyce E. Longcore,United States
+JEL0693,JEL0693,Gaertneriomyces,Gaertneriomyces,,Spizellomycetales,pollen,Joyce E. Longcore,United States
+JEL0694,JEL0694,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,pollen,Joyce E. Longcore,United States
+JEL0695,JEL0695,Paranamyces uniporus,Paranamyces,uniporus,Rhizophydiales,blond baby hair,Joyce E. Longcore,United States
+JEL0698,JEL0698,Gaertneriomyces,Gaertneriomyces,,Spizellomycetales,pollen,Joyce E. Longcore,United States
+JEL0699,JEL0699,Gaertneriomyces,Gaertneriomyces,,Spizellomycetales,pollen,Joyce E. Longcore,United States
+JEL0703,JEL0703,Blastocladiella,Blastocladiella,,Blastocladiales,snake skin,Joyce E. Longcore,United States
+JEL0704,JEL0704,Cladochytrium,Cladochytrium,,Cladochytriales,onion skin,Joyce E. Longcore,United States
+JEL0705,JEL0705,Harpochytrium,Harpochytrium,,Monoblepharidales,onion skin,Joyce E. Longcore,United States
+JEL0706,JEL0706,Gaertneriomyces,Gaertneriomyces,,Spizellomycetales,pollen,D. Rabern Simmons,United States
+JEL0707,JEL0707,Gaertneriomyces,Gaertneriomyces,,Spizellomycetales,pollen,D. Rabern Simmons,United States
+JEL0708,JEL0708,Gaertneriomyces,Gaertneriomyces,,Spizellomycetales,pollen,D. Rabern Simmons,United States
+JEL0710,JEL0710,Fayochytriomyces spinosus,Fayochytriomyces,spinosus,Chytridiales,onion skin,Joyce E. Longcore,United States
+JEL0711,JEL0711,Blastocladiella,Blastocladiella,,Blastocladiales,snake skin,Joyce E. Longcore,United States
+JEL0713,JEL0713,Nowakowskiella,Nowakowskiella,,Cladochytriales,onion skin,Joyce E. Longcore,United States
+JEL0714,JEL0714,Cladochytrium replicatum,Cladochytrium,replicatum,Cladochytriales,onion skin,Joyce E. Longcore,United States
+JEL0716,JEL0716,Endochytrium,Endochytrium,,Cladochytriales,onion skin,Joyce E. Longcore,United States
+JEL0719,JEL0719,Triparticalcar,Triparticalcar,,Spizellomycetales,pollen,D. Rabern Simmons,United States
+JEL0720,JEL0720,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Lithobates catesbeianus,Jerry R. Longcore & T. S. Jenkinson,United States
+JEL0721,JEL0721,Spizellomyces,Spizellomyces,,Spizellomycetales,pollen,D. Rabern Simmons,United States
+JEL0722,JEL0722,Spizellomyces,Spizellomyces,,Spizellomycetales,pollen,D. Rabern Simmons,United States
+JEL0727,JEL0727,Lobulomyces,Lobulomyces,,Lobulomycetales,pollen,D. Rabern Simmons,United States
+JEL0728,JEL0728,Terramyces,Terramyces,,Rhizophydiales,onion skin,Joyce E. Longcore,United States
+JEL0729,JEL0729,Irineochytrium annulatum,Irineochytrium,annulatum,Chytridiales,pollen,D. Rabern Simmons,United States
+JEL0730,JEL0730,Blastocladiella,Blastocladiella,,Blastocladiales,pollen,D. Rabern Simmons,United States
+JEL0731,JEL0731,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Oophaga pumilio,Joyce E. Longcore,Costa Rica
+JEL0732,JEL0732,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Craugastor bransfordii,Joyce E. Longcore,Costa Rica
+JEL0733,JEL0733,Fimicolochytrium,Fimicolochytrium,,Spizellomycetales,pollen,D. Rabern Simmons,United States
+JEL0734,JEL0734,Gaertneriomyces,Gaertneriomyces,,Spizellomycetales,pollen,D. Rabern Simmons,United States
+JEL0735,JEL0735,Blastocladiella,Blastocladiella,,Blastocladiales,pollen,D. Rabern Simmons,United States
+JEL0736,JEL0736,Bulbosomyces maxikinetosomus,Bulbosomyces,maxikinetosomus,Spizellomycetales,pollen,D. Rabern Simmons,United States
+JEL0737,JEL0737,Kappamyces,Kappamyces,,Rhizophydiales,pollen,D. Rabern Simmons,United States
+JEL0738,JEL0738,Gaertneriomyces,Gaertneriomyces,,Spizellomycetales,pollen,D. Rabern Simmons,United States
+JEL0740,JEL0740,Triparticalcar,Triparticalcar,,Spizellomycetales,pollen,D. Rabern Simmons,United States
+JEL0741,JEL0741,Fimicolochytrium,Fimicolochytrium,,Spizellomycetales,pollen,D. Rabern Simmons,United States
+JEL0742,JEL0742,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,,Felipe Toledo,Brazil
+JEL0744,JEL0744,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Lithobates catesbeianus,Finn Hamilton,Canada
+JEL0745,JEL0745,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Lithobates catesbeianus,Jonah Piovia-Scott,United States
+JEL0746,JEL0746,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Rana cascadae,Jonah Piovia-Scott,United States
+JEL0747,JEL0747,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Rana cascadae,Jonah Piovia-Scott,United States
+JEL0748,JEL0748,Catenaria,Catenaria,,Blastocladiales,pollen,Joyce E. Longcore,United States
+JEL0754,JEL0754,Phlyctochytrium bullatum,Phlyctochytrium,bullatum,Chytridiales,Hydrodictyon,Joyce E. Longcore,United States
+JEL0758,JEL0758,Nowakowskiella,Nowakowskiella,,Cladochytriales,aquatic grass,Joyce E. Longcore,United States
+JEL0760,JEL0760,Cladochytrium,Cladochytrium,,Cladochytriales,cranberry leaf,Joyce E. Longcore,United States
+JEL0762,JEL0762,Telasphaerula gracilis,Telasphaerula,gracilis,Monoblepharidales,Chara,Joyce E. Longcore,United States
+JEL0763,JEL0763,Endochytrium,Endochytrium,,Cladochytriales,Eriocaulon,Joyce E. Longcore,United States
+JEL0764,JEL0764,Rhizophlyctis rosea,Rhizophlyctis,rosea,Rhizophlyctidales,aquatic grass,Joyce E. Longcore,United States
+JEL0767,JEL0767,Nowakowskiella,Nowakowskiella,,Cladochytriales,twine fiber,Joyce E. Longcore,United States
+JEL0768,JEL0768,Nowakowskiella,Nowakowskiella,,Cladochytriales,twine fiber,Joyce E. Longcore,United States
+JEL0769,JEL0769,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hymenochirus curtipes,Hamish Haddow,United States
+JEL0770,JEL0770,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Hymenochirus curtipes,Hamish Haddow,United States
+JEL0771,JEL0771,Catenochytridium,Catenochytridium,,Cladochytriales,purple onion skin,Joyce E. Longcore,United States
+JEL0772,JEL0772,Cladochytrium,Cladochytrium,,Cladochytriales,purple onion skin,Joyce E. Longcore,United States
+JEL0774,JEL0774,Gonapodya,Gonapodya,,Monoblepharidales,onion skin,Joyce E. Longcore,United States
+JEL0775,JEL0775,Catenochytridium,Catenochytridium,,Cladochytriales,Eriocaulon,Joyce E. Longcore,United States
+JEL0776,JEL0776,Endochytrium,Endochytrium,,Cladochytriales,onion skin,Joyce E. Longcore,United States
+JEL0777,JEL0777,,,,Cladochytriales,purple onion skin,Joyce E. Longcore,United States
+JEL0778,JEL0778,,,,Chytridiales,onion skin,Joyce E. Longcore,United States
+JEL0780,JEL0780,Nowakowskiella,Nowakowskiella,,Cladochytriales,onion skin,Joyce E. Longcore,United States
+JEL0781,JEL0781,Nowakowskiella,Nowakowskiella,,Cladochytriales,onion skin,Joyce E. Longcore,United States
+JEL0783,JEL0783,Catenochytridium,Catenochytridium,,Cladochytriales,onion skin,Adria Elskus & Krista Capps,United States
+JEL0784,JEL0784,,,,Cladochytriales,onion skin,Adria Elskus & Krista Capps,United States
+JEL0785,JEL0785,Septochytrium,Septochytrium,,Cladochytriales,onion skin,Adria Elskus & Krista Capps,United States
+JEL0789,JEL0789,Nowakowskiella,Nowakowskiella,,Cladochytriales,twine fiber,Joyce E. Longcore,United States
+JEL0793,JEL0793,Willoughybiella multispora,Willoughybiella,multispora,Cladochytriales,onion skin,Joyce E. Longcore,United States
+JEL0795,JEL0795,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,Joyce E. Longcore & William J. Davis & D. Rabern Simmons,United States
+JEL0796,JEL0796,Rhizoclosmatium umbonatum var. sphaericum,Rhizoclosmatium,umbonatum var. sphaericum,Chytridiales,chitin,Joyce E. Longcore,United States
+JEL0797,JEL0797,Podochytrium,Podochytrium,,Chytridiales,exuviae,Joyce E. Longcore,United States
+JEL0798,JEL0798,Gaertneriomyces,Gaertneriomyces,,Spizellomycetales,pollen,Joyce E. Longcore,United States
+JEL0800,JEL0800,Rhizoclosmatium globosum,Rhizoclosmatium,globosum,Chytridiales,chitin,Joyce E. Longcore,United States
+JEL0801,JEL0801,Globomyces pollinis-pini,Globomyces,pollinis-pini,Rhizophydiales,Vallisneria with Cocconeis,Joyce E. Longcore & Kayla Walker,United States
+JEL0802,JEL0802,Obelidium,Obelidium,,Chytridiales,chitin,Joyce E. Longcore,United States
+JEL0804,JEL0804,,,,Spizellomycetales,pollen,Joyce E. Longcore & William J. Davis & D. Rabern Simmons,United States
+JEL0805,JEL0805,Entophlyctis helioformis,Entophlyctis,helioformis,Chytridiales,Nitella,Joyce E. Longcore,United States
+JEL0807,JEL0807,Gaertneriomyces,Gaertneriomyces,,Spizellomycetales,pollen,James Goldsberry,United States
+JEL0808,JEL0808,Triparticalcar,Triparticalcar,,Spizellomycetales,pollen,James Goldsberry,United States
+JEL0809,JEL0809,Triparticalcar,Triparticalcar,,Spizellomycetales,pollen,James Goldsberry,United States
+JEL0811,JEL0811,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Pseudacris triseriata,Elizabeth Davidson,United States
+JEL0812,JEL0812,,,,Chytridiales,Haematococcus,Joyce E. Longcore,
+JEL0813,JEL0813,Triparticalcar,Triparticalcar,,Spizellomycetales,pollen,James Goldsberry,United States
+JEL0814,JEL0814,Triparticalcar,Triparticalcar,,Spizellomycetales,pollen,James Goldsberry,United States
+JEL0816,JEL0816,Gaertneriomyces,Gaertneriomyces,,Spizellomycetales,pollen,James Goldsberry,United States
+JEL0817,JEL0817,Triparticalcar,Triparticalcar,,Spizellomycetales,pollen,James Goldsberry,United States
+JEL0818,JEL0818,Thomazella caroliniana,Thomazella,caroliniana,Cladochytriales,Nitella,Joyce E. Longcore,United States
+JEL0819,JEL0819,,,,Spizellomycetales,pollen,Joyce E. Longcore & William J. Davis & D. Rabern Simmons,United States
+JEL0820,JEL0820,Nephrochytrium,Nephrochytrium,,Cladochytriales,Chara,Joyce E. Longcore,United States
+JEL0821,JEL0821,Paraphysoderma sedebokerense,Paraphysoderma,sedebokerense,Blastocladiales,Haematococcus,,
+JEL0822,JEL0822,Gaertneriomyces,Gaertneriomyces,,Spizellomycetales,,Joyce E. Longcore,
+JEL0823,JEL0823,Rhizoclosmatium pessaminum,Rhizoclosmatium,pessaminum,Chytridiales,Chara,Joyce E. Longcore,United States
+JEL0824,JEL0824,Rhizoclosmatium,Rhizoclosmatium,,Chytridiales,chitin,Joyce E. Longcore,United States
+JEL0825,JEL0825,Physocladia,Physocladia,,Chytridiales,onion skin,Joyce E. Longcore,United States
+JEL0826,JEL0826,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,,
+JEL0828,JEL0828,Rhizoclosmatium,Rhizoclosmatium,,Chytridiales,pollen,,
+JEL0829,JEL0829,Kappamyces,Kappamyces,,Rhizophydiales,pollen,,
+JEL0830,JEL0830,,,,Rhizophydiales,pollen,,
+JEL0831,JEL0831,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,chitin and pollen,,
+JEL0832,JEL0832,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,chitin,,
+JEL0833,JEL0833,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,,
+JEL0834,JEL0834,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,,
+JEL0837,JEL0837,Blyttiomyces,Blyttiomyces,,Chytridiales,pollen,,
+JEL0838,JEL0838,Boothiomyces,Boothiomyces,,Rhizophydiales,pollen,,
+JEL0842,JEL0842,,,,Chytridiales,Haematococcus,,
+JEL0843,JEL0843,Mortierella,Mortierella,,,chitin,Joyce E. Longcore,United States
+JEL0844,JEL0844,,,,Chytridiales,Haematococcus,,
+JEL0845,JEL0845,Angulomyces,Angulomyces,,Rhizophydiales,Haematococcus,,
+JEL0847,JEL0847,Boothiomyces,Boothiomyces,,Rhizophydiales,Haematococcus,,
+JEL0849,JEL0849,Rhizoclosmatium pessaminum,Rhizoclosmatium,pessaminum,Chytridiales,chitin,Sarah E. Holbrook,United States
+JEL0850,JEL0850,Siphonaria sparrowii,Siphonaria,sparrowii,Chytridiales,chitin,Sarah E. Holbrook,United States
+JEL0851,JEL0851,Siphonaria sparrowii,Siphonaria,sparrowii,Chytridiales,chitin,Sarah E. Holbrook,United States
+JEL0852,JEL0852,Rhizoclosmatium globosum,Rhizoclosmatium,globosum,Chytridiales,chitin,Sarah E. Holbrook,United States
+JEL0855,JEL0855,Globomyces pollinis-pini,Globomyces,pollinis-pini,Rhizophydiales,chitin and pollen,Sarah E. Holbrook,United States
+JEL0856,JEL0856,Boothiomyces,Boothiomyces,,Rhizophydiales,pollen,Joyce E. Longcore,United States
+JEL0857,JEL0857,Wheelerophlyctis interiexterior,Wheelerophlyctis,interiexterior,Chytridiales,chitin,Joyce E. Longcore,United States
+JEL0858,JEL0858,Mortierella,Mortierella,,,chitin,Joyce E. Longcore,United States
+JEL0860,JEL0860,Mortierella,Mortierella,,,pollen,Joyce E. Longcore,United States
+JEL0861,JEL0861,Cladochytrium,Cladochytrium,,Cladochytriales,onion skin,Joyce E. Longcore,United States
+JEL0862,JEL0862,Gorgonomyces,Gorgonomyces,,Rhizophydiales,pollen,Joyce E. Longcore,United States
+JEL0863,JEL0863,Rozella rhizoclosmatii,Rozella,rhizoclosmatii,,Rhizoclosmatium,Joyce E. Longcore,United States
+JEL0864,JEL0864,Rhizoclosmatium,Rhizoclosmatium,,Chytridiales,chitin,Joyce E. Longcore,United States
+JEL0866,JEL0866,Boothiomyces,Boothiomyces,,Rhizophydiales,pollen,Joyce E. Longcore,United States
+JEL0871,JEL0871,Catenaria,Catenaria,,Blastocladiales,Haematococcus,,
+JEL0873,JEL0873,Gaertneriomyces,Gaertneriomyces,,Spizellomycetales,Haematococcus,,
+JEL0875,JEL0875,,,,Chytridiales,chitin,P. Dillon Kress,United States
+JEL0876,JEL0876,Terramyces,Terramyces,,Rhizophydiales,chitin,Sarah E. Holbrook,United States
+JEL0877,JEL0877,,,,Cladochytriales,onion skin,P. Dillon Kress,United States
+JEL0878,JEL0878,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,frog,Dave Thomspon,United States
+JEL0879,JEL0879,Phlyctochytrium,Phlyctochytrium,,Chytridiales,pollen,Joyce E. Longcore,United States
+JEL0880,JEL0880,Rozella,Rozella,,,Rhizoclosmatium,Joyce E. Longcore,United States
+JEL0881,JEL0881,Rhizoclosmatium,Rhizoclosmatium,,Chytridiales,chitin,Joyce E. Longcore,United States
+JEL0882,JEL0882,Rozella,Rozella,,,Rhizoclosmatium on chitin,Sarah E. Holbrook & Joyce E. Longcore,United States
+JEL0883,JEL0883,Rozella multimorpha,Rozella,multimorpha,,pollen,Joyce E. Longcore,United States
+JEL0884,JEL0884,Rhizoclosmatium,Rhizoclosmatium,,Chytridiales,chitin,Joyce E. Longcore,United States
+JEL0885,JEL0885,Wheelerophlyctis interiexterior,Wheelerophlyctis,interiexterior,Chytridiales,chitin,Joyce E. Longcore,United States
+JEL0886,JEL0886,Urceomyces sphaerocarpum,Urceomyces,sphaerocarpum,Rhizophydiales,Chara,Joyce E. Longcore,United States
+JEL0887,JEL0887,Gorgonomyces,Gorgonomyces,,Rhizophydiales,pollen,Joyce E. Longcore,United States
+JEL0888,JEL0888,Polyrhizophydium stewartii,Polyrhizophydium,stewartii,Rhizophydiales,Eriocaulon,Joyce E. Longcore,United States
+JEL0889,JEL0889,Gonapodya,Gonapodya,,Monoblepharidales,onion skin,Joyce E. Longcore,United States
+JEL0890,JEL0890,Siphonaria,Siphonaria,,Chytridiales,onion skin,Joyce E. Longcore,United States
+JEL0891,JEL0891,Zopfochytrium polystomum,Zopfochytrium,polystomum,Chytridiales,onion skin,Joyce E. Longcore,United States
+JEL0892,JEL0892,Gonapodya,Gonapodya,,Monoblepharidales,Eriocaulon,Joyce E. Longcore,United States
+JEL0893,JEL0893,Cladochytrium,Cladochytrium,,Cladochytriales,Eriocaulon,Joyce E. Longcore,United States
+JEL0894,JEL0894,Phlyctochytrium planicorne,Phlyctochytrium,planicorne,Chytridiales,Eriocaulon,Joyce E. Longcore,United States
+JEL0895,JEL0895,Synchytrium,Synchytrium,,Synchytriales,Eriocaulon,Joyce E. Longcore,United States
+JEL0896,JEL0896,Endochytrium,Endochytrium,,Cladochytriales,Eriocaulon,Joyce E. Longcore,United States
+JEL0897,JEL0897,Triparticalcar,Triparticalcar,,Spizellomycetales,Eriocaulon,Joyce E. Longcore,United States
+JEL0898,JEL0898,Catenaria,Catenaria,,Blastocladiales,onion skin,Joyce E. Longcore,United States
+JEL0899,JEL0899,Cladochytrium,Cladochytrium,,Cladochytriales,Eriocaulon,Joyce E. Longcore,United States
+JEL0900,JEL0900,Cladochytrium,Cladochytrium,,Cladochytriales,Eriocaulon,Joyce E. Longcore,United States
+JEL0901,JEL0901,Nowakowskiella,Nowakowskiella,,Cladochytriales,Eriocaulon,Joyce E. Longcore,United States
+JEL0902,JEL0902,Nowakowskiella,Nowakowskiella,,Cladochytriales,Eriocaulon,Joyce E. Longcore,United States
+JEL0903,JEL0903,Gonapodya,Gonapodya,,Monoblepharidales,Eriocaulon,Joyce E. Longcore,United States
+JEL0904,JEL0904,,,,Cladochytriales,Eriocaulon,Joyce E. Longcore,United States
+JEL0906,JEL0906,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,lens paper,Joyce E. Longcore,United States
+JEL0907,JEL0907,Nephrochytrium aurantium,Nephrochytrium,aurantium,Cladochytriales,Eriocaulon,Joyce E. Longcore,United States
+JEL0908,JEL0908,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,onion skin,Joyce E. Longcore,United States
+JEL0909,JEL0909,Terramyces,Terramyces,,Rhizophydiales,pollen,Joyce E. Longcore,United States
+JEL0911,JEL0911,Rhizophydium,Rhizophydium,,Rhizophydiales,pollen,Joyce E. Longcore,United States
+JEL0912,JEL0912,Catenaria,Catenaria,,Blastocladiales,Haematococcus,,
+JEL0913,JEL0913,Catenaria,Catenaria,,Blastocladiales,Haematococcus,,
+JEL0915,JEL0915,Aquamyces,Aquamyces,,Rhizophydiales,Haematococcus,,
+JEL0916,JEL0916,Quaeritorhiza haematococci,Quaeritorhiza,haematococci,,Haematococcus,,
+JEL0917,JEL0917,,,,Spizellomycetales,chitin,Joyce E. Longcore,United States
+JEL0921,JEL0921,Nowakowskiella,Nowakowskiella,,Cladochytriales,onion skin,Joyce E. Longcore,United States
+JEL0923,JEL0923,Gorgonomyces,Gorgonomyces,,Rhizophydiales,,,
+JEL0925,JEL0925,Cladochytrium,Cladochytrium,,Cladochytriales,onion skin,Joyce E. Longcore,United States
+JEL0927,JEL0927,Rhizoclosmatium,Rhizoclosmatium,,Chytridiales,chitin,Joyce E. Longcore,United States
+JEL0930,JEL0930,Gorgonomyces,Gorgonomyces,,Rhizophydiales,,Joyce E. Longcore,United States
+JEL0931,JEL0931,Dogmamyces elongatus,Dogmamyces,elongatus,Cladochytriales,onion skin,Joyce E. Longcore,United States
+JEL0932,JEL0932,Polyrhizophydium stewartii,Polyrhizophydium,stewartii,Rhizophydiales,Eriocaulon,Joyce E. Longcore,United States
+JEL0933,JEL0933,,,,Cladochytriales,onion skin,Joyce E. Longcore,United States
+JEL0934,JEL0934,Asterophlyctis,Asterophlyctis,,Chytridiales,chitin,Joyce E. Longcore,United States
+JEL0936,JEL0936,Odontochytrium,Odontochytrium,,Chytridiales,chitin,Joyce E. Longcore,United States
+JEL0937,JEL0937,Chytriomyces,Chytriomyces,,Chytridiales,chitin,Joyce E. Longcore,United States
+JEL0938,JEL0938,Lacustromyces hiemalis,Lacustromyces,hiemalis,Polychytriales,,Joyce E. Longcore,United States
+JEL0939,JEL0939,Odontochytrium,Odontochytrium,,Chytridiales,chitin,Joyce E. Longcore,United States
+JEL0940,JEL0940,Boothiomyces,Boothiomyces,,Rhizophydiales,pollen,Joyce E. Longcore,United States
+JEL0941,JEL0941,Cladochytrium,Cladochytrium,,Cladochytriales,twine fiber,Joyce E. Longcore,United States
+JEL0942,JEL0942,Odontochytrium,Odontochytrium,,Chytridiales,pollen,Joyce E. Longcore,United States
+JEL0943,JEL0943,,,,Rhizophydiales,,Joyce E. Longcore,United States
+JEL0944,JEL0944,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,onion skin,Joyce E. Longcore,United States
+JEL0945,JEL0945,Synchytrium microbalum,Synchytrium,microbalum,Synchytriales,twine fiber,Joyce E. Longcore,United States
+JEL0946,JEL0946,Siphonaria sparrowii,Siphonaria,sparrowii,Chytridiales,Leptophlebia (mayfly) exuviae,Joyce E. Longcore,United States
+JEL0947,JEL0947,Kappamyces,Kappamyces,,Rhizophydiales,pollen,Joyce E. Longcore,United States
+JEL0948,JEL0948,Podochytrium chitinophilum,Podochytrium,chitinophilum,Chytridiales,chitin,Joyce E. Longcore,United States
+JEL0949,JEL0949,,,,,pollen,Joyce E. Longcore,United States
+JEL0950,JEL0950,Boothiomyces,Boothiomyces,,Rhizophydiales,onion skin,Joyce E. Longcore,United States
+JEL0951,JEL0951,Rhizoclosmatium,Rhizoclosmatium,,Chytridiales,onion skin,Joyce E. Longcore,United States
+JEL0952,JEL0952,Alphamyces,Alphamyces,,Rhizophydiales,onion skin,Joyce E. Longcore,United States
+JEL0953,JEL0953,Boothiomyces,Boothiomyces,,Rhizophydiales,onion skin,Joyce E. Longcore,United States
+JEL0954,JEL0954,Boothiomyces,Boothiomyces,,Rhizophydiales,onion skin,Joyce E. Longcore,United States
+JEL0955,JEL0955,,,,Monoblepharidales,onion skin,Joyce E. Longcore,United States
+JEL0956,JEL0956,Fayochytriomyces,Fayochytriomyces,,Chytridiales,onion skin,Joyce E. Longcore,United States
+JEL0957,JEL0957,Gorgonomyces haynaldii,Gorgonomyces,haynaldii,Rhizophydiales,Eriocaulon,Joyce E. Longcore,United States
+JEL0958,JEL0958,Nowakowskiella,Nowakowskiella,,Cladochytriales,onion skin,Joyce E. Longcore,United States
+JEL0959,JEL0959,,,,Monoblepharidales,onion skin,Joyce E. Longcore,United States
+JEL0960,JEL0960,Rhizoclosmatium,Rhizoclosmatium,,Chytridiales,chitin,Joyce E. Longcore,United States
+JEL0961,JEL0961,Rhizoclosmatium,Rhizoclosmatium,,Chytridiales,chitin,Joyce E. Longcore,United States
+JEL0962,JEL0962,Asterophlyctis,Asterophlyctis,,Chytridiales,chitin,Joyce E. Longcore,United States
+JEL0963,JEL0963,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,chitin,Joyce E. Longcore,United States
+JEL0964,JEL0964,Gorgonomyces haynaldii,Gorgonomyces,haynaldii,Rhizophydiales,chitin,Joyce E. Longcore,United States
+JEL0965,JEL0965,Gorgonomyces haynaldii,Gorgonomyces,haynaldii,Rhizophydiales,chitin,Joyce E. Longcore,United States
+JEL0966,JEL0966,Asterophlyctis,Asterophlyctis,,Chytridiales,chitin,Joyce E. Longcore,United States
+JEL0967,JEL0967,Chytriomyces appendiculatus,Chytriomyces,appendiculatus,Chytridiales,chitin,Joyce E. Longcore,United States
+JEL0968,JEL0968,Terramyces,Terramyces,,Rhizophydiales,,Joyce E. Longcore,
+JEL0970,JEL0970,Phlyctochytrium planicorne,Phlyctochytrium,planicorne,Chytridiales,Oedogonium,Joyce E. Longcore,United States
+JEL0971,JEL0971,,,,Rhizophydiales,pollen,Joyce E. Longcore,United States
+JEL0976,JEL0976,Rhizoclosmatium,Rhizoclosmatium,,Chytridiales,chitin,Jerry R. Longcore,United States
+JEL0978,JEL0978,Obelidium,Obelidium,,Chytridiales,chitin,Jerry R. Longcore,United States
+JEL0980,JEL0980,,,,Chytridiales,onion skin,Jerry R. Longcore,United States
+JEL0982,JEL0982,Cladochytrium,Cladochytrium,,Cladochytriales,plant leaf,Joyce E. Longcore,United States
+JEL0983,JEL0983,,,,,onion skin,Joyce E. Longcore,United States
+JEL0984,JEL0984,,,,Chytridiales,onion skin,Joyce E. Longcore,United States
+JEL0985,JEL0985,Rhizoclosmatium,Rhizoclosmatium,,Chytridiales,onion skin,Joyce E. Longcore,United States
+JEL0986,JEL0986,Rhizoclosmatium,Rhizoclosmatium,,Chytridiales,chitin,Joyce E. Longcore,United States
+JEL0988,JEL0988,Cladochytrium,Cladochytrium,,Cladochytriales,onion skin,Joyce E. Longcore,United States
+JEL0989,JEL0989,Asterophlyctis,Asterophlyctis,,Chytridiales,chitin,Joyce E. Longcore,United States
+JEL0990,JEL0990,Rhizoclosmatium,Rhizoclosmatium,,Chytridiales,chitin,Joyce E. Longcore,United States
+JEL0991,JEL0991,Rhizoclosmatium,Rhizoclosmatium,,Chytridiales,chitin,Joyce E. Longcore,United States
+JEL0992,JEL0992,Rhizoclosmatium,Rhizoclosmatium,,Chytridiales,chitin,Joyce E. Longcore,United States
+JEL0993,JEL0993,Asterophlyctis,Asterophlyctis,,Chytridiales,chitin,Joyce E. Longcore,United States
+JEL0994,JEL0994,Cladochytrium,Cladochytrium,,Cladochytriales,onion skin,Joyce E. Longcore,United States
+JEL0996,JEL0996,Entophlyctis,Entophlyctis,,Chytridiales,Chaetophora & Nitella,Joyce E. Longcore,United States
+JEL1000,JEL1000,Asterophlyctis,Asterophlyctis,,Chytridiales,chitin,Joyce E. Longcore,United States
+JEL1002,JEL1002,Phlyctochytrium stagnum,Phlyctochytrium,stagnum,Cladochytriales,onion skin,Joyce E. Longcore,United States
+JEL1004,JEL1004,Sparrowiella insolita,Sparrowiella,insolita,Cladochytriales,onion skin,Joyce E. Longcore,United States
+JEL1005,JEL1005,,,,Chytridiales,onion skin,Joyce E. Longcore,United States
+JEL1006,JEL1006,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,Joyce E. Longcore,United States
+JEL1008,JEL1008,,,,Rhizophydiales,pollen,Joyce E. Longcore,United States
+JEL1009,JEL1009,Kappamyces,Kappamyces,,Rhizophydiales,pollen,Joyce E. Longcore,United States
+JEL1010,JEL1010,,,,,pollen,Joyce E. Longcore,United States
+JEL1012,JEL1012,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,onion skin,Joyce E. Longcore,United States
+JEL1013,JEL1013,Gonapodya,Gonapodya,,Monoblepharidales,onion skin,Joyce E. Longcore,United States
+JEL1014,JEL1014,Cladochytrium,Cladochytrium,,Cladochytriales,onion skin,Joyce E. Longcore,United States
+JEL1016,JEL1016,Rhizoclosmatium globosum,Rhizoclosmatium,globosum,Chytridiales,onion skin,Joyce E. Longcore,United States
+JEL1019,JEL1019,Chytriomyces hyalinus,Chytriomyces,hyalinus,Rhizophydiales,pollen,Sophia Longcore,United States
+JEL1020,JEL1020,Chytriomyces,Chytriomyces,,Chytridiales,onion skin,Sophia Longcore,United States
+JEL1021,JEL1021,,,,,pollen,Sophia Longcore,United States
+JEL1023,JEL1023,Chytriomyces hyalinus,Chytriomyces,hyalinus,Rhizophydiales,pollen,Sophia Longcore,United States
+JEL1025,JEL1025,,,,,pollen,Sophia Longcore,United States
+JEL1026,JEL1026,Siphonaria,Siphonaria,,Chytridiales,pollen,Sophia Longcore,United States
+JEL1027,JEL1027,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,,Sophia Longcore,United States
+JEL1028,JEL1028,Globomyces pollinis-pini,Globomyces,pollinis-pini,Rhizophydiales,pollen,Sophia Longcore,United States
+JEL1030,JEL1030,Terramyces,Terramyces,,,pollen,Sophia Longcore,United States
+JEL1031,JEL1031,,,,,wheat straw,Sophia Longcore,United States
+JEL1032,JEL1032,,,,Cladochytriales,wheat straw,Sophia Longcore,United States
+JEL1034,JEL1034,Rhizophydium,Rhizophydium,,Rhizophydiales,chitin,Sophia Longcore,United States
+JEL1036,JEL1036,,,,Rhizophydiales,pollen,Jeff R. Longcore,United States
+JEL1037,JEL1037,Siphonaria,Siphonaria,,Chytridiales,chitin,Jeff R. Longcore,United States
+JEL1038,JEL1038,Siphonaria,Siphonaria,,Chytridiales,chitin,Jeff R. Longcore,United States
+JEL1040,JEL1040,,,,,pollen,Jeff R. Longcore,United States
+JEL1045,JEL1045,Rhizoclosmatium globosum,Rhizoclosmatium,globosum,Chytridiales,chitin,Peter G. Avis,United States
+JEL1046,JEL1046,,,,Chytridiales,chitin,Peter G. Avis,United States
+JEL423-FLL,JEL423-FLL,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Fritz-Laylin lab,Panama
+JFC3,JFC3,,,,,,Jessica Fults,
+JFC4,JFC4,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,,Jessica Fults,
+JFC5,JFC5,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,,Jessica Fults,
+JSOH2,JSOH2,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,,Jonathan Scott,United States
+KP02,KP02,Kappamyces,Kappamyces,,Rhizophydiales,,Kathryn Picard,
+KP07,KP07,Rhizophlyctis rosea,Rhizophlyctis,rosea,Rhizophlyctidales,,Kathryn Picard,Australia
+KP08,KP08,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,dry sediment,Kathryn Picard,United States
+KP09,KP09,Rhizophlyctis rosea,Rhizophlyctis,rosea,Rhizophlyctidales,,Kathryn Picard,Australia
+KP10,KP10,,,,,,Kathryn Picard,
+KP11,KP11,Rhizophydium,Rhizophydium,,Rhizophydiales,,Kathryn Picard,
+KP15,KP15,Rhizophlyctis rosea,Rhizophlyctis,rosea,Rhizophlyctidales,,Kathryn Picard,South Africa
+KP16,KP16,Rhizophlyctis rosea,Rhizophlyctis,rosea,Rhizophlyctidales,,Kathryn Picard,Australia
+KP18,KP18,Rhizophlyctis rosea,Rhizophlyctis,rosea,Rhizophlyctidales,,Kathryn Picard,Mauritius
+KP19,KP19,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,,Kathryn Picard,
+KP20,KP20,,,,,,Kathryn Picard,
+KP27,KP27,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,bankside loam,Kathryn Picard,United Kingdom
+KP28,KP28,Rhizophlyctis rosea,Rhizophlyctis,rosea,Rhizophlyctidales,,Kathryn Picard,
+KP31,KP31,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,sandy soil,Kathryn Picard,United States
+KP33,KP33,,,,,,Kathryn Picard,
+KP34,KP34,Rhizophlyctis rosea,Rhizophlyctis,rosea,Rhizophlyctidales,,Kathryn Picard,United Kingdom
+KP35,KP35,Sonoraphlyctis ranzonii,Sonoraphlyctis,ranzonii,Rhizophlyctidales,,Kathryn Picard,United Kingdom
+KP37,KP37,Rhizophlyctis rosea,Rhizophlyctis,rosea,Rhizophlyctidales,,Kathryn Picard,
+KP38,KP38,Kochiomyces,Kochiomyces,,Spizellomycetales,,Kathryn Picard,
+KP41,KP41,Rhizophlyctis,Rhizophlyctis,,Rhizophlyctidales,,Kathryn Picard,
+KP61,KP61,Phlyctochytrium aureliae,Phlyctochytrium,aureliae,Chytridiales,pollen,Kathryn Picard,United Kingdom
+KP63,KP63,Boothiomyces,Boothiomyces,,Rhizophydiales,,Kathryn Picard,
+KP66,KP66,Terramyces,Terramyces,,Rhizophydiales,,Kathryn Picard,
+KS118,KS118,Phlyctochytrium planicorne,Phlyctochytrium,planicorne,Chytridiales,pollen,Timothy Y. James,United States
+KS119,KS119,Staurastromyces,Staurastromyces,,Rhizophydiales,Spirogyra,Timothy Y. James,United States
+KS120,KS120,Amoeboaphelidium occidentale,Amoeboaphelidium,occidentale,Aphelidiales,Scenedesmus obliquus UTEX-393,Kensuke Seto,United States
+KS121,KS121,Alphamyces chaetifer,Alphamyces,chaetifer,Rhizophydiales,Spirogyra sp.,Kensuke Seto,United States
+KS125,KS125,Staurastromyces,Staurastromyces,,Rhizophydiales,Oedogonium sp.,Kensuke Seto,
+KS128,KS128,Hyphochytrium,Hyphochytrium,,Hyphochytriales,Pleurotaenium,Kensuke Seto,
+KS129,KS129,,,,Chytridiales,Mougeotia sp.,Kensuke Seto,
+LHURS_11No1,LHURS_11No1,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Alytes obstetricans,Matthew Fisher,France
+LHURS_11No11,LHURS_11No11,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Alytes obstetricans,Matthew Fisher,France
+LHURS_13No13,LHURS_13No13,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Alytes obstetricans,Matthew Fisher,France
+MB5,MB5,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,,Michael Brookes,
+MCANO1_1,MCANO1_1,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+MCANO3_1,MCANO3_1,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+MCANO3_4,MCANO3_4,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+MCANO3_5,MCANO3_5,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+MCANO4_1,MCANO4_1,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+MCANO6_3,MCANO6_3,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+MCOX1_4,MCOX1_4,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+MCOX1_6,MCOX1_6,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+MCOX6_5,MCOX6_5,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+MFER1_7,MFER1_7,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+MFER2_1,MFER2_1,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+MFER2_2,MFER2_2,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+MFER3_1,MFER3_1,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+MFER3_3,MFER3_3,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+MFER3_4,MFER3_4,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+MFER4_3,MFER4_3,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+MFER4_5,MFER4_5,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+MFER4_6,MFER4_6,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+MFER4_7,MFER4_7,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+MFER5_1,MFER5_1,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+MOQ1,MOQ1,,,,Chytridiales,Pollen,Michelle Orozco-Quime,United States
+MOQ2,MOQ2,,,,Chytridiales,Pollen,Michelle Orozco-Quime,United States
+MOQ3,MOQ3,,,,Chytridiales,Pollen,Michelle Orozco-Quime,United States
+MOQ5,MOQ5,,,,,,,Indonesia
+MP01,MP01,Fimicolochytrium alabamae,Fimicolochytrium,alabamae,Spizellomycetales,forest soil,Martha J. Powell,United States
+MP02,MP02,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,bromeliad capsule,Martha J. Powell,Brazil
+MP03,MP03,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,lawn soil,Martha J. Powell,United States
+MP04,MP04,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,chitin,Peter M. Letcher,United States
+MP07,MP07,Gaertneriomyces semiglobifer,Gaertneriomyces,semiglobifer,Spizellomycetales,pollen,Martha J. Powell,United States
+MP08,MP08,Rhizophydium,Rhizophydium,,Rhizophydiales,,Martha J. Powell,
+MP09,MP09,Gaertneriomyces semiglobifer,Gaertneriomyces,semiglobifer,Spizellomycetales,downy mildew oospore,Martha J. Powell,Israel
+MP41,MP41,Rodmanochytrium sphaericum,Rodmanochytrium,sphaericum,Chytridiales,pollen,Martha J. Powell,United States
+MP42,MP42,Rhizophydium,Rhizophydium,,Rhizophydiales,pollen,Martha J. Powell,United States
+MP43,MP43,Rhizophydium,Rhizophydium,,Rhizophydiales,pollen,Martha J. Powell,United States
+MP44,MP44,Rhizoclosmatium sparsum,Rhizoclosmatium,sparsum,Chytridiales,pollen,Martha J. Powell,United States
+MP49,MP49,Rhizophydium,Rhizophydium,,Rhizophydiales,pollen,Martha J. Powell,United States
+MP50,MP50,Rhizophydium brooksianum,Rhizophydium,brooksianum,Rhizophydiales,pollen,Martha J. Powell,United States
+MP51,MP51,Rhizidium,Rhizidium,,Chytridiales,,Martha J. Powell,United States
+MP55,MP55,Catenaria,Catenaria,,Blastocladiales,,Martha J. Powell,
+MP56,MP56,Rhizoclosmatium sparsum,Rhizoclosmatium,sparsum,Chytridiales,chitin,Martha J. Powell,United States
+MP57,MP57,Gorgonomyces haynaldii,Gorgonomyces,haynaldii,Rhizophydiales,,Martha J. Powell,
+MP58,MP58,Wheelerophlyctis interior,Wheelerophlyctis,interior,Chytridiales,chitin,Martha J. Powell,United States
+MP59,MP59,Rodmanochytrium sphaericum,Rodmanochytrium,sphaericum,Chytridiales,chitin,Martha J. Powell,United States
+MP60,MP60,Rodmanochytrium sphaericum,Rodmanochytrium,sphaericum,Chytridiales,chitin,Martha J. Powell,United States
+MP61,MP61,Rodmanochytrium sphaericum,Rodmanochytrium,sphaericum,Chytridiales,chitin,Martha J. Powell,United States
+MP66,MP66,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,Martha J. Powell,United States
+MP67,MP67,Rhizoclosmatium persicum,Rhizoclosmatium,persicum,Chytridiales,cellulose,Martha J. Powell,United States
+MP69,MP69,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,Martha J. Powell,United States
+MP70,MP70,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,Martha J. Powell,United States
+MP72,MP72,Rodmanochytrium pyriforme,Rodmanochytrium,pyriforme,Chytridiales,chitin,Martha J. Powell,United States
+MP74,MP74,Gaertneriomyces semiglobifer,Gaertneriomyces,semiglobifer,Spizellomycetales,pollen,Martha J. Powell,United States
+MP75,MP75,Boothiomyces,Boothiomyces,,Rhizophydiales,pollen,Martha J. Powell,United States
+MP79,MP79,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,Martha J. Powell,United States
+MP80,MP80,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,Martha J. Powell,United States
+MP81,MP81,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,Martha J. Powell,United States
+MP83,MP83,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,Martha J. Powell,United States
+MP84,MP84,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,Martha J. Powell,United States
+MP91,MP91,Endochytrium,Endochytrium,,Cladochytriales,pollen,Martha J. Powell,United States
+MP16A,MP16A,,,,Chytridiales,chitin,Martha J. Powell,United States
+MP16B,MP16B,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,chitin,Martha J. Powell,United States
+MRR1_1,MRR1_1,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+MRTAQ1_1,MRTAQ1_1,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+MRTAQ1_2,MRTAQ1_2,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+MRTAQ1_5,MRTAQ1_5,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+MRTAQ1_6,MRTAQ1_6,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+MRTAQ1_7,MRTAQ1_7,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+MRTAQ2_3,MRTAQ2_3,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+MRTAQ2_4,MRTAQ2_4,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+MRTAQ2_5,MRTAQ2_5,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+MT1_3,MT1_3,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+MT1_5,MT1_5,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+MT2_5,MT2_5,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+MT2_8,MT2_8,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+MT3_1,MT3_1,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+MT3_6,MT3_6,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+MT4_3,MT4_3,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+Mexico_29,Mexico_29,Allomyces arbusculus,Allomyces,arbusculus,Blastocladiales,,,Mexico
+Mexico_57,Mexico_57,Allomyces arbusculus,Allomyces,arbusculus,Blastocladiales,,,Mexico
+Mexico_58,Mexico_58,Allomyces arbusculus,Allomyces,arbusculus,Blastocladiales,,,Mexico
+Mexico_55B,Mexico_55B,Allomyces arbusculus,Allomyces,arbusculus,Blastocladiales,,,Mexico
+NAF40,NAF40,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,,,
+NAF75,NAF75,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,,,
+NMBF_3,NMBF_3,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Lithobates catesbeianus,Jamie Voyles,United States
+NMBF_5,NMBF_5,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Lithobates catesbeianus,Jamie Voyles,United States
+North_Carolina_2,North_Carolina_2,Allomyces arbusculus,Allomyces,arbusculus,Blastocladiales,,,United States
+OAS6,OAS6,Rhizophydium jobii,Rhizophydium,jobii,Rhizophydiales,pollen,Brandon Hassett,Oman
+Ohio_4,Ohio_4,Allomyces arbusculus,Allomyces,arbusculus,Blastocladiales,,,United States
+Ohio_5,Ohio_5,Allomyces arbusculus,Allomyces,arbusculus,Blastocladiales,,,United States
+Ol.var.,Ol.var.,Olpidiopsis varians,Olpidiopsis,varians,,,,
+PB-S6,PB-S6,Allomyces,Allomyces,,,,,
+PEIC1_2,PEIC1_2,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+PEIC1_4,PEIC1_4,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+PEIC2_1,PEIC2_1,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+PEIC2_2,PEIC2_2,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+PEIC4_2,PEIC4_2,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+PEIC4_3,PEIC4_3,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+PEIC4_4,PEIC4_4,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+PEIC4_5,PEIC4_5,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+PEIC4_6,PEIC4_6,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+PEIC4_7,PEIC4_7,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+PEIC4_8,PEIC4_8,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+PEIC6_4,PEIC6_4,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+PL003,PL003,Terramyces subangulosum,Terramyces,subangulosum,Rhizophydiales,pollen and algae,Peter M. Letcher,United States
+PL044,PL044,Gallinipes danensis,Gallinipes,danensis,Spizellomycetales,forest soil,Peter M. Letcher,United States
+PL069,PL069,Hyphochytrium catenoides,Hyphochytrium,catenoides,Hyphochytriales,,Peter M. Letcher,
+PL078,PL078,Gallinipes danensis,Gallinipes,danensis,Spizellomycetales,garden soil,Peter M. Letcher,United States
+PL096,PL096,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,lawn soil,Martha J. Powell,United States
+PL098,PL098,Kappamyces laurelensis,Kappamyces,laurelensis,Rhizophydiales,pine pollen,Peter M. Letcher,United States
+PL100,PL100,Rhizophlyctis rosea,Rhizophlyctis,rosea,Rhizophlyctidales,,Peter M. Letcher,United States
+PL116,PL116,Gammamyces ourimbahensis,Gammamyces,ourimbahensis,Rhizophydiales,pollen,Peter M. Letcher,Australia
+PL117,PL117,Kappamyces,Kappamyces,,Rhizophydiales,pollen,Peter M. Letcher,United States
+PL123,PL123,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,,Peter M. Letcher,
+PL127,PL127,Rhizophydium,Rhizophydium,,Rhizophydiales,pollen,Peter M. Letcher,United States
+PL128,PL128,Powellomyces hirtus,Powellomyces,hirtus,Spizellomycetales,desert soil,Peter M. Letcher,United States
+PL132,PL132,Rhizophlyctis rosea,Rhizophlyctis,rosea,Rhizophlyctidales,,Peter M. Letcher,United Kingdom
+PL133,PL133,Terramyces,Terramyces,,Rhizophydiales,,Peter M. Letcher,United States
+PL134,PL134,Rhizophlyctis rosea,Rhizophlyctis,rosea,Rhizophlyctidales,,Peter M. Letcher,United States
+PL141,PL141,Terramyces,Terramyces,,Rhizophydiales,,Peter M. Letcher,United Kingdom
+PL142,PL142,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,forest soil,Peter M. Letcher,United Kingdom
+PL143,PL143,Terramyces,Terramyces,,Rhizophydiales,,Peter M. Letcher,United States
+PL145,PL145,Boothiomyces,Boothiomyces,,Rhizophydiales,,Peter M. Letcher,
+PL148,PL148,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,Peter M. Letcher,United States
+PL151,PL151,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,,Peter M. Letcher,
+PL152,PL152,Terramyces,Terramyces,,Rhizophydiales,,Peter M. Letcher,United States
+PL154,PL154,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,,Peter M. Letcher,Spain
+PL157,PL157,Paranamyces uniporus,Paranamyces,uniporus,Rhizophydiales,pollen,Peter M. Letcher,Argentina
+PL159,PL159,Boothiomyces,Boothiomyces,,Rhizophydiales,,Peter M. Letcher,
+PL160,PL160,Geranomyces hawaiiensis,Geranomyces,hawaiiensis,Spizellomycetales,volcanic rim soil,Peter M. Letcher,United States
+PL161,PL161,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,,Peter M. Letcher,United States
+PL162,PL162,Brevicalcar kilaueaense,Brevicalcar,kilaueaense,Spizellomycetales,detritus,Peter M. Letcher,United States
+PL165,PL165,Rhizidiomyces apophysatus,Rhizidiomyces,apophysatus,Hyphochytriales,,Peter M. Letcher,Argentina
+PL166,PL166,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,,Peter M. Letcher,United States
+PL171,PL171,Catenaria,Catenaria,,Blastocladiales,,Peter M. Letcher,
+PL172,PL172,Kappamyces,Kappamyces,,Rhizophydiales,,Peter M. Letcher,
+PL174,PL174,Boothiomyces,Boothiomyces,,Rhizophydiales,,Peter M. Letcher,
+PL175,PL175,Boothiomyces,Boothiomyces,,Rhizophydiales,,Peter M. Letcher,
+PL180,PL180,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,,Peter M. Letcher,
+PL181,PL181,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,,Peter M. Letcher,United States
+PL182,PL182,,,,,,Stephen L. Stephenson,
+PL187,PL187,,,,,,Peter M. Letcher,
+PL188,PL188,,,,,,Peter M. Letcher,
+PL189,PL189,,,,,,Peter M. Letcher,
+PL190,PL190,Ulkenomyces aestuarii,Ulkenomyces,aestuarii,Rhizophydiales,hair,Peter M. Letcher,
+PL203,PL203,Gallinipes alaskaensis,Gallinipes,alaskaensis,Spizellomycetales,pollen,Peter M. Letcher,United States
+PL149A,PL149A,Rhizophydium,Rhizophydium,,Rhizophydiales,,Peter M. Letcher,United States
+PLAUS03,PLAUS03,Terramyces,Terramyces,,Rhizophydiales,,Peter M. Letcher,Australia
+PLAUS09,PLAUS09,Boothiomyces,Boothiomyces,,Rhizophydiales,,Peter M. Letcher,Australia
+PLAUS11,PLAUS11,Cladochytrium,Cladochytrium,,Cladochytriales,,Peter M. Letcher,Australia
+PLAUS12,PLAUS12,Boothiomyces,Boothiomyces,,Rhizophydiales,,Peter M. Letcher,Australia
+PLAUS13,PLAUS13,Rhizophlyctis rosea,Rhizophlyctis,rosea,Rhizophlyctidales,pollen,Peter M. Letcher,Australia
+PLAUS15,PLAUS15,Kappamyces,Kappamyces,,Rhizophydiales,,Peter M. Letcher,Australia
+PLAUS16,PLAUS16,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,,Peter M. Letcher,Australia
+PLAUS17,PLAUS17,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,rainforest soil,Peter M. Letcher,Australia
+PLAUS18,PLAUS18,Terramyces,Terramyces,,Rhizophydiales,,Peter M. Letcher,Australia
+PLAUS19,PLAUS19,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,,Peter M. Letcher,Australia
+PLAUS20,PLAUS20,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,,Peter M. Letcher,Australia
+PLAUS21,PLAUS21,Boothiomyces macroporosum,Boothiomyces,macroporosum,Rhizophydiales,pollen,Peter M. Letcher,Australia
+PLAUS23,PLAUS23,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,Peter M. Letcher,Australia
+PLAUS26,PLAUS26,Polyphlyctis willoughbyi,Polyphlyctis,willoughbyi,Chytridiales,cellulose,Peter M. Letcher,Australia
+PLAUS30,PLAUS30,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,,Peter M. Letcher,Australia
+PLAUS33,PLAUS33,Sonoraphlyctis ranzonii,Sonoraphlyctis,ranzonii,Rhizophlyctidales,,Peter M. Letcher,Australia
+PLAUS36,PLAUS36,Boothiomyces,Boothiomyces,,Rhizophydiales,,Peter M. Letcher,Australia
+PLAUS38,PLAUS38,,,,Chytridiales,,Peter M. Letcher,Australia
+PLAUS Ad 14,PLAUS Ad 14,Rhizophydium,Rhizophydium,,Rhizophydiales,,Peter M. Letcher,Australia
+PLAUS Ad 20,PLAUS Ad 20,Spizellomyces acuminatus,Spizellomyces,acuminatus,Spizellomycetales,,Peter M. Letcher,Australia
+PLAUS Ad 2-0 mono,PLAUS Ad 2-0 mono,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,,Peter M. Letcher,Australia
+PLAUS Ad 2-0 poly,PLAUS Ad 2-0 poly,Catenaria,Catenaria,,Blastocladiales,cropping soil,Peter M. Letcher,Australia
+PLAUS CC2,PLAUS CC2,Gaertneriomyces semiglobifer,Gaertneriomyces,semiglobifer,Spizellomycetales,,Peter M. Letcher,Australia
+PLAUS CC410 FG,PLAUS CC410 FG,Spizellomyces,Spizellomyces,,Spizellomycetales,,Frank Gleason,Australia
+PLAUS CC410 Poly,PLAUS CC410 Poly,Catenaria,Catenaria,,Blastocladiales,,Peter M. Letcher,Australia
+PLAUS Ob-1,PLAUS Ob-1,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,,Peter M. Letcher,Australia
+PLAUS Poly C-Ob,PLAUS Poly C-Ob,,,,,,Peter M. Letcher,Australia
+PLAUS R-13,PLAUS R-13,Rhizophydium,Rhizophydium,,Rhizophydiales,,Peter M. Letcher,Australia
+PL163L,PL163L,Coralloidiomyces digitatus,Coralloidiomyces,digitatus,Rhizophydiales,pine pollen,Peter M. Letcher,Argentina
+PNES1_4,PNES1_4,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+PNES1_5,PNES1_5,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+PNES1_6,PNES1_6,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+PNES2_1,PNES2_1,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+PNES2_2,PNES2_2,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+PNES2_3,PNES2_3,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+PNES2_5,PNES2_5,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+PNES2_6,PNES2_6,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,,,Tamilie Carvalho,Brazil
+PS01,PS01,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,pollen,Paige Strasko,United States
+PS02,PS02,Kappamyces,Kappamyces,,Rhizophydiales,pollen,Paige Strasko,United States
+PS03,PS03,Kappamyces,Kappamyces,,Rhizophydiales,pollen,Paige Strasko,United States
+PSW3,PSW3,Rhizophydium keratinophilum,Rhizophydium,keratinophilum,Rhizophydiales,,,
+Philippine_Isl_1,Philippine_Isl_1,Allomyces arbusculus,Allomyces,arbusculus,Blastocladiales,,,Philippines
+RKS32635,RKS32635,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Rana muscosa,Imani D. Russell,United States
+RKS32638,RKS32638,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Rana muscosa,Imani D. Russell,United States
+RKS32646,RKS32646,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Rana muscosa,Imani D. Russell,United States
+RKS32647,RKS32647,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Rana muscosa,Imani D. Russell,United States
+RKS32648,RKS32648,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Rana muscosa,Imani D. Russell,United States
+RT2,RT2,Rhizophlyctis rosea,Rhizophlyctis,rosea,Rhizophlyctidales,,Ronald Tolliver,
+RUF01,RUF01,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,,,
+RcorCA26025,RcorCA26025,Spizellomyces punctatus,Spizellomyces,punctatus,,Racocetra coralloides,,
+S1865.1,S1865.1,Sorochytrium milnesiophthora,Sorochytrium,milnesiophthora,Blastocladiales,Milnesium berladnicorum tardigrade in Parmelia saxatillis lichen,Alden C. Dirks,Finland
+S1865.3,S1865.3,Sorochytrium milnesiophthora,Sorochytrium,milnesiophthora,Blastocladiales,Milnesium berladnicorum tardigrade in Parmelia saxatillis lichen,Alden C. Dirks,Finland
+S1865.8,S1865.8,Sorochytrium milnesiophthora,Sorochytrium,milnesiophthora,Blastocladiales,Milnesium berladnicorum tardigrade in Parmelia saxatillis lichen,Alden C. Dirks,Finland
+SA186,SA186,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Amietia delalandii,Pria Ghosh,South Africa
+SA211,SA211,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Amietia delalandii,Pria Ghosh,South Africa
+SA286,SA286,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Amietia delalandii,Pria Ghosh,South Africa
+SANC3,SANC3,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Amietia quecketti,Ruhan Verster,South Africa
+SANC4,SANC4,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Amietia quecketti,Ruhan Verster,South Africa
+SANC9,SANC9,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Amietia quecketti,Ruhan Verster,South Africa
+SW1,SW1,Spizellomyces punctatus,Spizellomyces,punctatus,Spizellomycetales,pollen,,United States
+Sacum,Sacum,Spizellomyces acuminatus,Spizellomyces,acuminatus,Spizellomycetales,,,
+TANK3_6.8,TANK3_6.8,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,live Hymenochirus boettgeri,Tamilie Carvalho,United States
+TANK4_6.23,TANK4_6.23,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,live Hymenochirus boettgeri,Tamilie Carvalho,United States
+TC1,TC1,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,live Hymenochirus boettgeri,Tamilie Carvalho,United States
+TC2,TC2,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,live Hymenochirus boettgeri,Tamilie Carvalho,United States
+TC3,TC3,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,live Hymenochirus boettgeri,Tamilie Carvalho,United States
+TC4,TC4,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,live Hymenochirus boettgeri,Tamilie Carvalho,United States
+TC5,TC5,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,live Hymenochirus boettgeri,Tamilie Carvalho,United States
+TF5a1,TF5a1,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Alytes muletensis,Jaime Bosch,Spain
+TSK0536,TSK0536,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Lithobates catesbeianus,Imani D. Russell,United States
+TSK0540,TSK0540,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Lithobates catesbeianus,Imani D. Russell,United States
+TSK0542,TSK0542,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Lithobates catesbeianus,Imani D. Russell,United States
+TSK0543,TSK0543,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,Lithobates catesbeianus,Imani D. Russell,United States
+TST77,TST77,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,,Imani D. Russell,United States
+Texas_1,Texas_1,Allomyces arbusculus,Allomyces,arbusculus,Blastocladiales,,,United States
+UGa14,UGa14,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,,Jonathan Hulvey,
+UM0721,UM0721,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,,,
+UM802,UM802,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,,,
+UM803,UM803,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,,,
+UM805,UM805,Batrachochytrium dendrobatidis,Batrachochytrium,dendrobatidis,Rhizophydiales,,,
+UM1556,UM1556,Catenaria,Catenaria,,Blastocladiales,pollen,Timothy Y. James,United States
+UM1557,UM1557,Rhizophydium,Rhizophydium,,Rhizophydiales,pollen,Timothy Y. James,United States
+UM1558,UM1558,Cladochytrium replicatum,Cladochytrium,replicatum,Cladochytriales,pollen,Timothy Y. James,United States
+UM1559,UM1559,Gorgonomyces haynaldii,Gorgonomyces,haynaldii,Rhizophydiales,pollen,Timothy Y. James,United States
+UM1560,UM1560,,,,Chytridiales,green alga,Timothy Y. James,United States
+UM1561,UM1561,,,,,pollen,Timothy Y. James,United States
+UM1562,UM1562,Catenaria,Catenaria,,Blastocladiales,pollen,Timothy Y. James,United States
+UM1563,UM1563,Rhizophydium,Rhizophydium,,Rhizophydiales,pollen,D. Rabern Simmons,United States
+UM1564,UM1564,Rodmanochytrium,Rodmanochytrium,,Chytridiales,pollen,D. Rabern Simmons,United States
+UM1565,UM1565,Rhizophydium,Rhizophydium,,Rhizophydiales,pollen,D. Rabern Simmons,United States
+UM1566,UM1566,Catenaria,Catenaria,,Blastocladiales,snake skin,Timothy Y. James,United States
+UM1567,UM1567,Betamyces,Betamyces,,Rhizophydiales,,,
+UM1568,UM1568,Betamyces,Betamyces,,Rhizophydiales,,,
+UM1569,UM1569,Rhizophydium,Rhizophydium,,Rhizophydiales,,Timothy Y. James,United States
+UM1658,UM1658,,,,,Mougeotia,Timothy Y. James,
+UM1659,UM1659,,,,,,,
+UM1660,UM1660,,,,,,,
+UM1661,UM1661,,,,,,,
+UM1663,UM1663,,,,,,,
+UM1664,UM1664,,,,,,,
+UM1710,UM1710,Allomyces,Allomyces,,,,,
+UM1738,UM1738,Allomyces,Allomyces,,,,,
+UM1739,UM1739,,,,,Tardigrade,,
+UM1740,UM1740,Hyphochytrium catenoides,Hyphochytrium,catenoides,,Tardigrade,,
+UM1656/site 25,UM1656/site 25,Allomyces,Allomyces,,,,,
+UMBS22-C10,UMBS22-C10,Rhizophydium,Rhizophydium,,Rhizophydiales,Moribund algae (likely Spirogyra),Alison Harrington & Timothy Y. James,United States
+UMBS22-C27,UMBS22-C27,Boothiomyces,Boothiomyces,,,Pollen,Tamilie Carvalho,United States
+UMBS22-C32,UMBS22-C32,,,,,Shrimp chitin,Gustavo Henrique Jeronimo,United States
+UMBS22-C37,UMBS22-C37,Rhizoclosmatium globosum,Rhizoclosmatium,globosum,,Shrimp chitin,Gustavo Henrique Jeronimo,United States
+UMBS22-C38,UMBS22-C38,Rhizoclosmatium globosum,Rhizoclosmatium,globosum,,Shrimp chitin,Timothy Y. James,United States
+UMBS22-C4,UMBS22-C4,Boothiomyces,Boothiomyces,,,Pollen,Michelle Orozco-Quime,United States
+UMBS22-C48,UMBS22-C48,Boothiomyces,Boothiomyces,,,Pollen,Andrew Swafford,United States
+UMBS22-C49,UMBS22-C49,,,,,Pollen,Andrew Swafford,United States
+UMBS22-C50,UMBS22-C50,Rhizoclosmatium globosum,Rhizoclosmatium,globosum,,"Shrimp chitin, pollen",Andrew Swafford,United States
+UMBS22-C57,UMBS22-C57,Boothiomyces,Boothiomyces,,,Pollen,Mark Yacoub,United States
+UMBS22-C58,UMBS22-C58,Rhizophydium,Rhizophydium,,Rhizophydiales,Pollen,Tamilie Carvalho,United States
+UMBS22-C59,UMBS22-C59,Boothiomyces,Boothiomyces,,,Pollen,Alexandra Long,United States
+UMBS22-C60,UMBS22-C60,Alphamyces,Alphamyces,,Rhizophydiales,,Eva Schwarz,United States
+Uganda2,Uganda2,Allomyces arbusculus,Allomyces,arbusculus,Blastocladiales,,,Uganda
+WB228,WB228,Zopfochytrium polystomum,Zopfochytrium,polystomum,Chytridiales,onion skin,William Blackwell,United States
+WB266C,WB266C,Rhizoclosmatium sparsum,Rhizoclosmatium,sparsum,Chytridiales,chitin,William Blackwell,United States
+WB266D,WB266D,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,chitin,William Blackwell,United States
+WB266E,WB266E,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,chitin,William Blackwell,United States
+WB266F,WB266F,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,chitin,William Blackwell,United States
+WC1pine2,WC1pine2,,,,Spizellomycetales,,Jillian M. Myers,
+WJD101,WJD101,Triparticalcar equi,Triparticalcar,equi,Spizellomycetales,pine pollen,William J. Davis,United States
+WJD102,WJD102,Boothiomyces macroporosum,Boothiomyces,macroporosum,Rhizophydiales,pollen,William J. Davis,United States
+WJD105,WJD105,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,William J. Davis,United States
+WJD106,WJD106,Rhizophlyctis rosea,Rhizophlyctis,rosea,Rhizophlyctidales,cellulose,William J. Davis,United States
+WJD107,WJD107,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,William J. Davis,United States
+WJD108,WJD108,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,William J. Davis,United States
+WJD109,WJD109,Boothiomyces macroporosum,Boothiomyces,macroporosum,Rhizophydiales,pollen,William J. Davis,United States
+WJD110,WJD110,Boothiomyces macroporosum,Boothiomyces,macroporosum,Rhizophydiales,snake skin,William J. Davis,United States
+WJD111,WJD111,Rhizoclosmatium globosum,Rhizoclosmatium,globosum,Chytridiales,snake skin,William J. Davis,United States
+WJD112,WJD112,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,William J. Davis,United States
+WJD113,WJD113,Boothiomyces macroporosum,Boothiomyces,macroporosum,Rhizophydiales,pollen,William J. Davis,United States
+WJD114,WJD114,Fimicolochytrium,Fimicolochytrium,,Spizellomycetales,pollen,William J. Davis,United States
+WJD116,WJD116,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,chitin,William J. Davis,United States
+WJD117,WJD117,Boothiomyces,Boothiomyces,,Rhizophydiales,snake skin,William J. Davis,United States
+WJD118,WJD118,Boothiomyces macroporosum,Boothiomyces,macroporosum,Rhizophydiales,pollen,William J. Davis,United States
+WJD119,WJD119,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,pollen,William J. Davis,United States
+WJD120,WJD120,Rhizophydium,Rhizophydium,,Rhizophydiales,pollen,William J. Davis,United States
+WJD121,WJD121,Boothiomyces macroporosum,Boothiomyces,macroporosum,Rhizophydiales,pollen,William J. Davis,United States
+WJD122,WJD122,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,William J. Davis,United States
+WJD123,WJD123,Cladochytrium replicatum,Cladochytrium,replicatum,Cladochytriales,pollen,William J. Davis,United States
+WJD125,WJD125,Fimicolochytrium,Fimicolochytrium,,Spizellomycetales,pollen,William J. Davis,United States
+WJD126,WJD126,Rhizophydium brooksianum,Rhizophydium,brooksianum,Rhizophydiales,pollen,William J. Davis,United States
+WJD127,WJD127,Boothiomyces,Boothiomyces,,Rhizophydiales,pollen,William J. Davis,United States
+WJD128,WJD128,Boothiomyces,Boothiomyces,,Rhizophydiales,pollen,William J. Davis,United States
+WJD129,WJD129,Angulomyces argentinensis,Angulomyces,argentinensis,Rhizophydiales,pollen,William J. Davis,United States
+WJD131,WJD131,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,cellulose,William J. Davis,United States
+WJD132,WJD132,Globomyces pollinis-pini,Globomyces,pollinis-pini,Rhizophydiales,pollen,William J. Davis,United States
+WJD133,WJD133,Globomyces pollinis-pini,Globomyces,pollinis-pini,Rhizophydiales,pollen,William J. Davis,United States
+WJD134,WJD134,Terramyces,Terramyces,,Rhizophydiales,pollen,William J. Davis,United States
+WJD135,WJD135,Boothiomyces macroporosum,Boothiomyces,macroporosum,Rhizophydiales,pollen,William J. Davis,United States
+WJD137,WJD137,Angulomyces argentinensis,Angulomyces,argentinensis,Rhizophydiales,pollen,William J. Davis,United States
+WJD138,WJD138,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,William J. Davis,United States
+WJD139,WJD139,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,William J. Davis,United States
+WJD140,WJD140,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,William J. Davis,United States
+WJD141,WJD141,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,William J. Davis,United States
+WJD142,WJD142,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,William J. Davis,United States
+WJD143,WJD143,Rhizoclosmatium,Rhizoclosmatium,,Chytridiales,cellulose,William J. Davis,United States
+WJD145,WJD145,Rhizophydium,Rhizophydium,,Rhizophydiales,pollen,William J. Davis,United States
+WJD146,WJD146,,,,,pollen,William J. Davis,United States
+WJD147,WJD147,Powellomyces,Powellomyces,,Spizellomycetales,pollen,William J. Davis,United States
+WJD148,WJD148,Fimicolochytrium jonesii,Fimicolochytrium,jonesii,Spizellomycetales,pollen,William J. Davis,United States
+WJD150,WJD150,Paranamyces uniporus,Paranamyces,uniporus,Rhizophydiales,pollen,William J. Davis,United States
+WJD151,WJD151,Powellomyces,Powellomyces,,Spizellomycetales,pollen,William J. Davis,United States
+WJD152,WJD152,Fimicolochytrium jonesii,Fimicolochytrium,jonesii,Spizellomycetales,pollen,William J. Davis,United States
+WJD155,WJD155,Rhizoclosmatium globosum,Rhizoclosmatium,globosum,Chytridiales,cellulose,William J. Davis,United States
+WJD156,WJD156,Triparticalcar equi,Triparticalcar,equi,Spizellomycetales,pine pollen,William J. Davis,United States
+WJD157,WJD157,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,William J. Davis,United States
+WJD158,WJD158,Paranamyces uniporus,Paranamyces,uniporus,Rhizophydiales,pollen,William J. Davis,United States
+WJD160,WJD160,Fimicolochytrium,Fimicolochytrium,,Spizellomycetales,pollen,William J. Davis,United States
+WJD161,WJD161,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,William J. Davis,United States
+WJD162,WJD162,Kappamyces,Kappamyces,,Rhizophydiales,pollen,William Blackwell,United States
+WJD165,WJD165,Boothiomyces macroporosum,Boothiomyces,macroporosum,Rhizophydiales,pollen,William J. Davis,United States
+WJD166,WJD166,Fimicolochytrium,Fimicolochytrium,,Spizellomycetales,pollen,William J. Davis,United States
+WJD167,WJD167,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,William J. Davis,United States
+WJD170,WJD170,Borealophlyctis nickersoniae,Borealophlyctis,nickersoniae,Rhizophlyctidales,pine pollen,William J. Davis,United States
+WJD171,WJD171,Borealophlyctis nickersoniae,Borealophlyctis,nickersoniae,Rhizophlyctidales,pine pollen,William J. Davis,United States
+WJD172,WJD172,Operculomyces laminatus,Operculomyces,laminatus,Rhizophydiales,pollen,William J. Davis,United States
+WJD178,WJD178,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,cellulose,William J. Davis,United States
+WJD179,WJD179,Gaertneriomyces semiglobifer,Gaertneriomyces,semiglobifer,Spizellomycetales,pollen,William J. Davis,United States
+WJD182,WJD182,Rhizoclosmatium,Rhizoclosmatium,,Chytridiales,cellulose,William J. Davis,United States
+WJD183,WJD183,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,dragonfly wing,William J. Davis,United States
+WJD185,WJD185,Rhizoclosmatium sparsum,Rhizoclosmatium,sparsum,Chytridiales,dragonfly wing,William J. Davis,United States
+WJD186,WJD186,Fayochytriomyces spinosus,Fayochytriomyces,spinosus,Chytridiales,cellulose,William J. Davis,United States
+WJD189,WJD189,Kappamyces,Kappamyces,,Rhizophydiales,pollen,William J. Davis,United States
+WJD190,WJD190,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,pollen,William J. Davis,United States
+WJD193,WJD193,Paranamyces uniporus,Paranamyces,uniporus,Rhizophydiales,keratin,William J. Davis,United States
+WJD194,WJD194,Terramyces,Terramyces,,Rhizophydiales,cellulose,William J. Davis,
+WJD195,WJD195,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,pollen,William J. Davis,
+WJD196,WJD196,Betamyces,Betamyces,,Rhizophydiales,pollen,William J. Davis,
+WJD197,WJD197,Rhizophlyctis rosea,Rhizophlyctis,rosea,Rhizophlyctidales,cellulose,William J. Davis,United States
+WJD201,WJD201,,,,,pollen,William J. Davis,United States
+WJD202,WJD202,Boothiomyces,Boothiomyces,,Rhizophydiales,pollen,William J. Davis,United States
+WJD203,WJD203,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,pollen,William J. Davis,United States
+WJD205,WJD205,Rhizoclosmatium globosum,Rhizoclosmatium,globosum,Chytridiales,Daphnia,William J. Davis,United States
+WJD209,WJD209,Asterophlyctis sarcoptoides,Asterophlyctis,sarcoptoides,Chytridiales,pollen,William J. Davis,United States
+WJD212,WJD212,Rhizoclosmatium,Rhizoclosmatium,,Chytridiales,cellulose,William J. Davis,United States
+WJD215,WJD215,Rhizoclosmatium,Rhizoclosmatium,,Chytridiales,cellulose,William J. Davis,United States
+WJD221,WJD221,Blastocladiella,Blastocladiella,,Blastocladiales,pollen,William J. Davis,United States
+WJD222,WJD222,,,,,cellulose/pollen,William J. Davis,United States
+WJD224,WJD224,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,chitin,William J. Davis,United States
+WJD225,WJD225,,,,,Daphnia,William J. Davis,United States
+WJD229,WJD229,,,,,sesame seed,William J. Davis,United States
+WJD231,WJD231,Monoblepharella,Monoblepharella,,Monoblepharidales,sesame seed,William J. Davis,United States
+WJD234,WJD234,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,sesame seed,William J. Davis,United States
+WJD235,WJD235,,,,,Amoeba,William J. Davis,United States
+WJD236,WJD236,,,,,keratin,William J. Davis,United States
+WJD178P,WJD178P,Geranomyces variabilis,Geranomyces,variabilis,Spizellomycetales,cellulose,William J. Davis,United States
+YHK116,YHK116,Blastocladia pringsheimii,Blastocladia,pringsheimii,Blastocladiales,tomato,Yi-Hong Ke,United States
+YHK117,YHK117,Blastocladia pringsheimii,Blastocladia,pringsheimii,Blastocladiales,tomato,Yi-Hong Ke,United States
+cPGA009,cPGA009,Rhizoclosmatium globosum,Rhizoclosmatium,globosum,Chytridiales,chitin,Joyce E. Longcore,United States
+cPGA016,cPGA016,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,Joyce E. Longcore,United States
+cPGA017,cPGA017,Chytriomyces,Chytriomyces,,Chytridiales,pollen,Joyce E. Longcore,United States
+cPGA020,cPGA020,,,,Chytridiales,pollen,Joyce E. Longcore,United States
+cPGA023,cPGA023,,,,Chytridiales,chitin,Joyce E. Longcore,United States
+cPGA024,cPGA024,Avachytrium,Avachytrium,,Chytridiales,pollen,Joyce E. Longcore,United States
+cPGA025,cPGA025,,,,Chytridiales,pollen,Joyce E. Longcore,United States
+cPGA027,cPGA027,Avachytrium,Avachytrium,,Chytridiales,chitin,Joyce E. Longcore,United States
+cPGA028,cPGA028,Rhizoclosmatium pessaminum,Rhizoclosmatium,pessaminum,Chytridiales,chitin,Joyce E. Longcore,United States
+cPGA037,cPGA037,Urceomyces sphaerocarpum,Urceomyces,sphaerocarpum,Rhizophydiales,pollen,Joyce E. Longcore,United States
+cPGA038,cPGA038,Rhizoclosmatium globosum,Rhizoclosmatium,globosum,Chytridiales,chitin,Joyce E. Longcore,United States
+cPGA039,cPGA039,,,,Chytridiales,chitin,Joyce E. Longcore,United States
+cPGA040,cPGA040,Terramyces,Terramyces,,Rhizophydiales,pollen,Joyce E. Longcore,United States
+cPGA043,cPGA043,,,,Chytridiales,pollen,Joyce E. Longcore,United States
+cPGA044,cPGA044,Betamyces,Betamyces,,Rhizophydiales,pollen,Joyce E. Longcore,United States
+cPGA045,cPGA045,,,,Cladochytriales,onion skin,Joyce E. Longcore,United States
+cPGA046,cPGA046,Betamyces,Betamyces,,Rhizophydiales,pollen,Joyce E. Longcore,United States
+cPGA048,cPGA048,,,,Chytridiales,pollen,Joyce E. Longcore,United States
+cPGA049,cPGA049,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,Joyce E. Longcore,United States
+cPGA050,cPGA050,Betamyces,Betamyces,,,pollen,Joyce E. Longcore,United States
+cPGA053,cPGA053,Globomyces pollinis-pini,Globomyces,pollinis-pini,Rhizophydiales,pollen,Joyce E. Longcore,United States
+cPGA054,cPGA054,Urceomyces,Urceomyces,,Chytridiales,pollen,Joyce E. Longcore,United States
+cPGA057,cPGA057,Rhizoclosmatium globosum,Rhizoclosmatium,globosum,Chytridiales,chitin,Joyce E. Longcore,United States
+cPGA058,cPGA058,Rhizoclosmatium pessaminum,Rhizoclosmatium,pessaminum,Chytridiales,chitin,Joyce E. Longcore,United States
+cPGA059,cPGA059,Rhizoclosmatium pessaminum,Rhizoclosmatium,pessaminum,Chytridiales,chitin,Joyce E. Longcore,United States
+cPGA060,cPGA060,Rhizoclosmatium pessaminum,Rhizoclosmatium,pessaminum,Chytridiales,pollen,Joyce E. Longcore,United States
+cPGA065,cPGA065,Avachytrium,Avachytrium,,,pollen,Joyce E. Longcore,United States
+cPGA067,cPGA067,Chytriomyces,Chytriomyces,,,pollen,Joyce E. Longcore,United States
+cPGA069,cPGA069,Urceomyces,Urceomyces,,,pollen,Joyce E. Longcore,United States
+cPGA071,cPGA071,Siphonaria,Siphonaria,,Chytridiales,chitin,Joyce E. Longcore,United States
+cPGA072,cPGA072,,,,,pollen,Joyce E. Longcore,United States
+cPGA073,cPGA073,Gorgonomyces haynaldii,Gorgonomyces,haynaldii,Rhizophydiales,pollen,Joyce E. Longcore,United States
+cPGA074,cPGA074,,,,,pollen,Joyce E. Longcore,United States
+cPGA076,cPGA076,Kappamyces,Kappamyces,,Rhizophydiales,chitin,Joyce E. Longcore,United States
+cPGA077,cPGA077,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,Joyce E. Longcore,United States
+cPGA078,cPGA078,Terramyces,Terramyces,,Chytridiales,pollen,Joyce E. Longcore,United States
+cPGA079,cPGA079,Chytriomyces,Chytriomyces,,Chytridiales,chitin,Joyce E. Longcore,United States
+cPGA080,cPGA080,Rhizoclosmatium globosum,Rhizoclosmatium,globosum,Chytridiales,chitin,Joyce E. Longcore,United States
+cPGA082,cPGA082,Rhizoclosmatium globosum,Rhizoclosmatium,globosum,Chytridiales,chitin,Joyce E. Longcore,United States
+cPGA083,cPGA083,Rhizoclosmatium globosum,Rhizoclosmatium,globosum,Chytridiales,chitin,Joyce E. Longcore,United States
+cPGA084,cPGA084,Terramyces,Terramyces,,,pollen,Joyce E. Longcore,United States
+cPGA085,cPGA085,Nowakowskiella,Nowakowskiella,,Cladochytriales,onion skin,Joyce E. Longcore,United States
+cPGA086,cPGA086,,,,Chytridiales,chitin,Joyce E. Longcore,United States
+cPGA087,cPGA087,Rhizoclosmatium globosum,Rhizoclosmatium,globosum,Chytridiales,chitin,Joyce E. Longcore,United States
+cPGA089,cPGA089,Gorgonomyces haynaldii,Gorgonomyces,haynaldii,Rhizophydiales,pollen,Joyce E. Longcore,United States
+cPGA090,cPGA090,Avachytrium,Avachytrium,,Chytridiales,chitin,Joyce E. Longcore,United States
+cPGA091,cPGA091,Rhizoclosmatium pessaminum,Rhizoclosmatium,pessaminum,Chytridiales,pollen,Joyce E. Longcore,United States
+cPGA092,cPGA092,,,,Chytridiales,chitin,Joyce E. Longcore,United States
+cPGA093,cPGA093,Rhizoclosmatium globosum,Rhizoclosmatium,globosum,Chytridiales,onion skin,Joyce E. Longcore,United States
+cPGA094,cPGA094,Protrudomyces,Protrudomyces,,Rhizophydiales,pollen,Joyce E. Longcore,United States
+cPGA095,cPGA095,,,,,onion skin,Joyce E. Longcore,United States
+cPGA096,cPGA096,Chytriomyces hyalinus,Chytriomyces,hyalinus,,pollen,Joyce E. Longcore,United States
+cPGA097,cPGA097,Rhizophydium,Rhizophydium,,Rhizophydiales,pollen,Joyce E. Longcore,United States
+cPGA098,cPGA098,,,,Rhizophydiales,onion skin,Joyce E. Longcore,United States
+cPGA099,cPGA099,,,,Cladochytriales,onion skin,Joyce E. Longcore,United States
+cPGA100,cPGA100,Nowakowskiella,Nowakowskiella,,Cladochytriales,onion skin,Joyce E. Longcore,United States
+cPGA101,cPGA101,Siphonaria,Siphonaria,,Chytridiales,pollen,Joyce E. Longcore,United States
+cPGA102,cPGA102,Rhizoclosmatium pessaminum,Rhizoclosmatium,pessaminum,Chytridiales,pollen,Joyce E. Longcore,United States
+cPGA103,cPGA103,Protrudomyces,Protrudomyces,,Rhizophydiales,pollen,Joyce E. Longcore,United States
+cPGA104,cPGA104,,,,Rhizophydiales,cellophane,Joyce E. Longcore,United States
+cPGA105,cPGA105,,,,,cellophane,Joyce E. Longcore,United States
+cPGA106,cPGA106,Rhizophydium,Rhizophydium,,Rhizophydiales,cellophane,Joyce E. Longcore,United States
+cPGA107,cPGA107,Chytriomyces hyalinus,Chytriomyces,hyalinus,,cellophane,Joyce E. Longcore,United States
+cPGA108,cPGA108,Siphonaria,Siphonaria,,Chytridiales,chitin,Joyce E. Longcore,United States
+cPGA110,cPGA110,Chytriomyces hyalinus,Chytriomyces,hyalinus,,pollen,Joyce E. Longcore,United States
+cPGA111,cPGA111,Siphonaria,Siphonaria,,,chitin,Joyce E. Longcore,United States
+cPGA112,cPGA112,Rhizoclosmatium,Rhizoclosmatium,,Chytridiales,chitin,Joyce E. Longcore,United States
+cPGA113,cPGA113,Betamyces,Betamyces,,Rhizophydiales,chitin,Joyce E. Longcore,United States
+cPGA114,cPGA114,Lacustromyces hiemalis,Lacustromyces,hiemalis,Polychytriales,chitin,Joyce E. Longcore,United States
+cPGA115,cPGA115,Siphonaria,Siphonaria,,,pollen & chitin,Joyce E. Longcore,United States
+cPGA117,cPGA117,Siphonaria,Siphonaria,,Chytridiales,pollen & chitin,Joyce E. Longcore,United States
+cPGA118,cPGA118,Siphonaria,Siphonaria,,Chytridiales,pollen,Joyce E. Longcore,United States
+cPGA119,cPGA119,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,Joyce E. Longcore,United States
+cPGA120,cPGA120,Chytriomyces hyalinus,Chytriomyces,hyalinus,Chytridiales,pollen,Joyce E. Longcore,United States
+cPGA121,cPGA121,Urceomyces,Urceomyces,,Rhizophydiales,pollen,Joyce E. Longcore,United States
+cPGA122,cPGA122,Chytriomyces hyalinus,Chytriomyces,hyalinus,,onion skin,Joyce E. Longcore,United States
+cPGA124,cPGA124,Rhizoclosmatium,Rhizoclosmatium,,,pollen,Joyce E. Longcore,United States
+cPGA125,cPGA125,Chytriomyces hyalinus,Chytriomyces,hyalinus,,mixed,Joyce E. Longcore,United States
+cPGA126,cPGA126,Siphonaria,Siphonaria,,,chitin,Joyce E. Longcore,United States
+cPGA127,cPGA127,Avachytrium,Avachytrium,,Chytridiales,pollen & chitin,Joyce E. Longcore,United States
+cPGA128,cPGA128,Rhizoclosmatium globosum,Rhizoclosmatium,globosum,,chitin,Joyce E. Longcore,United States
+cPGA129,cPGA129,Avachytrium,Avachytrium,,,chitin,Joyce E. Longcore,United States
+cPGA130,cPGA130,,,,,pollen,Joyce E. Longcore,United States
+cPGA131,cPGA131,Avachytrium,Avachytrium,,Rhizophydiales,pollen,Joyce E. Longcore,United States
+cPGA132,cPGA132,,,,Rhizophydiales,pollen,Joyce E. Longcore,United States
+cPGA134,cPGA134,Siphonaria,Siphonaria,,Rhizophydiales,chitin,Joyce E. Longcore,United States
+cPGA135,cPGA135,Terramyces,Terramyces,,,chitin,Joyce E. Longcore,United States
+cPGA136,cPGA136,Rhizoclosmatium globosum,Rhizoclosmatium,globosum,,pollen,Joyce E. Longcore,United States
+cPGA137,cPGA137,Terramyces,Terramyces,,,pollen,Joyce E. Longcore,United States
+cPGA138,cPGA138,,,,Rhizophydiales,pollen,Joyce E. Longcore,United States
+cPGA139,cPGA139,Betamyces,Betamyces,,,chitin,Joyce E. Longcore,United States
+cPGA140,cPGA140,,,,,chitin,Joyce E. Longcore,United States
+cPGA141,cPGA141,Siphonaria,Siphonaria,,Chytridiales,chitin,Joyce E. Longcore,United States
+cPGA144,cPGA144,Gorgonomyces haynaldii,Gorgonomyces,haynaldii,,pollen,Joyce E. Longcore,United States
+cPGA145,cPGA145,Rhizoclosmatium sparsum,Rhizoclosmatium,sparsum,,chitin,Joyce E. Longcore,United States
+cPGA147,cPGA147,Gorgonomyces haynaldii,Gorgonomyces,haynaldii,,,Joyce E. Longcore,United States
+cPGA148,cPGA148,Chytriomyces hyalinus,Chytriomyces,hyalinus,,chitin,Joyce E. Longcore,United States
+cPGA149,cPGA149,Chytriomyces hyalinus,Chytriomyces,hyalinus,,pollen,Joyce E. Longcore,United States
+cPGA150,cPGA150,Gorgonomyces haynaldii,Gorgonomyces,haynaldii,,pollen,Joyce E. Longcore,United States
+cPGA151,cPGA151,Rhizoclosmatium sparsum,Rhizoclosmatium,sparsum,,pollen,Joyce E. Longcore,United States
+cPGA152,cPGA152,Betamyces,Betamyces,,,chitin,Joyce E. Longcore,United States
+cPGA153,cPGA153,,,,,chitin,Joyce E. Longcore,United States
+cPGA155,cPGA155,Gorgonomyces haynaldii,Gorgonomyces,haynaldii,,onion skin,Joyce E. Longcore,United States
+cPGA156,cPGA156,Nowakowskiella,Nowakowskiella,,,onion skin,Joyce E. Longcore,United States
+cPGA157,cPGA157,Terramyces,Terramyces,,,pollen,Joyce E. Longcore,United States
+cPGA158,cPGA158,,,,,chitin,Joyce E. Longcore,United States
+cPGA159,cPGA159,Kappamyces laurelensis,Kappamyces,laurelensis,Rhizophydiales,chitin,Joyce E. Longcore,United States
+cPGA160,cPGA160,Kappamyces,Kappamyces,,Rhizophydiales,pollen,Joyce E. Longcore,United States
+cPGA161,cPGA161,Rhizoclosmatium globosum,Rhizoclosmatium,globosum,,chitin,Joyce E. Longcore,United States
+cPGA162,cPGA162,Siphonaria,Siphonaria,,,chitin,Joyce E. Longcore,United States
+cPGA163,cPGA163,Rhizoclosmatium globosum,Rhizoclosmatium,globosum,,chitin,Joyce E. Longcore,United States
+cPGA164,cPGA164,,,,,chitin,Joyce E. Longcore,United States
+cPGA165,cPGA165,Globomyces pollinis-pini,Globomyces,pollinis-pini,,pollen,Joyce E. Longcore,United States
+cPGA166,cPGA166,Betamyces,Betamyces,,,pollen,Joyce E. Longcore,United States
+cPGA167,cPGA167,Rhizophydium,Rhizophydium,,Rhizophydiales,onion skin,Joyce E. Longcore,United States
+cPGA168,cPGA168,,,,,chitin,Joyce E. Longcore,United States
+cPGA169,cPGA169,Nowakowskiella,Nowakowskiella,,,onion skin,Joyce E. Longcore,United States
+cPGA170,cPGA170,Cladochytrium,Cladochytrium,,,corn husk,Joyce E. Longcore,United States
+cPGA171,cPGA171,Rhizophydium,Rhizophydium,,Rhizophydiales,pollen,Joyce E. Longcore,United States
