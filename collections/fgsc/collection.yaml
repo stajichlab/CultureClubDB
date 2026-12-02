@@ -1,0 +1,12 @@
+id: fgsc
+code: FGSC
+label: Fungal Genetics Stock Center
+home: https://www.fgsc.net/
+link: https://www.fgsc.net/strain_detail.php?id={rid}
+csv: fgsc.csv
+id_col: strain_id
+name_col: species
+record_id_col: record_id
+group_col: group
+extra: {reporting_genes: Reporting genes, allele: Allele, alt_stock_no: Alt. stock no., notes: Notes}
+source: https://www.fgsc.net/catalog.php        # scraped by `python -m cultureclubdb.scrape` (jobs/scrape_collection.sh)

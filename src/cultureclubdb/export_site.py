@@ -1,21 +1,23 @@
 """Compact a build directory into the single file the search page loads (site/data/site.json).
 
-    python -m cultureclubdb.export_site BUILD_DIR OUT_DIR
+    python -m cultureclubdb.export_site BUILD_DIR OUT_DIR [COLLECTIONS_DIR]
 
 Short keys keep the download small. Taxonomy synonyms are flattened per strain (`sy`) so one text index finds old names;
-the full per-taxon tables stay in taxa.json. The collection code map is embedded so the browser and the build agree on aliases.
+the full per-taxon tables stay in taxa.json. Other collections (collections/<id>/) are appended as extra
+records keyed CODE:ID with `gp` (category), `ri` (record id for the link template) and `x` ([label, value] pairs). The collection code map is embedded so the browser and the build agree on aliases.
 """
 import json
 import sys
 from pathlib import Path
 
 from .build import load_registry
+from .collections import load_collections, site_rows
 
 ACK = "Microbial strains used in this work were provided by the USDA-ARS Culture Collection (NRRL)."
 COLLECTION = {"nrrl_fungi": "fungi", "nrrl_prokaryote": "prokaryote", "nrrl_patent": "patent"}
 
 
-def export(build_dir, out_dir):
+def export(build_dir, out_dir, collections_dir=None):
     b, out = Path(build_dir), Path(out_dir)
     recs = json.loads((b / "strains.json").read_text())
     manifest = json.loads((b / "manifest.json").read_text())
@@ -46,9 +48,17 @@ def export(build_dir, out_dir):
         if st:
             row["st"] = st
         rows.append(row)
-    meta = {"built_utc": manifest["built_utc"], "records": len(rows), "by_group": manifest["by_group"],
+    extra_sources = []
+    for coll in load_collections(collections_dir) if collections_dir else []:
+        m = coll["meta"]
+        idx = len(srcs) + len(extra_sources)
+        rows.extend(site_rows(coll, idx))
+        extra_sources.append({"id": m["id"], "collection": m["id"], "label": m["label"], "code": m["code"], "public": True,
+                              "home": m.get("home", ""), "link": m["link"], "file": m["csv"], "sha256": coll["sha256"],
+                              "rows_used": len(coll["rows"])})
+    meta = {"built_utc": manifest["built_utc"], "records": len(rows), "by_group": {**manifest["by_group"], "public": manifest["by_group"].get("public", 0) + sum(s["rows_used"] for s in extra_sources)},
             "sources": [{"id": s, "collection": COLLECTION.get(s, "internal"), "public": s in COLLECTION,
-                         **{k: manifest["sources"][s][k] for k in ("file", "sha256", "rows_used")}} for s in srcs],
+                         **{k: manifest["sources"][s][k] for k in ("file", "sha256", "rows_used")}} for s in srcs] + extra_sources,
             "taxonomy": manifest.get("taxonomy", {}).get("names_dmp", {}), "acknowledgement": ACK,
             "exclude_nonpublic": manifest.get("exclude_nonpublic", False),
             "codes": {c: n for c, n in load_registry()}}
@@ -58,5 +68,5 @@ def export(build_dir, out_dir):
 
 
 if __name__ == "__main__":
-    m = export(sys.argv[1], sys.argv[2])
+    m = export(sys.argv[1], sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else None)
     print(f"site.json: {m['records']} records, {m['by_group']}")

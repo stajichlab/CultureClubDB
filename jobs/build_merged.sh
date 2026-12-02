@@ -4,6 +4,7 @@
 #SBATCH -o %x-%j.log
 #SBATCH --mail-type=END,FAIL
 # Merge the archived catalogs (+ the 2014 internal CSV unless NONPUBLIC_EXCLUDE=1) into build/<tag>/.
+# COLLECTIONS=1 also adds the other collections in collections/ (FGSC, ...) to the site bundle.
 # usage: RAW=~/projects/NRRL/raw/2026-12-01 sbatch jobs/build_merged.sh
 set -euo pipefail
 PROJ=~/projects/NRRL
@@ -18,6 +19,6 @@ if [ "${NONPUBLIC_EXCLUDE:-0}" = 1 ]; then EXTRA+=(--exclude-nonpublic); OUT=$OU
 cd "$REPO"
 uv run python -I -m cultureclubdb.build --fungi "$RAW"/Fungi_Catalog*.xlsx --prokaryote "$RAW"/Porkaryote_Catalog*.xlsx \
     --patent "$RAW"/patent_in_catalog*.xlsx "${EXTRA[@]}" --names-dmp "$NAMES_DMP" --out "$OUT"
-uv run python -I -m cultureclubdb.export_site "$OUT" "$OUT/site_data"
+uv run python -I -m cultureclubdb.export_site "$OUT" "$OUT/site_data" $([ "${COLLECTIONS:-0}" = 1 ] && echo "$REPO/collections")
 ls -la "$OUT" "$OUT/site_data"
 gzip -c "$OUT/site_data/site.json" | wc -c | awk '{printf "site.json gzip bytes: %d\n", $1}'
