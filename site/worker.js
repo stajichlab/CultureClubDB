@@ -31,7 +31,7 @@ const synText = (r) => (r.t && D.taxa[r.t] ? [D.taxa[r.t][0], ...D.taxa[r.t][1]]
 
 async function init(url) {
   const t0 = performance.now();
-  const res = await fetch(url);
+  const res = await fetch(url, { cache: "no-cache" });   // revalidate (ETag): a new release shows up without a hard refresh, and an unchanged file is not downloaded again
   const buf = await res.arrayBuffer();
   const t1 = performance.now();
   D = JSON.parse(new TextDecoder().decode(buf));
