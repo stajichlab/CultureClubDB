@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About CultureClubDB</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1><a href="index.html">CultureClubDB</a></h1>
+  <p class="tag">Data sources, citation and how this site works.</p>
+</header>
+<main>
+  <h2>Data sources</h2>
+  <ul>
+    <li><strong>USDA-ARS Culture Collection (NRRL) catalogs</strong>: the Fungi, Prokaryote and Patent deposit catalogs published at
+      <a href="https://apps.ars.usda.gov/nrrl/">apps.ars.usda.gov/nrrl</a>. Each release of this site records the catalog files it was built from
+      (file name, size and SHA-256) in its data bundle.</li>
+    <li><strong>NCBI Taxonomy</strong> (<a href="https://www.ncbi.nlm.nih.gov/taxonomy">ncbi.nlm.nih.gov/taxonomy</a>): taxon identifiers and former
+      names (synonyms), so a strain can be found by an old name. Names are linked only when they match a single taxon; ambiguous names are left unlinked.</li>
+  </ul>
+  <p>Please acknowledge the collection when you use these strains: <em>"Microbial strains used in this work were provided by the USDA-ARS Culture Collection (NRRL)."</em></p>
+
+  <h2>How records are combined</h2>
+  <ul>
+    <li>One record per NRRL accession. A bare number (<code>1234</code>), <code>Y-1234</code>, <code>B-1234</code> and so on are different strains.</li>
+    <li>A strain listed in more than one catalog is merged into one record, and every source is kept.</li>
+    <li>Cross-references such as <code>ATCC 22738</code> or <code>IFO 1234</code> are searchable. Historic codes are normalized
+      (IFO to NBRC, CCRC to BCRC, NCIB to NCIMB, DSMZ to DSM).</li>
+    <li>Countries are normalized so <code>USA</code> and <code>United States</code> match. The catalog's own value is shown on the strain page when it differs.</li>
+    <li>Entries we could not interpret are kept as "other designations" and are never discarded.</li>
+  </ul>
+
+  <h2>Cite</h2>
+  <p>Stajich JE. CultureClubDB: a searchable index of culture-collection strains. <a href="https://github.com/stajichlab/CultureClubDB">github.com/stajichlab/CultureClubDB</a>. Cite the release date shown in the page footer.</p>
+
+  <h2>Notes</h2>
+  <ul>
+    <li>This is an independent index. It is not operated or endorsed by USDA-ARS. For ordering strains and for the authoritative record, use the NRRL site.</li>
+    <li>Catalog entries can contain errors. Where two catalogs disagree about a strain we keep both names (see "Former / other names") and report the conflict in the build data.</li>
+    <li>Search runs entirely in your browser. Nothing you type is sent anywhere.</li>
+    <li>Code: <a href="https://github.com/stajichlab/CultureClubDB">stajichlab/CultureClubDB</a>. Search uses <a href="https://github.com/lucaong/minisearch">MiniSearch</a> (MIT).
+      To report a problem, open an issue there.</li>
+  </ul>
+</main>
+</body>
+</html>

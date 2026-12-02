@@ -1,0 +1,39 @@
+# Deploy the static site to GitHub Pages.
+# The page code lives in site/; the data bundle lives in data/site.json and arrives only through a reviewed
+# `data/<release>` pull request (see docs/deploy.md). The guard below refuses to publish non-public records.
+name: Deploy Pages
+on:
+  push:
+    branches: [main]
+    paths: ["site/**", "data/site.json", ".github/workflows/pages.yml", "tools/check_public_bundle.py"]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refuse non-public data
+        run: python3 tools/check_public_bundle.py data/site.json
+      - name: Assemble site
+        run: |
+          mkdir _site
+          cp -r site/. _site/
+          rm -rf _site/data
+          mkdir _site/data
+          cp data/site.json _site/data/site.json
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4

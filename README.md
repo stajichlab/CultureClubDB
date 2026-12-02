@@ -4,7 +4,7 @@ A searchable, static-hostable database of culture-collection strains. Phase 1 is
 (fungi, prokaryotes, patent deposits); later phases cross-reference NCBI BioSample alternate accessions, UNITE and RefSeq
 targeted-loci ITS/rDNA so one strain identifier finds everything known about it.
 
-Status: **Phase 1** (search page working on the merged NRRL data; not deployed).
+Status: **Phase 1** (search page working on the merged NRRL data). Deploy path: `docs/deploy.md`.
 
 - Design brief: `docs/design_brief.md`; design plan: `docs/design_plan.md`.
 - Sources are declared in `config/sources.yaml`. A source with `public: false` (the 2014 internal NRRL export,
