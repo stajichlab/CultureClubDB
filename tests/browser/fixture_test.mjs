@@ -66,7 +66,7 @@ export default async function run(page) {
   await act(() => page.setChecked('#f-prokaryote', false));
   eq('collection filter excludes them', await page.locator('.row a.acc').count(), 0);
   await act(() => page.setChecked('#f-prokaryote', true));
-  r = await q(''); check('browse mode shows the public total', /^15 results/.test(r.status), r.status);
+  r = await q(''); check('browse mode shows the public total', /^18 results/.test(r.status), r.status);
   r = await q('zzzzqq'); check('no match message', /No matches/.test(r.html) && /^0 results/.test(r.status), r.status);
 
   // other collections (FGSC fixture rows)
