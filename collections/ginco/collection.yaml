@@ -1,0 +1,11 @@
+id: ginco
+code: DAOMC
+label: Canadian Collection of Arbuscular Mycorrhizal Fungi (CCAMF), GINCO in vitro collection
+home: https://agriculture.canada.ca/en/science/collections/canadian-collection-arbuscular-mycorrhizal-fungi
+link: https://agriculture.canada.ca/en/science/collections/canadian-collection-arbuscular-mycorrhizal-fungi#{rid}
+csv: ginco.csv
+id_col: strain_id
+name_col: name
+record_id_col: anchor
+extra: {country: Country, region: Region, bccm_id: BCCM ID, other_id: Other ID, mycobank_id: MycoBank ID, notes: Notes}
+source: the catalogue table on the CCAMF page (Agriculture and Agri-Food Canada); read by `python -m cultureclubdb.scrape ginco`. The collection asks that publications cite the DAOMC number.

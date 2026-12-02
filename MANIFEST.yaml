@@ -183,6 +183,23 @@ sources:
     notes: only Saccharomyces is in this file; other genera of the collection are not listed.
     wanted: "the rest of the collection (all strain IDs start with UCDFST). Its online ordering search, https://phaffcollection.ucdavis.edu/search-online-ordering, answers automated requests with a Cloudflare block (HTTP 403, 2026-12-02), so it is not fetched by tools. Options: ask the curators for an export, or save the result pages by hand and parse them."
 
+  - id: ginco
+    label: Canadian Collection of Arbuscular Mycorrhizal Fungi (CCAMF), GINCO in vitro collection (DAOMC numbers)
+    status: in-use
+    public: true
+    method: scrape
+    owner: Agriculture and Agri-Food Canada (AAFC), Canadian Collection of Fungal Cultures
+    landing: https://agriculture.canada.ca/en/science/collections/canadian-collection-arbuscular-mycorrhizal-fungi
+    data_file: collections/ginco/ginco.csv
+    files:
+      - {name: CCAMF catalogue page, url: "https://agriculture.canada.ca/en/science/collections/canadian-collection-arbuscular-mycorrhizal-fungi", retrieved: "2026-12-02", note: "one page, robots.txt allows"}
+    command: uv run python -m cultureclubdb.scrape ginco --cache CACHEDIR --out collections/ginco/ginco.csv
+    cadence: on demand (a small catalogue; the page shows a Date modified line)
+    refresh: rerun the command with --refresh, then python tools/manifest.py update
+    terms: Government of Canada web content. The collection asks that publications cite the DAOMC number; cultures are supplied under its Material Transfer Agreement. Owner asked for inclusion (2026-12-02).
+    contact: aafc.ccamf-cccma.aac@agr.gc.ca (CCAMF)
+    notes: this is only the GINCO catalogue (16 strains). The wider DAOM / Canadian Collection of Fungal Cultures is not covered. Strains are keyed DAOMC:<number>; the page also lists BCCM (MUCL) numbers and MycoBank IDs.
+
   - id: biosample_aliases
     label: NCBI BioSample strain aliases
     status: planned

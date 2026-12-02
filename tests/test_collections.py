@@ -178,3 +178,16 @@ def test_phaff_rows():
     import pytest
     with pytest.raises(ValueError, match="expected columns"):
         ph.parse_rows([["a", "b"], ["1", "2"]])
+
+
+def test_ginco_table():
+    from cultureclubdb.scrape import ginco
+    rows = ginco.parse((FIX.parent / "ginco_table.html").read_text())
+    by = {r["strain_id"]: r for r in rows}
+    assert set(by) == {"300090", "227022", "300007"}
+    assert by["300090"]["name"] == "Entrophospora lamellosa" and by["300090"]["other_id"] == "4350BYD" and by["300090"]["anchor"] == "a2"
+    assert by["227022"]["bccm_id"] == "MUCL 43208" and by["227022"]["mycobank_id"] == "824693"
+    assert by["300007"]["name"] == "Rhizophagus irregularis" and by["300007"]["notes"] == "dikaryotic strain"   # the "Footnote *" marker is not part of the name
+    import pytest
+    with pytest.raises(ValueError, match="layout has changed"):
+        ginco.parse("<table><thead><tr><th>x</th></tr></thead></table>")

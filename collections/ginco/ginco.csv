@@ -1,0 +1,17 @@
+strain_id,name,country,region,bccm_id,other_id,mycobank_id,anchor,notes
+300090,Entrophospora lamellosa,Canada,Quebec,,4350BYD,542891,a2,
+227022,Oehlia diaphana,Canada,Quebec,MUCL 43208,JS-1,824693,a3,
+234281,Rhizophagus clarus,Cuba,La Palma,MUCL 46238,INCAM 12,542906,a3a,
+300003,Rhizophagus intraradices,U.S.A.,Florida,,INVAM FL208,803192,rhi,
+300074,Rhizophagus intraradices,U.S.A.,Kansas,,INVAM KS906,803192,rhiz,
+197198,Rhizophagus irregularis,Canada,Quebec,MUCL 43194,DAOM 181602,542923,a4,
+229457,Rhizophagus irregularis,Canada,Ontario,MUCL 43204,CC-4,542923,aa5,
+234181,Rhizophagus irregularis,Canada,Quebec,MUCL 46239,4375YD,542923,aa6,
+234179,Rhizophagus irregularis,Canada,Quebec,MUCL 46240,4341YD,542923,aa7,
+234180,Rhizophagus irregularis,Canada,Quebec,MUCL 46241,4348YD,542923,aa8,
+212349,Rhizophagus irregularis,Canada,Ontario,MUCL 43195,3938YD,542923,aa9,
+229455,Rhizophagus irregularis,Canada,Quebec,MUCL 43205,T3-1D,542923,a6,
+229456,Rhizophagus irregularis,,,MUCL 43196,SD1,542923,aa10,
+300007,Rhizophagus irregularis,Canada,Quebec,,SL-1,542923,aa10,dikaryotic strain
+300075,Rhizophagus irregularis,Canada,Quebec,,4350YD,542923,aa10,dikaryotic strain
+226389,Rhizophagus prolifer,France,Guadeloupe,MUCL 41827,GUA-004,548410,aa11,

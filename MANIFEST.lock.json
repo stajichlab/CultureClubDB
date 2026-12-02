@@ -11,6 +11,10 @@
   "rows": 20949,
   "sha256": "3a3f76fc16bf1185d0540ecd0a96107c477047ed8d4a07168b8a936f52bc5644"
  },
+ "ginco": {
+  "rows": 16,
+  "sha256": "57992ba0073a3748ddec675d721734885e84ae993ceaf1536dec30ef138c83bf"
+ },
  "phaff": {
   "rows": 760,
   "sha256": "d5184b0b2f423b428e134b2b853cfcc37331bb8e0ef5435e81080dbd8eefca86"
