@@ -96,7 +96,7 @@
       rows.push(["NCBI taxon", '<a href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=' + esc(d.taxon.id) + '">' + esc(d.taxon.name) + " (taxid " + esc(d.taxon.id) + ")</a>"]);
       if (syn.length) rows.push(["Taxonomic synonyms", esc(syn.join("; "))]);
     }
-    [["Type strain", r.ty], ["Risk group", r.rg], ["Source / depositor", r.so], ["Accession date", r.d], ["Substrate", r.su], ["Location", r.lo], ["Country", r.c], ["Optimum temp (°C)", r.tp], ["Media", r.me], ["Products", r.pr]]
+    [["Type strain", r.ty], ["Risk group", r.rg], ["Source / depositor", r.so], ["Accession date", r.d], ["Substrate", r.su], ["Location", r.lo], ["Country", r.c], ["Optimum temp (°C)", r.tp && r.tp !== "0" ? r.tp : ""], ["Media", r.me], ["Products", r.pr]]
       .forEach(function (p) { if (p[1]) rows.push([p[0], esc(p[1])]); });
     if (r.al && r.al.length) rows.push(["Other collection numbers", esc(r.al.map(function (a) { return a.replace(":", " "); }).join(", "))]);
     if (r.au && r.au.length) rows.push(["Other designations", esc(r.au.join("; "))]);
@@ -123,6 +123,7 @@
       route();
     } else if (m.type === "ready") {
       window.__timings = Object.assign(window.__timings || {}, m.timings); window.__textReady = true;
+      document.documentElement.dataset.timings = JSON.stringify(window.__timings);   // read by the browser harness
       if (readHash().view === "search") runSearch();
     } else if (m.type === "results") showResults(m);
     else if (m.type === "detail") showDetail(m);

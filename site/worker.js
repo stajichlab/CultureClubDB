@@ -90,7 +90,8 @@ function search(q, f) {
     const ak = aliasKey(qs);
     if (ak) for (const i of byAlias.get(ak) || []) add(i, "alias " + ak);
     if (!ak && /^[\w.\-]+$/.test(qs)) for (const i of byAliasId.get(qs.toUpperCase()) || []) add(i, "alias id " + qs);
-    if (textReady) {
+    // An exact accession or alias hit answers the query; fuzzy text matches only fill in when there is none.
+    if (textReady && out.length === 0) {
       for (const h of ms.search(qs)) add(h.id, "name/text");
     }
   } else {
