@@ -1,0 +1,147 @@
+// Search worker: holds the data, exact-lookup maps and the MiniSearch text index. Classic worker (importScripts).
+importScripts("vendor/minisearch-7.1.0.min.js");
+let D = null, byAcc = new Map(), byNum = new Map(), byAlias = new Map(), byAliasId = new Map(), ms = null, textReady = false;
+let sourceCollection = [];
+const PAGE = 50;
+
+importScripts("normalize_id.js");
+const { parse, canonical } = self.NRRLID;
+
+function aliasKey(q) {
+  // "ATCC 22738", "cbs:125.68", "IFO 6666" -> "ATCC:22738", "CBS:125.68", "NBRC:6666"
+  const t = String(q).normalize("NFKC").trim().toUpperCase();
+  const codes = Object.keys(D.meta.codes).sort((a, b) => b.length - a.length);
+  for (const c of codes) {
+    if (t.startsWith(c)) {
+      const rest = t.slice(c.length);
+      if (/^\d/.test(rest) || /^[\s:_-]+\S/.test(rest)) {
+        const id = rest.replace(/^[\s:_-]+/, "").trim();
+        if (id) return `${D.meta.codes[c]}:${id}`;
+      }
+    }
+  }
+  return null;
+}
+
+const tokenizeText = (r) => [r.so, r.su, r.lo, r.c, r.me, r.pr, (r.al || []).join(" "), (r.au || []).join(" ")].filter(Boolean).join(" ");
+const synText = (r) => (r.t && D.taxa[r.t] ? [D.taxa[r.t][0], ...D.taxa[r.t][1]].join(" ") : "");
+
+async function init(url) {
+  const t0 = performance.now();
+  const res = await fetch(url);
+  const buf = await res.arrayBuffer();
+  const t1 = performance.now();
+  D = JSON.parse(new TextDecoder().decode(buf));
+  const tp = performance.now();
+  sourceCollection = D.meta.sources.map((s) => s.collection);
+  D.recs.forEach((r, i) => {
+    byAcc.set(r.a, i);
+    const m = /(\d+)/.exec(r.a);
+    const n = parseInt(m[1], 10);
+    (byNum.get(n) || byNum.set(n, []).get(n)).push(i);
+    for (const al of r.al || []) {
+      (byAlias.get(al) || byAlias.set(al, []).get(al)).push(i);
+      const id = al.slice(al.indexOf(":") + 1);
+      (byAliasId.get(id) || byAliasId.set(id, []).get(id)).push(i);
+    }
+  });
+  const t2 = performance.now();
+  postMessage({ type: "exact-ready", meta: D.meta, timings: { fetch_ms: t1 - t0, parse_ms: tp - t1, maps_ms: t2 - tp, bytes: buf.byteLength } });
+  ms = new MiniSearch({
+    fields: ["n", "o", "sy", "tx"],
+    idField: "i",
+    storeFields: [],
+    searchOptions: { boost: { n: 3, o: 2, sy: 2 }, prefix: true, fuzzy: (t) => (t.length > 5 ? 0.2 : false), combineWith: "AND" },
+  });
+  const docs = D.recs.map((r, i) => ({ i, n: r.n, o: (r.o || []).join(" "), sy: synText(r), tx: tokenizeText(r) }));
+  await ms.addAllAsync(docs, { chunkSize: 2000 });
+  textReady = true;
+  postMessage({ type: "ready", timings: { index_ms: performance.now() - t2, total_ms: performance.now() - t0 } });
+}
+
+function passes(r, f) {
+  if (r.g === 1 && !f.internal) return false;
+  if (f.typeOnly && r.ty !== "YES") return false;
+  if (f.collections && f.collections.length) {
+    const cs = r.s.map((i) => sourceCollection[i]);
+    if (!cs.some((c) => f.collections.includes(c))) return false;
+  }
+  return true;
+}
+
+function search(q, f) {
+  const out = []; const seen = new Set(); const why = new Map();
+  const add = (i, w) => { if (!seen.has(i)) { seen.add(i); out.push(i); why.set(i, w); } };
+  const qs = q.trim();
+  if (qs) {
+    const a = parse(qs);
+    if (a) {
+      if (a.prefix || a.suffix) {
+        const i = byAcc.get(canonical(a));
+        if (i !== undefined) add(i, "accession");
+      } else {
+        const sib = (byNum.get(a.number) || []).map((i) => ({ i, p: parse(D.recs[i].a) })).filter((x) => x.p.number === a.number)
+          .sort((x, y) => (x.p.prefix === y.p.prefix ? (x.p.suffix < y.p.suffix ? -1 : 1) : x.p.prefix === "" ? -1 : y.p.prefix === "" ? 1 : x.p.prefix < y.p.prefix ? -1 : 1));
+        for (const { i, p } of sib) add(i, p.prefix ? "same number, other series" : "accession");
+      }
+      // legacy / alias hits for the same string (e.g. A-9483 is also an alias of another record)
+      for (const i of byAlias.get(canonical(a)) || []) add(i, "alias " + canonical(a).slice(5));
+    }
+    const ak = aliasKey(qs);
+    if (ak) for (const i of byAlias.get(ak) || []) add(i, "alias " + ak);
+    if (!ak && /^[\w.\-]+$/.test(qs)) for (const i of byAliasId.get(qs.toUpperCase()) || []) add(i, "alias id " + qs);
+    if (textReady) {
+      for (const h of ms.search(qs)) add(h.id, "name/text");
+    }
+  } else {
+    for (let i = 0; i < D.recs.length; i++) add(i, "");
+  }
+  return { ids: out.filter((i) => passes(D.recs[i], f)), why };
+}
+
+const tsv = (v) => String(v ?? "").replace(/[\t\r\n]+/g, " ");
+function exportTsv(ids) {
+  const cols = ["accession", "name", "old_names", "taxonomy_synonyms", "aliases", "type_strain", "risk_group", "source", "accession_date", "substrate", "location_detail", "country", "optimum_temp", "media", "collections", "group"];
+  const lines = [
+    "# CultureClubDB export. Built " + D.meta.built_utc + ". " + D.meta.acknowledgement,
+    "# Source catalogs: " + D.meta.sources.filter((s) => s.public).map((s) => s.file + " sha256:" + s.sha256.slice(0, 12)).join("; "),
+    cols.join("\t"),
+  ];
+  for (const i of ids) {
+    const r = D.recs[i];
+    const syn = r.t && D.taxa[r.t] ? D.taxa[r.t][1] : [];
+    lines.push([r.a, r.n, (r.o || []).join(";"), syn.join(";"), (r.al || []).join(";"), r.ty, r.rg, r.so, r.d, r.su, r.lo, r.c, r.tp, r.me,
+      [...new Set(r.s.map((x) => sourceCollection[x]))].join(";"), r.g ? "internal" : "public"].map(tsv).join("\t"));
+  }
+  return lines.join("\n") + "\n";
+}
+
+function detail(acc) {
+  const i = byAcc.get(acc);
+  if (i === undefined) return null;
+  const r = D.recs[i];
+  const m = /(\d+)/.exec(r.a);
+  const sib = (byNum.get(parseInt(m[1], 10)) || []).filter((j) => j !== i).map((j) => ({ a: D.recs[j].a, n: D.recs[j].n, g: D.recs[j].g }));
+  const t = r.t && D.taxa[r.t] ? { id: r.t, name: D.taxa[r.t][0], synonyms: D.taxa[r.t][1] } : null;
+  return { r, taxon: t, siblings: sib, sources: r.s.map((x) => D.meta.sources[x]) };
+}
+
+onmessage = async (e) => {
+  const m = e.data;
+  try {
+    if (m.type === "init") await init(m.url);
+    else if (m.type === "search") {
+      const t0 = performance.now();
+      const { ids, why } = search(m.q, m.filters);
+      const page = ids.slice(m.offset || 0, (m.offset || 0) + PAGE).map((i) => ({ r: D.recs[i], why: why.get(i) }));
+      postMessage({ type: "results", seq: m.seq, total: ids.length, offset: m.offset || 0, page, textReady, ms: performance.now() - t0,
+                    internalHidden: !m.filters.internal ? search(m.q, { ...m.filters, internal: true }).ids.length - ids.length : 0 });
+    } else if (m.type === "export") {
+      postMessage({ type: "export", text: exportTsv(search(m.q, m.filters).ids) });
+    } else if (m.type === "detail") {
+      postMessage({ type: "detail", seq: m.seq, data: detail(m.acc) });
+    }
+  } catch (err) {
+    postMessage({ type: "error", message: String(err && err.stack || err) });
+  }
+};

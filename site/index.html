@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CultureClubDB</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1><a href="#/">CultureClubDB</a></h1>
+  <p class="tag">Search culture-collection strains by NRRL number, other collection numbers, or any current or former name.</p>
+</header>
+<main>
+  <form id="searchform" role="search" autocomplete="off">
+    <input id="q" type="search" placeholder="NRRL Y-1234, ATCC 22738, CBS 125.68, Absidia corymbifera…" aria-label="Search">
+    <button type="submit">Search</button>
+  </form>
+  <div id="filters">
+    <label><input type="checkbox" id="f-fungi" checked> Fungi</label>
+    <label><input type="checkbox" id="f-prokaryote" checked> Prokaryotes</label>
+    <label><input type="checkbox" id="f-patent" checked> Patent deposits</label>
+    <label><input type="checkbox" id="f-type"> Type strains only</label>
+    <label id="internal-label" hidden><input type="checkbox" id="f-internal"> Include NRRL 2014 internal records</label>
+  </div>
+  <div id="status" role="status" aria-live="polite">Loading data…</div>
+  <div id="view"></div>
+</main>
+<footer>
+  <p id="ack"></p>
+  <p id="release"></p>
+  <p>Data from the USDA-ARS Culture Collection (NRRL) catalogs, https://apps.ars.usda.gov/nrrl/. Old names from NCBI Taxonomy.</p>
+</footer>
+<script src="normalize_id.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

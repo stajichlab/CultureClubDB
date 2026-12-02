@@ -1,0 +1,149 @@
+// CultureClubDB page: talks to worker.js (data + search). Plain script, no bundler.
+(function () {
+  "use strict";
+  var NRRLID = window.NRRLID;
+  var $ = function (id) { return document.getElementById(id); };
+  var worker = new Worker("worker.js");
+  var seq = 0, meta = null, ready = false, state = { q: "", off: 0 };
+  var DATA_URL = "data/site.json";
+
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+  function filters() {
+    var cols = [];
+    ["fungi", "prokaryote", "patent"].forEach(function (c) { if ($("f-" + c).checked) cols.push(c); });
+    var all = cols.length === 3;
+    return { internal: $("f-internal").checked, typeOnly: $("f-type").checked, collections: all ? [] : (cols.length ? cols : ["none"]) };
+  }
+  function readHash() {
+    var h = location.hash.replace(/^#/, "");
+    var m = /^\/strain\/(.+)$/.exec(h);
+    if (m) return { view: "strain", slug: decodeURIComponent(m[1]) };
+    var qs = new URLSearchParams(h.replace(/^\/?\??/, ""));
+    return { view: "search", q: qs.get("q") || "", off: parseInt(qs.get("o") || "0", 10) || 0, internal: qs.get("int") === "1", type: qs.get("type") === "1", cols: qs.get("col") };
+  }
+  function writeHash() {
+    var p = new URLSearchParams();
+    if (state.q) p.set("q", state.q);
+    if (state.off) p.set("o", state.off);
+    var f = filters();
+    if (f.internal) p.set("int", "1");
+    if (f.typeOnly) p.set("type", "1");
+    if (f.collections.length) p.set("col", f.collections.join(","));
+    var h = "#/?" + p.toString();
+    if (location.hash !== h) history.replaceState(null, "", h);
+  }
+  function applyFromHash(h) {
+    $("q").value = h.q; state.q = h.q; state.off = h.off;
+    $("f-internal").checked = h.internal; $("f-type").checked = h.type;
+    var cols = h.cols ? h.cols.split(",") : ["fungi", "prokaryote", "patent"];
+    ["fungi", "prokaryote", "patent"].forEach(function (c) { $("f-" + c).checked = cols.indexOf(c) >= 0; });
+  }
+
+  function rowHtml(item) {
+    var r = item.r;
+    var chips = "";
+    if (r.g) chips += '<span class="chip internal">NRRL 2014 internal</span>';
+    if (r.ty === "YES") chips += '<span class="chip">type strain</span>';
+    if (item.why && item.why !== "name/text") chips += '<span class="chip why">' + esc(item.why) + "</span>";
+    var former = r.o && r.o.length ? '<div class="meta">also known as: ' + esc(r.o.slice(0, 4).join("; ")) + (r.o.length > 4 ? " …" : "") + "</div>" : "";
+    var al = r.al && r.al.length ? '<div class="meta">' + esc(r.al.slice(0, 6).join(", ").replace(/:/g, " ")) + (r.al.length > 6 ? " …" : "") + "</div>" : "";
+    var bits = [r.c, r.su].filter(Boolean).map(esc).join(" · ");
+    return '<div class="row"><a class="acc" href="#/strain/' + encodeURIComponent(NRRLID.toSlug(r.a)) + '">' + esc(r.a.replace("NRRL:", "NRRL ")) + "</a>" +
+      '<span class="name">' + esc(r.n) + "</span> " + chips + former + al + (bits ? '<div class="meta">' + bits + "</div>" : "") + "</div>";
+  }
+
+  function runSearch() {
+    if (!ready && !meta) return;
+    writeHash();
+    worker.postMessage({ type: "search", seq: ++seq, q: state.q, offset: state.off, filters: filters() });
+  }
+
+  function showResults(m) {
+    if (m.seq !== seq) return;
+    var s = m.total.toLocaleString() + " result" + (m.total === 1 ? "" : "s") + (state.q ? ' for "' + state.q + '"' : "") + " (" + m.ms.toFixed(0) + " ms)";
+    if (!m.textReady) s += " · name search still indexing; showing number/alias matches only";
+    $("status").textContent = s;
+    var html = "";
+    if (m.internalHidden > 0) html += '<div class="notice">' + m.internalHidden.toLocaleString() + " more match" + (m.internalHidden === 1 ? "" : "es") + " in the NRRL 2014 internal records (hidden). <button class=\"link\" id=\"show-int\">Include them</button></div>";
+    html += m.page.map(rowHtml).join("");
+    var pages = "";
+    if (m.total > 50) {
+      pages = '<div id="pager">' + (m.offset > 0 ? '<button id="prev">Previous</button>' : "") +
+        "<span>" + (m.offset + 1) + "–" + Math.min(m.offset + 50, m.total) + " of " + m.total.toLocaleString() + "</span>" +
+        (m.offset + 50 < m.total ? '<button id="next">Next</button>' : "") + ' <button id="export" class="link">Download all results (TSV)</button></div>';
+    } else if (m.total > 0) {
+      pages = '<div id="pager"><button id="export" class="link">Download results (TSV)</button></div>';
+    }
+    if (!m.total && state.q) html += '<p>No matches. Try a bare number (1234), another collection number (ATCC 22738), or part of a name.</p>';
+    $("view").innerHTML = html + pages;
+    var b;
+    if ((b = $("show-int"))) b.onclick = function () { $("f-internal").checked = true; state.off = 0; runSearch(); };
+    if ((b = $("prev"))) b.onclick = function () { state.off = Math.max(0, state.off - 50); runSearch(); window.scrollTo(0, 0); };
+    if ((b = $("next"))) b.onclick = function () { state.off += 50; runSearch(); window.scrollTo(0, 0); };
+    if ((b = $("export"))) b.onclick = function () { worker.postMessage({ type: "export", q: state.q, filters: filters() }); };
+  }
+
+  function showDetail(m) {
+    if (m.seq !== seq) return;
+    var d = m.data;
+    if (!d) { $("status").textContent = "Not found"; $("view").innerHTML = '<p>No such strain. <a href="#/">Back to search</a></p>'; return; }
+    var r = d.r;
+    $("status").textContent = "";
+    var rows = [["NRRL number", esc(r.a.replace("NRRL:", "NRRL "))], ["Current name", '<span class="name">' + esc(r.n) + "</span>"]];
+    if (r.o && r.o.length) rows.push(["Former / other names", esc(r.o.join("; "))]);
+    if (d.taxon) {
+      var syn = d.taxon.synonyms.filter(function (x) { return x.toLowerCase() !== r.n.toLowerCase(); });
+      rows.push(["NCBI taxon", '<a href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=' + esc(d.taxon.id) + '">' + esc(d.taxon.name) + " (taxid " + esc(d.taxon.id) + ")</a>"]);
+      if (syn.length) rows.push(["Taxonomic synonyms", esc(syn.join("; "))]);
+    }
+    [["Type strain", r.ty], ["Risk group", r.rg], ["Source / depositor", r.so], ["Accession date", r.d], ["Substrate", r.su], ["Location", r.lo], ["Country", r.c], ["Optimum temp (°C)", r.tp], ["Media", r.me], ["Products", r.pr]]
+      .forEach(function (p) { if (p[1]) rows.push([p[0], esc(p[1])]); });
+    if (r.al && r.al.length) rows.push(["Other collection numbers", esc(r.al.map(function (a) { return a.replace(":", " "); }).join(", "))]);
+    if (r.au && r.au.length) rows.push(["Other designations", esc(r.au.join("; "))]);
+    var term = encodeURIComponent('"' + r.a.replace("NRRL:", "NRRL ") + '"');
+    var links = '<ul class="plain"><li><a href="https://www.ncbi.nlm.nih.gov/biosample/?term=' + term + '">NCBI BioSample</a></li>' +
+      '<li><a href="https://www.ncbi.nlm.nih.gov/nuccore/?term=' + term + '">NCBI nucleotide records</a></li>' +
+      '<li><a href="https://www.ncbi.nlm.nih.gov/assembly/?term=' + term + '">NCBI genome assemblies</a></li></ul>';
+    var sib = d.siblings.length ? "<h2>Other strains with the same number</h2><ul class=\"plain\">" + d.siblings.map(function (s) { return '<li><a href="#/strain/' + encodeURIComponent(NRRLID.toSlug(s.a)) + '">' + esc(s.a.replace("NRRL:", "NRRL ")) + "</a> " + esc(s.n) + (s.g ? ' <span class="chip internal">2014 internal</span>' : "") + "</li>"; }).join("") + "</ul>" : "";
+    var srcs = d.sources.map(function (s) { return esc(s.file) + (s.public ? "" : ' <span class="chip internal">internal</span>'); }).join("; ");
+    $("view").innerHTML = '<p><a href="#/">&larr; Back to search</a></p><h2>' + esc(r.a.replace("NRRL:", "NRRL ")) + (r.g ? ' <span class="chip internal">NRRL 2014 internal</span>' : "") + "</h2>" +
+      '<dl class="detail">' + rows.map(function (x) { return "<dt>" + x[0] + "</dt><dd>" + x[1] + "</dd>"; }).join("") + "</dl>" +
+      "<h2>Look up elsewhere</h2>" + links + sib + "<h2>Sources</h2><p>" + srcs + "</p>";
+    window.scrollTo(0, 0);
+  }
+
+  worker.onmessage = function (e) {
+    var m = e.data;
+    if (m.type === "exact-ready") {
+      meta = m.meta; ready = true;
+      $("ack").textContent = meta.acknowledgement;
+      $("release").textContent = "Built " + meta.built_utc.slice(0, 10) + " · " + meta.records.toLocaleString() + " strains" + (meta.taxonomy.mtime_utc ? " · NCBI Taxonomy " + meta.taxonomy.mtime_utc : "");
+      if (!meta.exclude_nonpublic && meta.by_group.internal) { $("internal-label").hidden = false; }
+      window.__timings = m.timings;
+      route();
+    } else if (m.type === "ready") {
+      window.__timings = Object.assign(window.__timings || {}, m.timings); window.__textReady = true;
+      if (readHash().view === "search") runSearch();
+    } else if (m.type === "results") showResults(m);
+    else if (m.type === "detail") showDetail(m);
+    else if (m.type === "export") {
+      var blob = new Blob([m.text], { type: "text/tab-separated-values" });
+      var a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "cultureclubdb_results.tsv"; a.click();
+      setTimeout(function () { URL.revokeObjectURL(a.href); }, 5000);
+    } else if (m.type === "error") { $("status").textContent = "Error: " + m.message.split("\n")[0]; console.error(m.message); }
+  };
+  worker.onerror = function (e) { $("status").textContent = "Could not start the search worker (serve the folder over http, not file://)."; };
+
+  function route() {
+    var h = readHash();
+    if (h.view === "strain") {
+      var canon = NRRLID.fromSlug(h.slug);
+      worker.postMessage({ type: "detail", seq: ++seq, acc: canon || "" });
+    } else { applyFromHash(h); runSearch(); }
+  }
+  window.addEventListener("hashchange", function () { if (ready) route(); });
+  $("searchform").addEventListener("submit", function (ev) { ev.preventDefault(); state.q = $("q").value; state.off = 0; runSearch(); });
+  ["f-fungi", "f-prokaryote", "f-patent", "f-type", "f-internal"].forEach(function (id) { $(id).addEventListener("change", function () { state.off = 0; runSearch(); }); });
+  var t; $("q").addEventListener("input", function () { clearTimeout(t); t = setTimeout(function () { state.q = $("q").value; state.off = 0; runSearch(); }, 150); });
+  worker.postMessage({ type: "init", url: DATA_URL });
+})();
