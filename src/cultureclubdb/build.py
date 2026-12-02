@@ -22,13 +22,20 @@ import openpyxl
 import yaml
 
 from .accession import parse
+from difflib import SequenceMatcher
+
 from . import taxonomy
+from .geo import load_table as load_countries, normalize_country
 
 SCHEMA = Path(__file__).resolve().parents[2] / "schema"
 INTERNAL = "NRRL_2014_internal"
 PUBLIC_SOURCES = ("nrrl_fungi", "nrrl_prokaryote", "nrrl_patent")
 PLACEHOLDERS = {"<NONE>", "NONE GIVEN", "NONE", "N.A.", "NA", "N/A", "UNKNOWN"}
-NAME_LIKE = re.compile(r"^[A-Z][a-z]+ [a-z][a-z.\-]*(?: \S.*)?$")   # "Mucor sp", "Rhizopus arrhizus var. x"
+NAME_LIKE = re.compile(r"^[A-Z][a-z]+ [a-z][a-z.\-?]*(?: \S.*)?$")   # "Mucor sp", "Rhizopus arrhizus? var. x"
+LONE_GENUS = re.compile(r"^[A-Z][a-z]{3,}\??$")   # "Mucor", "Pilaira": a name only if it is a genus used in the catalogs
+NUMERIC = re.compile(r"^\d{1,3}$")                 # bare small numbers in cross-reference cells: kept, not shown as designations
+FORMAT_TAGS = re.compile(r"</?(?:i|b|u|em|strong|sub|sup)>", re.I)
+ISO_DATE = re.compile(r"^\d{4}-\d{2}-\d{2}")
 
 
 def add_other_name(r, name, source, kind):
@@ -47,7 +54,7 @@ def cell(v):
         v = int(v)
     if isinstance(v, (dt.datetime, dt.date)):
         return v.strftime("%Y-%m-%d")
-    return re.sub(r"[ \t\xa0]+", " ", str(v)).strip()
+    return re.sub(r"[ \t\xa0]+", " ", FORMAT_TAGS.sub("", str(v))).strip()
 
 
 def hnorm(h):
@@ -61,6 +68,29 @@ def load_columns():
 def load_registry():
     rows = [ln.split("\t") for ln in (SCHEMA / "collection_codes.tsv").read_text().splitlines()[1:] if ln]
     return sorted(((c, n) for c, n in rows), key=lambda x: -len(x[0]))
+
+
+def load_id_overrides():
+    path = SCHEMA / "id_overrides.tsv"
+    if not path.exists():
+        return {}
+    return {(s, raw): canon for s, raw, canon, *_ in (ln.split("\t") for ln in path.read_text(encoding="utf-8").splitlines()[1:] if ln)}
+
+
+def classify_conflicts(conflicts, recs, taxa):
+    """Label each name disagreement: spelling, synonym (both names belong to the record's taxon), species_differs, genus_differs."""
+    for c in conflicts:
+        a, b = taxonomy.name_key(c["a"]), taxonomy.name_key(c["b"])
+        t = taxa.get(recs[c["key"]].get("taxid", "")) if c["key"] in recs else None
+        known = ({taxonomy.name_key(t["name"])} | {taxonomy.name_key(x["name"]) for x in t["synonyms"]}) if t else set()
+        if SequenceMatcher(None, a, b).ratio() >= 0.9:
+            c["kind"] = "spelling"
+        elif a in known and b in known:
+            c["kind"] = "synonym"
+        elif a.split()[0] == b.split()[0]:
+            c["kind"] = "species_differs"
+        else:
+            c["kind"] = "genus_differs"
 
 
 def parse_alias(token, registry):
@@ -119,7 +149,7 @@ def read_rows(path, source, cols):
 
 FLAT_COLS = ["accession", "group", "sources", "current_name", "genus", "species", "old_names", "taxid", "taxonomy_synonyms",
              "aliases", "alias_unparsed",
-             "type_strain", "risk_group", "source", "accession_date", "substrate", "location_detail", "country",
+             "type_strain", "risk_group", "source", "accession_date", "substrate", "location_detail", "country", "country_raw",
              "optimum_temp", "media", "media_id", "products"]
 
 
@@ -170,7 +200,9 @@ def sha(path):
 
 def build(sources, out, exclude_nonpublic=False, names_dmp=None):
     cols, registry = load_columns(), load_registry()
-    recs, report = {}, {"unparsed_ids": [], "unparsed_alias_tokens": Counter(), "name_conflicts": [], "duplicates": []}
+    countries, overrides = load_countries(), load_id_overrides()
+    recs, report = {}, {"unparsed_ids": [], "unparsed_alias_tokens": Counter(), "name_conflicts": [], "duplicates": [],
+                        "bad_dates": [], "id_overrides_used": [], "numeric_xref_tokens": 0}
     manifest = {"built_utc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "sources": {}}
     for source, path in sources:
         if source == INTERNAL and exclude_nonpublic:
@@ -180,6 +212,9 @@ def build(sources, out, exclude_nonpublic=False, names_dmp=None):
         seen = set()
         for d in read_rows(path, source, cols):
             acc = parse(d.get("accession", ""))
+            if acc is None and (source, d.get("accession", "")) in overrides:
+                acc = parse(overrides[(source, d["accession"])])
+                report["id_overrides_used"].append({"source": source, "row": d["row"], "raw": d["accession"], "canonical": acc.canonical})
             if acc is None:
                 report["unparsed_ids"].append({"source": source, "row": d["row"], "raw": d.get("accession", "")})
                 continue
@@ -189,6 +224,12 @@ def build(sources, out, exclude_nonpublic=False, names_dmp=None):
                 continue
             seen.add(key)
             n += 1
+            if d.get("accession_date") and not ISO_DATE.match(d["accession_date"]):
+                report["bad_dates"].append({"source": source, "key": key, "row": d["row"], "raw": d["accession_date"][:80]})
+                d["accession_date"] = ""
+            raw_country = d.get("country", "")
+            d["country"] = normalize_country(raw_country, countries) if raw_country else ""
+            d["country_raw"] = raw_country if raw_country and raw_country != d["country"] else ""
             r = recs.setdefault(key, {"accession": key, "prefix": acc.prefix, "number": acc.number, "suffix": acc.suffix,
                                       "sources": [], "prov": [], "aliases": [], "extra": {}})
             r["sources"].append(source)
@@ -201,6 +242,8 @@ def build(sources, out, exclude_nonpublic=False, names_dmp=None):
                          "type_strain", "optimum_temp", "media", "media_id", "products"):
                 if d.get(role) and not r.get(role):
                     r[role] = d[role]
+                    if role == "country" and d.get("country_raw"):
+                        r["country_raw"] = d["country_raw"]
             if d.get("extra"):
                 r["extra"].setdefault(source, d["extra"])
             have = {a["norm"] for a in r["aliases"]}
@@ -211,6 +254,13 @@ def build(sources, out, exclude_nonpublic=False, names_dmp=None):
                 if p is None and NAME_LIKE.match(tok.strip()):
                     r.setdefault("_xref_names", []).append((tok.strip(), source))
                     continue
+                if p is None and NUMERIC.match(tok.strip()):
+                    r["extra"].setdefault(source, {}).setdefault("xref_numeric", []).append(tok.strip())
+                    report["numeric_xref_tokens"] += 1
+                    continue
+                if p is None and LONE_GENUS.match(tok.strip()):
+                    r.setdefault("_xref_genus", []).append((tok.strip(), source))
+                    continue
                 if p is None:
                     report["unparsed_alias_tokens"][(source, tok.strip())] += 1
                     r.setdefault("alias_unparsed", [])
@@ -220,7 +270,19 @@ def build(sources, out, exclude_nonpublic=False, names_dmp=None):
                     have.add(p[0])
                     r["aliases"].append({"norm": p[0], "code": p[1], "id": p[2], "raw": tok.strip(), "source": source})
         manifest["sources"][source] = {"file": Path(path).name, "sha256": sha(path), "rows_used": n, "public": public}
+    genera = {r["name"].split()[0] for r in recs.values() if r.get("name")}
     for r in recs.values():
+        for tok, src in r.pop("_xref_genus", []):
+            if tok.rstrip("?") in genera:
+                if r.get("name"):
+                    add_other_name(r, tok, src, "xref_name")
+                else:
+                    r["name"] = tok
+            else:
+                report["unparsed_alias_tokens"][(src, tok)] += 1
+                r.setdefault("alias_unparsed", [])
+                if tok not in r["alias_unparsed"]:
+                    r["alias_unparsed"].append(tok)
         for nm, src in r.pop("_xref_names", []):
             if r.get("name"):
                 add_other_name(r, nm, src, "xref_name")
@@ -236,11 +298,22 @@ def build(sources, out, exclude_nonpublic=False, names_dmp=None):
         manifest["taxonomy"]["names_dmp"] = {"file": str(names_dmp), "bytes": Path(names_dmp).stat().st_size,
                                               "mtime_utc": dt.datetime.fromtimestamp(Path(names_dmp).stat().st_mtime, dt.timezone.utc).date().isoformat()}
         (out / "taxa.json").write_text(json.dumps(taxa, ensure_ascii=False, separators=(",", ":")))
+    classify_conflicts(report["name_conflicts"], recs, taxa)
+    with open(out / "conflicts.tsv", "w", encoding="utf-8", newline="") as fh:
+        cw = csv.writer(fh, delimiter="\t")
+        cw.writerow(["accession", "kind", "name_a", "sources_a", "name_b", "source_b"])
+        for c in sorted(report["name_conflicts"], key=lambda c: (c["kind"], c["key"])):
+            cw.writerow([c["key"], c["kind"], c["a"], ";".join(c["a_sources"]), c["b"], c["b_source"]])
     (out / "strains.json").write_text(json.dumps(ordered, ensure_ascii=False, separators=(",", ":")))
     write_flat(ordered, out, taxa)
     manifest["records"] = len(ordered)
     manifest["by_group"] = dict(Counter(r["group"] for r in ordered))
     manifest["exclude_nonpublic"] = exclude_nonpublic
+    manifest["quality"] = {"unparsed_ids": len(report["unparsed_ids"]), "id_overrides_used": len(report["id_overrides_used"]),
+                           "bad_dates": len(report["bad_dates"]), "numeric_xref_tokens": report["numeric_xref_tokens"],
+                           "name_conflicts": dict(Counter(c["kind"] for c in report["name_conflicts"])),
+                           "countries_distinct": len({r.get("country") for r in ordered if r.get("country")}),
+                           "countries_changed": sum(1 for r in ordered if r.get("country_raw"))}
     report["unparsed_alias_tokens"] = [[s_, t_, n_] for (s_, t_), n_ in report["unparsed_alias_tokens"].most_common(300)]
     (out / "manifest.json").write_text(json.dumps(manifest, indent=1))
     (out / "report.json").write_text(json.dumps(report, indent=1, ensure_ascii=False))
