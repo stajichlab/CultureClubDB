@@ -1,9 +1,12 @@
 id: czeum
 code: CZEUM
-label: Culture collection of Zygomycetes, University of Michigan (CZEUM)
+label: Collection of Zoosporic Eufungi at the University of Michigan (CZEUM)
 home: https://czeum.herb.lsa.umich.edu/
 link: https://czeum.herb.lsa.umich.edu/one-strain/?recordid={id}
 csv: czeum.csv
 id_col: strain_id
-name_col: species
-status: waiting for data. The site sits behind a Cloudflare bot challenge (HTTP 403), so it cannot be scraped. Ask the curators for a strain-ID/species export, or add czeum.csv (columns strain_id,species) from a manual save.
+name_col: name
+record_id_col: record_id
+group_col: order
+extra: {order: Order, substrate: Substrate / host, collector: Collector, country: Country}
+source: from a page saved by hand as .mhtml (the site blocks automated access); parsed by `python -m cultureclubdb.scrape czeum_mhtml`
