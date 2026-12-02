@@ -11,7 +11,7 @@ NAMES = "\n".join([
     "13\t|\tMycocladus corymbifer\t|\t\t|\tsynonym\t|",
     "13\t|\tAbsidia corymbifera (Cohn) Saccardo & Trotter\t|\t\t|\tauthority\t|",   # authority is not a synonym
     "21\t|\tFoo bar\t|\t\t|\tscientific name\t|",
-    "22\t|\tFoo bar\t|\t\t|\tsynonym\t|",                                              # ambiguous: two taxids
+    "22\t|\tFoo bar\t|\t\t|\tscientific name\t|",                                         # homonym: ambiguous, never guessed
 ]) + "\n"
 
 
