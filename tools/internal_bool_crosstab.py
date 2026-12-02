@@ -14,7 +14,7 @@ sys.path.insert(0, __file__.rsplit("/tools/", 1)[0] + "/src")
 from cultureclubdb.accession import parse  # noqa: E402
 
 recs = {r["accession"]: r for r in json.load(open(sys.argv[2]))}
-cols = {6: "b6", 13: "b13", 14: "b14", 15: "b15"}
+cols = {6: "type_strain", 13: "nrrl_catalog", 14: "nrrl_dead", 15: "nrrl_lyo"}
 tab = {c: Counter() for c in cols}
 n = 0
 with open(sys.argv[1], encoding="utf-8-sig", newline="") as fh:

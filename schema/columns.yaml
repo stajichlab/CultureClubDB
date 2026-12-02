@@ -17,7 +17,8 @@ roles:
   products:        [products]
 required: [accession, name]
 # The 2014 export has no header row; its roles are positional (column index -> role). Columns 6, 13, 14, 15 are unlabelled
-# booleans whose meaning is unknown; they are kept in `extra` as b6, b13, b14, b15.
+# booleans, kept in `extra` under the names below. Per ZyGoLife schema.sql (schema/reference/isolates_schema.sql) they are:
+# 6 = type_strain, 13 = nrrl_catalog, 14 = nrrl_dead, 15 = nrrl_lyo; column 1 is `collection`.
 headerless:
   NRRL_2014_internal:
     0: accession
@@ -31,4 +32,5 @@ headerless:
     10: substrate
     11: location_detail
     12: country
-    unlabelled: [6, 13, 14, 15]
+    flags: {6: type_strain, 13: nrrl_catalog, 14: nrrl_dead, 15: nrrl_lyo}   # TRUE/FALSE columns
+    extra_text: {1: collection}

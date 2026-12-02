@@ -120,7 +120,12 @@ def read_rows(path, source, cols):
                 d = {role: cell(r[idx]) for idx, role in spec.items() if isinstance(idx, int) and idx < len(r)}
                 d["name"] = " ".join(x for x in (d.pop("genus", ""), d.pop("species", ""), d.pop("rank", ""),
                                                   d.pop("infraspecific", "")) if x)
-                d["extra"] = {f"b{j}": cell(r[j]) for j in spec["unlabelled"] if j < len(r)}
+                d["extra"] = {name: cell(r[j]) for j, name in {**spec["extra_text"], **spec["flags"]}.items() if j < len(r)}
+                for j, name in spec["flags"].items():
+                    if j < len(r):
+                        d["extra"][name] = cell(r[j]).upper() == "TRUE"
+                if d["extra"].get("type_strain"):
+                    d["type_strain"] = "YES"
                 d["row"] = i
                 yield d
         return

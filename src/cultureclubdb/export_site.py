@@ -41,6 +41,10 @@ def export(build_dir, out_dir):
                      ("me", "media"), ("mi", "media_id"), ("pr", "products"), ("ar", "accession_raw")):
             if r.get(f):
                 row[k] = r[f]
+        flags = (r.get("extra") or {}).get("NRRL_2014_internal", {})
+        st = [lab for k, lab in (("nrrl_dead", "dead"), ("nrrl_lyo", "lyophilized")) if flags.get(k)]
+        if st:
+            row["st"] = st
         rows.append(row)
     meta = {"built_utc": manifest["built_utc"], "records": len(rows), "by_group": manifest["by_group"],
             "sources": [{"id": s, "collection": COLLECTION.get(s, "internal"), "public": s in COLLECTION,
