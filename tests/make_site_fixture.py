@@ -68,7 +68,15 @@ def main(out):
         (d / "names.dmp").write_text(NAMES)
         srcs = [("nrrl_fungi", d / "f.xlsx"), ("nrrl_prokaryote", d / "p.xlsx"), ("nrrl_patent", d / "t.xlsx"), (INTERNAL, d / "i.csv")]
         build(srcs, d / "b", names_dmp=d / "names.dmp")
-        export(d / "b", d / "s")
+        coll = d / "coll" / "fgsc"
+        coll.mkdir(parents=True)
+        (coll / "collection.yaml").write_text((ROOT / "collections/fgsc/collection.yaml").read_text())
+        from cultureclubdb.scrape.fgsc import COLUMNS, write_csv
+        mk = lambda **kw: {**dict.fromkeys(COLUMNS, ""), **kw}
+        write_csv([mk(strain_id="A1234", record_id="101", species="nidulans", group="Aspergillus test group", reporting_genes="riboA1;wA3", alt_stock_no="M1085"),
+                   mk(strain_id="2489", record_id="7", species="crassa", group="Neurospora wild types"),
+                   mk(strain_id="A999", record_id="8", species="<img src=x>", group="Escaping test")], coll / "fgsc.csv")
+        export(d / "b", d / "s", d / "coll")
         Path(out).parent.mkdir(parents=True, exist_ok=True)
         Path(out).write_bytes((d / "s" / "site.json").read_bytes())
 

@@ -69,6 +69,23 @@ export default async function run(page) {
   r = await q(''); check('browse mode shows the public total', /^15 results/.test(r.status), r.status);
   r = await q('zzzzqq'); check('no match message', /No matches/.test(r.html) && /^0 results/.test(r.status), r.status);
 
+  // other collections (FGSC fixture rows)
+  check('collection filter is offered', (await page.locator('#f-fgsc').count()) === 1);
+  r = await q('FGSC A1234'); eq('other collection by code + id', r.accs, ['FGSC A1234']);
+  r = await q('fgsc:2489'); eq('other collection, colon form', r.accs, ['FGSC 2489']);
+  r = await q('A1234'); eq('bare id also finds it (NRRL A-1234 is internal and hidden)', r.accs, ['FGSC A1234']);
+  r = await q('crassa'); eq('other collection found by name text', r.accs, ['FGSC 2489']);
+  r = await q('1234'); check('other collections never join the NRRL number list', !r.accs.some((a) => a.startsWith('FGSC')), r.accs);
+  r = await q('FGSC A999'); check('collection names are escaped', !/<img/.test(r.html) && /&lt;img src=x&gt;/.test(r.html), r.html.slice(0, 300));
+  await q('FGSC A1234');
+  await act(() => page.uncheck('#f-fgsc'));
+  eq('collection filter hides it', await page.locator('.row a.acc').allTextContents(), []);
+  await act(() => page.check('#f-fgsc'));
+  await act(() => page.goto(base + '#/strain/FGSC%3AA1234'));
+  await page.waitForSelector('dl.detail');
+  const fd = (await page.textContent('#view')).replace(/\s+/g, ' ');
+  check('collection detail: fields', /FGSC A1234/.test(fd) && /nidulans/.test(fd) && /riboA1;wA3/.test(fd) && /Aspergillus test group/.test(fd), fd.slice(0, 300));
+  eq('collection detail: link back', await page.getAttribute('#view a[href*="fgsc.net"]', 'href'), 'https://www.fgsc.net/strain_detail.php?id=101');
   // detail page
   await act(() => page.goto(base + '#/strain/NRRL-1234'));
   await page.waitForSelector('dl.detail');

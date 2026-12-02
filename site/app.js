@@ -10,10 +10,25 @@
   var DATA_URL = "data/site.json";
 
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+  var COLS = ["fungi", "prokaryote", "patent"];       // collection filters; other collections are appended from the data
+  function isNRRL(r) { return r.a.indexOf("NRRL:") === 0; }
+  function label(r) { return r.a.replace(":", " "); }
+  function slugOf(r) { return encodeURIComponent(isNRRL(r) ? NRRLID.toSlug(r.a) : r.a); }
+  function srcFor(r) { return meta && r.s.length ? meta.sources[r.s[0]] : null; }
+  function addCollectionFilters(sources) {
+    sources.forEach(function (s) {
+      if (!s.public || COLS.indexOf(s.collection) >= 0 || s.collection === "internal") return;
+      COLS.push(s.collection);
+      var l = document.createElement("label");
+      l.innerHTML = '<input type="checkbox" id="f-' + esc(s.collection) + '" checked> ' + esc(s.label);
+      $("filters").insertBefore(l, $("internal-label"));
+      $("f-" + s.collection).addEventListener("change", function () { state.off = 0; runSearch(); });
+    });
+  }
   function filters() {
     var cols = [];
-    ["fungi", "prokaryote", "patent"].forEach(function (c) { if ($("f-" + c).checked) cols.push(c); });
-    var all = cols.length === 3;
+    COLS.forEach(function (c) { if ($("f-" + c).checked) cols.push(c); });
+    var all = cols.length === COLS.length;
     return { internal: $("f-internal").checked, typeOnly: $("f-type").checked, collections: all ? [] : (cols.length ? cols : ["none"]) };
   }
   function readHash() {
@@ -37,8 +52,8 @@
   function applyFromHash(h) {
     $("q").value = h.q; state.q = h.q; state.off = h.off;
     $("f-internal").checked = h.internal; $("f-type").checked = h.type;
-    var cols = h.cols ? h.cols.split(",") : ["fungi", "prokaryote", "patent"];
-    ["fungi", "prokaryote", "patent"].forEach(function (c) { $("f-" + c).checked = cols.indexOf(c) >= 0; });
+    var cols = h.cols ? h.cols.split(",") : COLS;
+    COLS.forEach(function (c) { $("f-" + c).checked = cols.indexOf(c) >= 0; });
   }
 
   function rowHtml(item) {
@@ -49,8 +64,8 @@
     if (item.why && item.why !== "name/text") chips += '<span class="chip why">' + esc(item.why) + "</span>";
     var former = r.o && r.o.length ? '<div class="meta">also known as: ' + esc(r.o.slice(0, 4).join("; ")) + (r.o.length > 4 ? " …" : "") + "</div>" : "";
     var al = r.al && r.al.length ? '<div class="meta">' + esc(r.al.slice(0, 6).join(", ").replace(/:/g, " ")) + (r.al.length > 6 ? " …" : "") + "</div>" : "";
-    var bits = [r.c, r.su].filter(Boolean).map(esc).join(" · ");
-    return '<div class="row"><a class="acc" href="#/strain/' + encodeURIComponent(NRRLID.toSlug(r.a)) + '">' + esc(r.a.replace("NRRL:", "NRRL ")) + "</a>" +
+    var bits = [r.c, r.su, isNRRL(r) ? "" : r.gp].filter(Boolean).map(esc).join(" · ");
+    return '<div class="row"><a class="acc" href="#/strain/' + slugOf(r) + '">' + esc(label(r)) + "</a>" +
       '<span class="name">' + esc(r.n) + "</span> " + chips + former + al + (bits ? '<div class="meta">' + bits + "</div>" : "") + "</div>";
   }
 
@@ -92,6 +107,7 @@
     if (!d) { $("status").textContent = "Not found"; $("view").innerHTML = '<p>No such strain. <a href="#/">Back to search</a></p>'; markRendered(); return; }
     var r = d.r;
     $("status").textContent = "";
+    if (!isNRRL(r)) return showExtraDetail(r, d);
     var rows = [["NRRL number", esc(r.a.replace("NRRL:", "NRRL ")) + (r.ar ? " <small>(written in the catalog as " + esc(r.ar) + ")</small>" : "")], ["Current name", '<span class="name">' + esc(r.n) + "</span>"]];
     if (r.o && r.o.length) rows.push(["Former / other names", esc(r.o.join("; "))]);
     if (d.taxon) {
@@ -116,10 +132,30 @@
     markRendered();
   }
 
+  function showExtraDetail(r, d) {
+    var src = d.sources[0] || {};
+    var id = r.a.slice(r.a.indexOf(":") + 1);
+    var url = (src.link || "").replace("{id}", encodeURIComponent(id)).replace("{rid}", encodeURIComponent(r.ri || id));
+    var rows = [["Strain", esc(label(r))], ["Name as listed", '<span class="name">' + esc(r.n) + "</span>"]];
+    if (r.gp) rows.push(["Category", esc(r.gp)]);
+    (r.x || []).forEach(function (p) { rows.push([esc(p[0]), esc(p[1])]); });
+    rows.push(["Collection", esc(src.label || "")]);
+    var term = encodeURIComponent('"' + label(r) + '"');
+    var links = '<ul class="plain">' + (/^https?:\/\//.test(url) ? '<li><a href="' + esc(url) + '">View this strain at ' + esc(src.label || "the collection") + "</a></li>" : "") +
+      '<li><a href="https://www.ncbi.nlm.nih.gov/biosample/?term=' + term + '">NCBI BioSample</a></li>' +
+      '<li><a href="https://www.ncbi.nlm.nih.gov/nuccore/?term=' + term + '">NCBI nucleotide records</a></li></ul>';
+    $("view").innerHTML = '<p><a href="#/">&larr; Back to search</a></p><h2>' + esc(label(r)) + "</h2>" +
+      '<dl class="detail">' + rows.map(function (x) { return "<dt>" + x[0] + "</dt><dd>" + x[1] + "</dd>"; }).join("") + "</dl>" +
+      "<h2>Look up elsewhere</h2>" + links + "<h2>Source</h2><p>" + esc(src.file || "") + (src.home ? ' (<a href="' + esc(src.home) + '">' + esc(src.home) + "</a>)" : "") + "</p>";
+    window.scrollTo(0, 0);
+    markRendered();
+  }
+
   worker.onmessage = function (e) {
     var m = e.data;
     if (m.type === "exact-ready") {
       meta = m.meta; ready = true;
+      addCollectionFilters(meta.sources);
       $("ack").textContent = meta.acknowledgement;
       $("release").textContent = "Built " + meta.built_utc.slice(0, 10) + " · " + meta.records.toLocaleString() + " strains" + (meta.taxonomy.mtime_utc ? " · NCBI Taxonomy " + meta.taxonomy.mtime_utc : "");
       if (!meta.exclude_nonpublic && meta.by_group.internal) { $("internal-label").hidden = false; }
@@ -142,8 +178,8 @@
   function route() {
     var h = readHash();
     if (h.view === "strain") {
-      var canon = NRRLID.fromSlug(h.slug);
-      worker.postMessage({ type: "detail", seq: ++seq, acc: canon || "" });
+      var canon = NRRLID.fromSlug(h.slug) || (h.slug.indexOf(":") > 0 ? h.slug : "");   // "CODE:ID" for other collections
+      worker.postMessage({ type: "detail", seq: ++seq, acc: canon });
     } else { applyFromHash(h); runSearch(); }
   }
   window.addEventListener("hashchange", function () { if (ready) route(); });

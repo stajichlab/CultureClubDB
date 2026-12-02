@@ -2,6 +2,8 @@
 importScripts("vendor/minisearch-7.1.0.min.js");
 let D = null, byAcc = new Map(), byNum = new Map(), byAlias = new Map(), byAliasId = new Map(), ms = null, textReady = false;
 let sourceCollection = [];
+const byExtra = new Map();                  // other-collection records: "FGSC:A188" and bare "A188" (upper case) -> indexes
+const isNRRL = (r) => r.a.startsWith("NRRL:");
 const PAGE = 50;
 
 importScripts("normalize_id.js");
@@ -24,7 +26,7 @@ function aliasKey(q) {
 }
 
 const COUNTRY_EXTRA = { USA: "United States", "United Kingdom": "UK" };   // so the common long/short forms find them
-const tokenizeText = (r) => [r.so, r.su, r.lo, r.c, r.cr, COUNTRY_EXTRA[r.c], r.ar, r.me, r.pr, (r.al || []).join(" "), (r.au || []).join(" ")].filter(Boolean).join(" ");
+const tokenizeText = (r) => [isNRRL(r) ? "" : r.a.replace(":", " "), r.gp, r.so, r.su, r.lo, r.c, r.cr, COUNTRY_EXTRA[r.c], r.ar, r.me, r.pr, (r.al || []).join(" "), (r.au || []).join(" ")].filter(Boolean).join(" ");
 const synText = (r) => (r.t && D.taxa[r.t] ? [D.taxa[r.t][0], ...D.taxa[r.t][1]].join(" ") : "");
 
 async function init(url) {
@@ -37,6 +39,11 @@ async function init(url) {
   sourceCollection = D.meta.sources.map((s) => s.collection);
   D.recs.forEach((r, i) => {
     byAcc.set(r.a, i);
+    if (!isNRRL(r)) {
+      const [code, id] = [r.a.slice(0, r.a.indexOf(":")), r.a.slice(r.a.indexOf(":") + 1)];
+      for (const k of [r.a.toUpperCase(), code + " " + id.toUpperCase(), id.toUpperCase()]) (byExtra.get(k) || byExtra.set(k, []).get(k)).push(i);
+      return;                                // other collections never enter the NRRL number maps
+    }
     const m = /(\d+)/.exec(r.a);
     const n = parseInt(m[1], 10);
     (byNum.get(n) || byNum.set(n, []).get(n)).push(i);
@@ -88,6 +95,8 @@ function search(q, f) {
       // legacy / alias hits for the same string (e.g. A-9483 is also an alias of another record)
       for (const i of byAlias.get(canonical(a)) || []) add(i, "alias " + canonical(a).slice(5));
     }
+    const ex = qs.toUpperCase().replace(/^([A-Z]+)[\s:_-]+/, "$1 ");
+    for (const i of byExtra.get(ex) || byExtra.get(qs.toUpperCase().replace(/[\s:_-]+/, ":")) || []) add(i, "collection id");
     const ak = aliasKey(qs);
     if (ak) for (const i of byAlias.get(ak) || []) add(i, "alias " + ak);
     if (!ak && /^[\w.\-]+$/.test(qs)) for (const i of byAliasId.get(qs.toUpperCase()) || []) add(i, "alias id " + qs);
@@ -123,6 +132,7 @@ function detail(acc) {
   if (i === undefined) return null;
   const r = D.recs[i];
   const m = /(\d+)/.exec(r.a);
+  if (!isNRRL(r)) return { r, taxon: null, siblings: [], sources: r.s.map((x) => D.meta.sources[x]) };
   const sib = (byNum.get(parseInt(m[1], 10)) || []).filter((j) => j !== i).map((j) => ({ a: D.recs[j].a, n: D.recs[j].n, g: D.recs[j].g }));
   const t = r.t && D.taxa[r.t] ? { id: r.t, name: D.taxa[r.t][0], synonyms: D.taxa[r.t][1] } : null;
   return { r, taxon: t, siblings: sib, sources: r.s.map((x) => D.meta.sources[x]) };
