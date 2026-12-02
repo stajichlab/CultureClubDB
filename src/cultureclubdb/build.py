@@ -224,9 +224,12 @@ def build(sources, out, exclude_nonpublic=False, names_dmp=None):
                 continue
             seen.add(key)
             n += 1
-            if d.get("accession_date") and not ISO_DATE.match(d["accession_date"]):
-                report["bad_dates"].append({"source": source, "key": key, "row": d["row"], "raw": d["accession_date"][:80]})
-                d["accession_date"] = ""
+            if d.get("accession_date"):
+                if ISO_DATE.match(d["accession_date"]):
+                    d["accession_date"] = d["accession_date"][:10]       # "1929-01-01 00:00:00" -> "1929-01-01"
+                else:
+                    report["bad_dates"].append({"source": source, "key": key, "row": d["row"], "raw": d["accession_date"][:80]})
+                    d["accession_date"] = ""
             raw_country = d.get("country", "")
             d["country"] = normalize_country(raw_country, countries) if raw_country else ""
             d["country_raw"] = raw_country if raw_country and raw_country != d["country"] else ""
@@ -272,8 +275,8 @@ def build(sources, out, exclude_nonpublic=False, names_dmp=None):
         manifest["sources"][source] = {"file": Path(path).name, "sha256": sha(path), "rows_used": n, "public": public}
     genera = {r["name"].split()[0] for r in recs.values() if r.get("name")}
     for r in recs.values():
-        for tok, src in r.pop("_xref_genus", []):
-            if tok.rstrip("?") in genera:
+        for tok, src in r.pop("_xref_names", []) + r.pop("_xref_genus", []):
+            if tok.split()[0].rstrip("?") in genera:          # a name only if its genus is one the catalogs use
                 if r.get("name"):
                     add_other_name(r, tok, src, "xref_name")
                 else:
@@ -283,11 +286,6 @@ def build(sources, out, exclude_nonpublic=False, names_dmp=None):
                 r.setdefault("alias_unparsed", [])
                 if tok not in r["alias_unparsed"]:
                     r["alias_unparsed"].append(tok)
-        for nm, src in r.pop("_xref_names", []):
-            if r.get("name"):
-                add_other_name(r, nm, src, "xref_name")
-            else:
-                r["name"] = nm
         r["group"] = "public" if any(s != INTERNAL for s in r["sources"]) else "internal"
     ordered = sorted(recs.values(), key=lambda r: (r["prefix"], r["number"], r["suffix"]))
     out = Path(out)
