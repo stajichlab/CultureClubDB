@@ -62,11 +62,13 @@
     if (r.g) chips += '<span class="chip internal">NRRL 2014 internal</span>';
     if (r.ty === "YES") chips += '<span class="chip">type strain</span>';
     if (item.why && item.why !== "name/text") chips += '<span class="chip why">' + esc(item.why) + "</span>";
-    var former = r.o && r.o.length ? '<div class="meta">also known as: ' + esc(r.o.slice(0, 4).join("; ")) + (r.o.length > 4 ? " …" : "") + "</div>" : "";
-    var al = r.al && r.al.length ? '<div class="meta">' + esc(r.al.slice(0, 6).join(", ").replace(/:/g, " ")) + (r.al.length > 6 ? " …" : "") + "</div>" : "";
+    var tip = [];
+    if (r.o && r.o.length) tip.push("also known as: " + r.o.join("; "));
+    if (r.al && r.al.length) tip.push("other numbers: " + r.al.join(", ").replace(/:/g, " "));
     var bits = [r.c, r.su, isNRRL(r) ? "" : r.gp].filter(Boolean).map(esc).join(" · ");
     return '<div class="row"><a class="acc" href="#/strain/' + slugOf(r) + '">' + esc(label(r)) + "</a>" +
-      '<span class="name">' + esc(r.n) + "</span> " + chips + former + al + (bits ? '<div class="meta">' + bits + "</div>" : "") + "</div>";
+      '<span class="name"' + (tip.length ? ' title="' + esc(tip.join(" | ")) + '"' : "") + ">" + esc(r.n) + "</span>" +
+      '<span class="meta">' + bits + "</span>" + (chips ? '<span class="chips">' + chips + "</span>" : "") + "</div>";
   }
 
   function runSearch() {
