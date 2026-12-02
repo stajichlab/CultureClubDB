@@ -24,7 +24,7 @@ function aliasKey(q) {
 }
 
 const COUNTRY_EXTRA = { USA: "United States", "United Kingdom": "UK" };   // so the common long/short forms find them
-const tokenizeText = (r) => [r.so, r.su, r.lo, r.c, r.cr, COUNTRY_EXTRA[r.c], r.me, r.pr, (r.al || []).join(" "), (r.au || []).join(" ")].filter(Boolean).join(" ");
+const tokenizeText = (r) => [r.so, r.su, r.lo, r.c, r.cr, COUNTRY_EXTRA[r.c], r.ar, r.me, r.pr, (r.al || []).join(" "), (r.au || []).join(" ")].filter(Boolean).join(" ");
 const synText = (r) => (r.t && D.taxa[r.t] ? [D.taxa[r.t][0], ...D.taxa[r.t][1]].join(" ") : "");
 
 async function init(url) {

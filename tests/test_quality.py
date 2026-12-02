@@ -40,6 +40,7 @@ def test_override_dates_html_country(tmp_path):
     r = {x["accession"]: x for x in json.loads((out / "strains.json").read_text())}
     assert "NRRL:Y-2154XY-2155-1" in r and rep["unparsed_ids"] == []
     assert rep["id_overrides_used"][0]["raw"] == "Y-2154X Y-2155 -1"
+    assert r["NRRL:Y-2154XY-2155-1"]["accession_raw"] == "Y-2154X Y-2155 -1"        # raw text kept, searchable
     assert r["NRRL:36497"]["name"] == "Fusarium tricinctum"                        # formatting tag stripped
     assert "accession_date" not in r["NRRL:36497"] and rep["bad_dates"][0]["raw"] == "Fusarium staphyleae"
     assert r["NRRL:36497"]["country"] == "USA" and r["NRRL:36497"]["country_raw"] == "US(1945)"

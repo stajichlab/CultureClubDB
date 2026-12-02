@@ -92,7 +92,7 @@
     if (!d) { $("status").textContent = "Not found"; $("view").innerHTML = '<p>No such strain. <a href="#/">Back to search</a></p>'; markRendered(); return; }
     var r = d.r;
     $("status").textContent = "";
-    var rows = [["NRRL number", esc(r.a.replace("NRRL:", "NRRL "))], ["Current name", '<span class="name">' + esc(r.n) + "</span>"]];
+    var rows = [["NRRL number", esc(r.a.replace("NRRL:", "NRRL ")) + (r.ar ? " <small>(written in the catalog as " + esc(r.ar) + ")</small>" : "")], ["Current name", '<span class="name">' + esc(r.n) + "</span>"]];
     if (r.o && r.o.length) rows.push(["Former / other names", esc(r.o.join("; "))]);
     if (d.taxon) {
       var syn = d.taxon.synonyms.filter(function (x) { return x.toLowerCase() !== r.n.toLowerCase(); });

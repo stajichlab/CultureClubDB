@@ -38,7 +38,7 @@ def export(build_dir, out_dir):
             row["au"] = r["alias_unparsed"]
         for k, f in (("ty", "type_strain"), ("rg", "risk_group"), ("so", "source"), ("d", "accession_date"),
                      ("su", "substrate"), ("lo", "location_detail"), ("c", "country"), ("cr", "country_raw"), ("tp", "optimum_temp"),
-                     ("me", "media"), ("mi", "media_id"), ("pr", "products")):
+                     ("me", "media"), ("mi", "media_id"), ("pr", "products"), ("ar", "accession_raw")):
             if r.get(f):
                 row[k] = r[f]
         rows.append(row)

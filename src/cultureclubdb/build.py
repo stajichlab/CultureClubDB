@@ -215,6 +215,7 @@ def build(sources, out, exclude_nonpublic=False, names_dmp=None):
             if acc is None and (source, d.get("accession", "")) in overrides:
                 acc = parse(overrides[(source, d["accession"])])
                 report["id_overrides_used"].append({"source": source, "row": d["row"], "raw": d["accession"], "canonical": acc.canonical})
+                d["accession_raw"] = d["accession"]
             if acc is None:
                 report["unparsed_ids"].append({"source": source, "row": d["row"], "raw": d.get("accession", "")})
                 continue
@@ -235,6 +236,8 @@ def build(sources, out, exclude_nonpublic=False, names_dmp=None):
             d["country_raw"] = raw_country if raw_country and raw_country != d["country"] else ""
             r = recs.setdefault(key, {"accession": key, "prefix": acc.prefix, "number": acc.number, "suffix": acc.suffix,
                                       "sources": [], "prov": [], "aliases": [], "extra": {}})
+            if d.get("accession_raw"):
+                r["accession_raw"] = d["accession_raw"]          # as written in the catalog; kept searchable
             r["sources"].append(source)
             r["prov"].append({"source": source, "row": d["row"]})
             if "name" in r and d.get("name") and r["name"].lower().split()[:2] != d["name"].lower().split()[:2]:
