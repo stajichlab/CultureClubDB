@@ -56,7 +56,9 @@ export default async function run(page) {
   r = await q('Absidia anomla'); check('misspelling still finds it', r.accs.includes('NRRL 1234'), r.accs);
   r = await q('Fusarium');
   eq('genus', r.accs.sort(), ['NRRL 1400', 'NRRL 1401']);
-  check('HTML in a name is escaped, not rendered', r.html.includes('&lt;b&gt;bold&lt;/b&gt;') && !(await page.locator('#view b').count()), r.html.slice(0, 200));
+  check('HTML in a name is escaped, not rendered', r.html.includes('&lt;img src=x&gt;') && !(await page.locator('#view img').count()), r.html.slice(0, 200));
+  r = await q('united states'); check('normalized country: long form finds raw US(1945)', r.accs.includes('NRRL 1403'), r.accs);
+  r = await q('usa'); check('normalized country: short form too', r.accs.includes('NRRL 1403'), r.accs);
   await act(() => page.setChecked('#f-type', true));
   eq('type strains only', await page.locator('.row a.acc').allTextContents(), ['NRRL 1401']);
   await act(() => page.setChecked('#f-type', false));
@@ -64,7 +66,7 @@ export default async function run(page) {
   await act(() => page.setChecked('#f-prokaryote', false));
   eq('collection filter excludes them', await page.locator('.row a.acc').count(), 0);
   await act(() => page.setChecked('#f-prokaryote', true));
-  r = await q(''); check('browse mode shows the public total', /^14 results/.test(r.status), r.status);
+  r = await q(''); check('browse mode shows the public total', /^15 results/.test(r.status), r.status);
   r = await q('zzzzqq'); check('no match message', /No matches/.test(r.html) && /^0 results/.test(r.status), r.status);
 
   // detail page
@@ -77,6 +79,9 @@ export default async function run(page) {
   check('detail: same-number siblings incl. internal badge', /Other strains with the same number/.test(d) && /NRRL B-1234/.test(d) && /2014 internal/.test(d));
   check('detail: unknown temp hidden', !/Optimum temp \(°C\)\s*0\b/.test(d));
   check('detail: lookup links', (await page.locator('#view a[href*="ncbi.nlm.nih.gov"]').count()) >= 4);
+  await act(() => page.goto(base + '#/strain/NRRL-1403'));
+  await page.waitForSelector('dl.detail');
+  check('detail: normalized country with the catalog value', /USA \(catalog: US\(1945\)\)/.test((await page.textContent('#view')).replace(/\s+/g, ' ')));
   await act(() => page.goto(base + '#/strain/NRRL-77777'));
   check('detail: unknown strain', /No such strain/.test(await page.textContent('#view')));
 

@@ -48,7 +48,8 @@ def main(out):
             ["Y-543", "Candida parapsilosis", 1, "NRRL Y-182", "Test Collection", None, "Bladder", "", "Denmark", "NO", 25],
             ["Y-1234", "Zygosaccharomyces rouxii", 1, None, "Test Collection", None, "Maple butter", "", "Canada", "NO", 25],
             ["YB-1234", "Candida pseudorhagii", 1, "CBS 9997", "Test Collection", None, "Bark beetle", "", "Canada", "YES", 25],
-            ["1400", "Fusarium test <b>bold</b> & co", 1, None, "Test Collection", None, "Wheat", "", "Germany", "NO", 25],
+            ["1400", "Fusarium test <img src=x> & co", 1, None, "Test Collection", None, "Wheat", "", "Germany", "NO", 25],
+            ["1403", "Aspergillus testus", 1, None, "Test Collection", None, "Soil", "", "US(1945)", "NO", 25],   # country normalized to USA, raw kept
             ["1402", "Penicillium decoy", 1, "NRRL Y-1825=ATCC 5", "Test Collection", None, "Wheat", "", "Germany", "NO", 25],   # distractor: fuzzy text matches for `NRRL Y-182`
             ["1401", "Fusarium graminearum", 1, None, "Test Collection", None, "Wheat", "", "Germany", "YES", 25],
         ])
