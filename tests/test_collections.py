@@ -27,11 +27,11 @@ def opener(log, challenge=False):
 def test_crawl_follows_only_catalog_pages_and_merges_groups(tmp_path):
     log = []
     rows = fgsc.crawl(PoliteFetcher(tmp_path, delay=0, opener=opener(log)))
-    assert [r["strain_id"] for r in rows] == ["A188", "A205", "2489"]
-    a188 = rows[0]
+    assert [r["strain_id"] for r in rows] == ["2489", "A188", "A205"]
+    a188 = rows[1]
     assert a188["record_id"] == "109" and a188["species"] == "nidulans" and a188["reporting_genes"] == "riboA1;wA3" and a188["alt_stock_no"] == "M1085"
     assert a188["group"] == "Schizophyllum; Wild types"            # same strain in two categories keeps both
-    assert rows[2]["notes"] == "Origin: Oak Ridge"                   # unknown columns are kept, not dropped
+    assert rows[0]["notes"] == "Origin: Oak Ridge"                   # unknown columns are kept, not dropped
     assert not any("elsewhere" in u or "pricing" in u for u in log)  # offsite and non-catalog links are not followed
     assert sum(u.endswith("catalog_details.php?cat=142") for u in log) == 1
 
@@ -41,7 +41,7 @@ def test_cache_means_no_second_request(tmp_path):
     fgsc.crawl(PoliteFetcher(tmp_path, delay=0, opener=opener(log)))
     n = len(log)
     fgsc.crawl(PoliteFetcher(tmp_path, delay=0, opener=opener(log)))
-    assert len(log) == n + 1                                         # only robots.txt is asked for again
+    assert len(log) == n                                             # a fully cached crawl makes no requests at all
 
 
 def test_blocked_site_stops_without_retry(tmp_path):
@@ -75,7 +75,7 @@ def test_load_and_site_rows(tmp_path):
     assert [c["meta"]["id"] for c in got] == ["fgsc"]                # czeum has no csv yet: skipped, not an error
     assert describe(root) == ["czeum: pending (waiting for data. The site sits behind a Cloudflare bot challenge (HTTP 403), so it cannot be scraped. Ask the curators for a strain-ID/species export, or add czeum.csv (columns strain_id,species) from a manual save.)", "fgsc: 3 rows"]
     out = site_rows(got[0], 5)
-    assert out[0] == {"a": "FGSC:A188", "n": "nidulans", "g": 0, "s": [5], "gp": "Schizophyllum; Wild types", "ri": "109",
+    assert out[1] == {"a": "FGSC:A188", "n": "nidulans", "g": 0, "s": [5], "gp": "Schizophyllum; Wild types", "ri": "109",
                       "x": [["Reporting genes", "riboA1;wA3"], ["Alt. stock no.", "M1085"]]}
 
 
