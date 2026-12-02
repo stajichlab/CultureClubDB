@@ -4,6 +4,8 @@
   var NRRLID = window.NRRLID;
   var $ = function (id) { return document.getElementById(id); };
   var worker = new Worker("worker.js");
+  var rendered = 0;
+  function markRendered() { document.documentElement.dataset.rendered = String(++rendered); }   // lets tests wait for a render
   var seq = 0, meta = null, ready = false, state = { q: "", off: 0 };
   var DATA_URL = "data/site.json";
 
@@ -81,12 +83,13 @@
     if ((b = $("prev"))) b.onclick = function () { state.off = Math.max(0, state.off - 50); runSearch(); window.scrollTo(0, 0); };
     if ((b = $("next"))) b.onclick = function () { state.off += 50; runSearch(); window.scrollTo(0, 0); };
     if ((b = $("export"))) b.onclick = function () { worker.postMessage({ type: "export", q: state.q, filters: filters() }); };
+    markRendered();
   }
 
   function showDetail(m) {
     if (m.seq !== seq) return;
     var d = m.data;
-    if (!d) { $("status").textContent = "Not found"; $("view").innerHTML = '<p>No such strain. <a href="#/">Back to search</a></p>'; return; }
+    if (!d) { $("status").textContent = "Not found"; $("view").innerHTML = '<p>No such strain. <a href="#/">Back to search</a></p>'; markRendered(); return; }
     var r = d.r;
     $("status").textContent = "";
     var rows = [["NRRL number", esc(r.a.replace("NRRL:", "NRRL "))], ["Current name", '<span class="name">' + esc(r.n) + "</span>"]];
@@ -110,6 +113,7 @@
       '<dl class="detail">' + rows.map(function (x) { return "<dt>" + x[0] + "</dt><dd>" + x[1] + "</dd>"; }).join("") + "</dl>" +
       "<h2>Look up elsewhere</h2>" + links + sib + "<h2>Sources</h2><p>" + srcs + "</p>";
     window.scrollTo(0, 0);
+    markRendered();
   }
 
   worker.onmessage = function (e) {
