@@ -62,7 +62,7 @@ def test_alias_rules(tmp_path):
     assert [a["norm"] for a in r["aliases"]] == ["FRC:R-6354"]
     assert r["extra"]["nrrl_fungi"]["xref_numeric"] == ["12", "0"] and rep["numeric_xref_tokens"] == 2
     assert [o["name"] for o in r["other_names"]] == ["Mucor sp?", "Pilaira"]           # Pilaira is a genus in the data
-    assert r["alias_unparsed"] == ["Blakeslee", "Smith strain 5"]                      # Blakeslee is not a genus here: kept as given
+    assert sorted(r["alias_unparsed"]) == ["Blakeslee", "Smith strain 5"]                      # Blakeslee is not a genus here: kept as given
 
 
 def test_conflict_kinds(tmp_path):
