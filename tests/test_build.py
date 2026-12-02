@@ -26,6 +26,7 @@ def fixtures(tmp_path):
     with open(tmp_path / "i.csv", "w", newline="", encoding="utf-8-sig") as fh:
         w = csv.writer(fh)
         w.writerow(["1234", "NRRL", "Absidia", "anomala", "", "", "FALSE", "1963-12-04", "x", "", "Soil", "", "Poland", "F", "F", "T"])
+        w.writerow(["1235", "NRRL", "Mortierella", "glauca", "", "", "FALSE", "1963-12-04", "x", "Mucor sp=<None>=Am4-15", "", "", "", "F", "F", "T"])
         w.writerow(["A-1234", "NRRL", "Mucor", "hiemalis", "", "", "FALSE", "1963-12-04", "x", "", "", "", "", "F", "F", "T"])
     return [("nrrl_fungi", tmp_path / "f.xlsx"), ("nrrl_prokaryote", tmp_path / "p.xlsx"),
             ("nrrl_patent", tmp_path / "t.xlsx"), (INTERNAL, tmp_path / "i.csv")]
@@ -42,8 +43,13 @@ def test_merge_and_flags(tmp_path):
     assert recs["NRRL:A-1234"]["group"] == "internal"
     assert recs["NRRL:1235"]["name"] == "Absidia glauca"          # float-typed ID cell
     assert recs["NRRL:Y-6762-3"]["suffix"] == "-3"
-    assert m["by_group"] == {"public": 4, "internal": 1}
-    assert rep["unparsed_ids"] == [] and rep["name_conflicts"] == []
+    assert m["by_group"] == {"public": 4, "internal": 1}   # 1235 merges into the public record
+    assert rep["unparsed_ids"] == []
+    assert [c["key"] for c in rep["name_conflicts"]] == ["NRRL:1235"]   # surfaced in the report, and kept as another name
+    assert recs["NRRL:1235"]["other_names"] == [
+        {"name": "Mortierella glauca", "source": INTERNAL, "kind": "source_name"},
+        {"name": "Mucor sp", "source": INTERNAL, "kind": "xref_name"}]
+    assert recs["NRRL:1235"]["alias_unparsed"] == ["Am4-15"]          # <None> skipped, Mucor sp is a name, not an alias
 
 
 def test_aliases_keep_everything(tmp_path):

@@ -26,6 +26,17 @@ from .accession import parse
 SCHEMA = Path(__file__).resolve().parents[2] / "schema"
 INTERNAL = "NRRL_2014_internal"
 PUBLIC_SOURCES = ("nrrl_fungi", "nrrl_prokaryote", "nrrl_patent")
+PLACEHOLDERS = {"<NONE>", "NONE GIVEN", "NONE", "N.A.", "NA", "N/A", "UNKNOWN"}
+NAME_LIKE = re.compile(r"^[A-Z][a-z]+ [a-z][a-z.\-]*(?: \S.*)?$")   # "Mucor sp", "Rhizopus arrhizus var. x"
+
+
+def add_other_name(r, name, source, kind):
+    """Keep every distinct name searchable (old and variant names); never drop one."""
+    key = " ".join(name.lower().split())
+    if key == " ".join(r.get("name", "").lower().split()):
+        return
+    if all(" ".join(o["name"].lower().split()) != key for o in r.setdefault("other_names", [])):
+        r["other_names"].append({"name": name, "source": source, "kind": kind})
 
 
 def cell(v):
@@ -54,7 +65,7 @@ def load_registry():
 def parse_alias(token, registry):
     """Return (alias_norm, code, id) or None (caller keeps the raw token as unparsed)."""
     t = unicodedata.normalize("NFKC", token).strip().upper()
-    if not t or t in ("N.A.", "NA", "N/A", "NONE"):
+    if not t or t in PLACEHOLDERS:
         return "skip"
     m = re.match(r"^(?:NRRL[\s:_-]*)?(A)-?(\d+[A-Z]?)$", t)
     if m:
@@ -136,6 +147,8 @@ def build(sources, out, exclude_nonpublic=False):
             r["prov"].append({"source": source, "row": d["row"]})
             if "name" in r and d.get("name") and r["name"].lower().split()[:2] != d["name"].lower().split()[:2]:
                 report["name_conflicts"].append({"key": key, "a": r["name"], "a_sources": list(r["sources"][:-1]), "b": d["name"], "b_source": source})
+            if r.get("name") and d.get("name"):
+                add_other_name(r, d["name"], source, "source_name")
             for role in ("name", "risk_group", "source", "accession_date", "substrate", "location_detail", "country",
                          "type_strain", "optimum_temp", "media", "media_id", "products"):
                 if d.get(role) and not r.get(role):
@@ -147,6 +160,9 @@ def build(sources, out, exclude_nonpublic=False):
                 p = parse_alias(tok, registry)
                 if p == "skip":
                     continue
+                if p is None and NAME_LIKE.match(tok.strip()):
+                    r.setdefault("_xref_names", []).append((tok.strip(), source))
+                    continue
                 if p is None:
                     report["unparsed_alias_tokens"][(source, tok.strip())] += 1
                     r.setdefault("alias_unparsed", [])
@@ -157,6 +173,11 @@ def build(sources, out, exclude_nonpublic=False):
                     r["aliases"].append({"norm": p[0], "code": p[1], "id": p[2], "raw": tok.strip(), "source": source})
         manifest["sources"][source] = {"file": Path(path).name, "sha256": sha(path), "rows_used": n, "public": public}
     for r in recs.values():
+        for nm, src in r.pop("_xref_names", []):
+            if r.get("name"):
+                add_other_name(r, nm, src, "xref_name")
+            else:
+                r["name"] = nm
         r["group"] = "public" if any(s != INTERNAL for s in r["sources"]) else "internal"
     ordered = sorted(recs.values(), key=lambda r: (r["prefix"], r["number"], r["suffix"]))
     out = Path(out)
