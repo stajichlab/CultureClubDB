@@ -76,3 +76,18 @@ def test_parse_alias():
     assert parse_alias("A-9483", reg)[0] == "NRRL:A-9483"
     assert parse_alias("N.A.", reg) == "skip"
     assert parse_alias("Blakeslee C369", reg) is None
+
+
+def test_old_names_are_columns_and_lookups(tmp_path):
+    out = tmp_path / "out"
+    build(fixtures(tmp_path), out)
+    rows = [ln.split("\t") for ln in (out / "strains.tsv").read_text().splitlines()]
+    h = rows[0]
+    r = next(x for x in rows[1:] if x[0] == "NRRL:1235")
+    assert r[h.index("current_name")] == "Absidia glauca" and r[h.index("genus")] == "Absidia"
+    assert r[h.index("old_names")] == "Mortierella glauca;Mucor sp"
+    names = [ln.split("\t") for ln in (out / "names.tsv").read_text().splitlines()[1:]]
+    hits = {(n[0], n[2], n[3]) for n in names}
+    assert ("mortierella glauca", "old", "NRRL:1235") in hits           # old name finds the strain
+    assert ("mucor sp", "xref_name", "NRRL:1235") in hits
+    assert ("absidia glauca", "current", "NRRL:1235") in hits

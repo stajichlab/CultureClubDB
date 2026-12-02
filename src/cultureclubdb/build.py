@@ -116,6 +116,41 @@ def read_rows(path, source, cols):
         yield d
 
 
+FLAT_COLS = ["accession", "group", "sources", "current_name", "genus", "species", "old_names", "aliases", "alias_unparsed",
+             "type_strain", "risk_group", "source", "accession_date", "substrate", "location_detail", "country",
+             "optimum_temp", "media", "media_id", "products"]
+
+
+def name_key(n):
+    """Lookup key for a name: lowercase, single-spaced, punctuation-light (`Absidia  corymbifera` == `absidia corymbifera`)."""
+    return re.sub(r"\s+", " ", re.sub(r"[^\w\s.-]", "", n.lower())).strip()
+
+
+def write_flat(recs, out):
+    """strains.tsv: one row per strain, old names and aliases as `;`-joined columns.
+    names.tsv: one row per (name, strain) so any current, former, variant or cross-reference name finds its strain."""
+    with open(out / "strains.tsv", "w", encoding="utf-8", newline="") as fh, \
+            open(out / "names.tsv", "w", encoding="utf-8", newline="") as nh:
+        w, nw = csv.writer(fh, delimiter="\t"), csv.writer(nh, delimiter="\t")
+        w.writerow(FLAT_COLS)
+        nw.writerow(["name_key", "name", "kind", "accession", "group", "source"])
+        for r in recs:
+            cur = r.get("name", "")
+            parts = cur.split()
+            row = {"accession": r["accession"], "group": r["group"], "sources": ";".join(r["sources"]),
+                   "current_name": cur, "genus": parts[0] if parts else "", "species": parts[1] if len(parts) > 1 else "",
+                   "old_names": ";".join(o["name"] for o in r.get("other_names", [])),
+                   "aliases": ";".join(a["norm"] for a in r["aliases"]),
+                   "alias_unparsed": ";".join(r.get("alias_unparsed", []))}
+            row.update({k: r.get(k, "") for k in FLAT_COLS if k not in row})
+            w.writerow([row[c] for c in FLAT_COLS])
+            if cur:
+                nw.writerow([name_key(cur), cur, "current", r["accession"], r["group"], ";".join(r["sources"])])
+            for o in r.get("other_names", []):
+                nw.writerow([name_key(o["name"]), o["name"], "old" if o["kind"] == "source_name" else "xref_name",
+                             r["accession"], r["group"], o["source"]])
+
+
 def sha(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
@@ -183,6 +218,7 @@ def build(sources, out, exclude_nonpublic=False):
     out = Path(out)
     out.mkdir(parents=True, exist_ok=True)
     (out / "strains.json").write_text(json.dumps(ordered, ensure_ascii=False, separators=(",", ":")))
+    write_flat(ordered, out)
     manifest["records"] = len(ordered)
     manifest["by_group"] = dict(Counter(r["group"] for r in ordered))
     manifest["exclude_nonpublic"] = exclude_nonpublic
