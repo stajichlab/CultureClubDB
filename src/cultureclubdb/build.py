@@ -135,7 +135,7 @@ def build(sources, out, exclude_nonpublic=False):
             r["sources"].append(source)
             r["prov"].append({"source": source, "row": d["row"]})
             if "name" in r and d.get("name") and r["name"].lower().split()[:2] != d["name"].lower().split()[:2]:
-                report["name_conflicts"].append({"key": key, "a": r["name"], "b": d["name"]})
+                report["name_conflicts"].append({"key": key, "a": r["name"], "a_sources": list(r["sources"][:-1]), "b": d["name"], "b_source": source})
             for role in ("name", "risk_group", "source", "accession_date", "substrate", "location_detail", "country",
                          "type_strain", "optimum_temp", "media", "media_id", "products"):
                 if d.get(role) and not r.get(role):
@@ -148,7 +148,7 @@ def build(sources, out, exclude_nonpublic=False):
                 if p == "skip":
                     continue
                 if p is None:
-                    report["unparsed_alias_tokens"][tok.strip()] += 1
+                    report["unparsed_alias_tokens"][(source, tok.strip())] += 1
                     r.setdefault("alias_unparsed", [])
                     if tok.strip() not in r["alias_unparsed"]:
                         r["alias_unparsed"].append(tok.strip())
@@ -165,7 +165,7 @@ def build(sources, out, exclude_nonpublic=False):
     manifest["records"] = len(ordered)
     manifest["by_group"] = dict(Counter(r["group"] for r in ordered))
     manifest["exclude_nonpublic"] = exclude_nonpublic
-    report["unparsed_alias_tokens"] = report["unparsed_alias_tokens"].most_common(200)
+    report["unparsed_alias_tokens"] = [[s_, t_, n_] for (s_, t_), n_ in report["unparsed_alias_tokens"].most_common(300)]
     (out / "manifest.json").write_text(json.dumps(manifest, indent=1))
     (out / "report.json").write_text(json.dumps(report, indent=1, ensure_ascii=False))
     return manifest, report
@@ -186,7 +186,7 @@ def main(argv=None):
     m, r = build(srcs, a.out, a.exclude_nonpublic)
     print(json.dumps({k: m[k] for k in ("records", "by_group")}),
           f"unparsed_ids={len(r['unparsed_ids'])} dups={len(r['duplicates'])} name_conflicts={len(r['name_conflicts'])} "
-          f"alias_tokens_unparsed={sum(n for _, n in r['unparsed_alias_tokens'])}")
+          f"alias_tokens_unparsed={sum(n for _, _, n in r['unparsed_alias_tokens'])}")
 
 
 if __name__ == "__main__":

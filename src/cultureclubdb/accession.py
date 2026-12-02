@@ -9,7 +9,7 @@ from typing import NamedTuple, Optional
 
 # Closed set, from the Phase 0 survey of the three public catalogs and the 2014 export.
 PREFIXES = frozenset({"A", "Y", "YB", "B", "HD", "NRS", "ISP", "BD", "F", "WC", "S", "L"})
-_RX = re.compile(r"^(?:(?P<prefix>[A-Z]{1,3})[\s-]*)?(?P<num>\d+)(?P<suffix>[A-Z0-9()\-]*)$")
+_RX = re.compile(r"^(?:(?P<prefix>[A-Z]{1,3})[\s-]*)?(?P<num>\d+)(?P<suffix>[A-Z0-9()\-]*(?: [A-Z][A-Z0-9]*)*)$")
 
 
 class Accession(NamedTuple):
@@ -37,7 +37,7 @@ def parse(raw) -> Optional[Accession]:
     m = _RX.match(clean(raw))
     if not m or (m["prefix"] and m["prefix"] not in PREFIXES):
         return None
-    return Accession(m["prefix"] or "", int(m["num"]), m["suffix"])
+    return Accession(m["prefix"] or "", int(m["num"]), m["suffix"].replace(" ", ""))
 
 
 def normalize(raw) -> str:
