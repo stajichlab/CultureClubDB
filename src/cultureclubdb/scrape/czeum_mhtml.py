@@ -15,6 +15,7 @@ from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 
 COLUMNS = ["strain_id", "record_id", "name", "genus", "species", "order", "substrate", "collector", "country"]
+PLACEHOLDERS = {"", "no data", "not evident", "na", "n/a", "unknown", "none"}   # the site writes these for an empty field
 LABELS = {"genus": "genus", "species": "species", "order": "order", "substrate/host": "substrate", "collector": "collector", "country": "country"}
 
 
@@ -58,7 +59,8 @@ class _Cards(HTMLParser):
             k, _, v = self._text.partition(":")
             role = LABELS.get(k.strip().lower())
             if role:
-                self._cur[role] = re.sub(r"\s+", " ", v).strip()
+                v = re.sub(r"\s+", " ", v).strip()
+                self._cur[role] = "" if v.lower() in PLACEHOLDERS else v
             self._in_p = False
 
     def handle_data(self, data):

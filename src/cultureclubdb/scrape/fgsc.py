@@ -96,7 +96,7 @@ def rows_from_page(html):
                 notes.append(f"{h}: {c['text']}")
         if cells and cells[0]["href"]:
             rec["record_id"] = _record_id(cells[0]["href"])
-        rec["strain_id"] = re.sub(r"^FGSC\s*", "", rec["strain_id"]).strip()
+        rec["strain_id"] = re.sub(r"^FGSC\s*#?\s*", "", rec["strain_id"]).strip()
         rec["notes"] = "; ".join(notes)
         if rec["strain_id"]:
             out.append(rec)

@@ -101,3 +101,42 @@ def test_export_appends_collections(tmp_path):
     assert src["collection"] == "fgsc" and src["link"].endswith("id={rid}") and src["public"] is True
     assert {r["a"] for r in d["recs"]} == {"NRRL:1", "FGSC:A188", "FGSC:A205", "FGSC:2489"}
     assert [r for r in d["recs"] if r["a"] == "FGSC:A205"][0]["s"] == [1]
+
+
+def test_fgsc_hash_in_id_is_dropped():
+    html = '<h3 class="section-title">T</h3><table id="strains"><thead><tr><th>FGSC#</th><th>Species</th></tr></thead><tbody><tr><td><a href="strain_detail.php?id=874">FGSC #2</a></td><td>crassa</td></tr></tbody></table>'
+    assert fgsc.rows_from_page(html)[0]["strain_id"] == "2"
+
+
+def make_mhtml(path):
+    import email.message
+    card = ('<li class="card-detail"><a href="https://czeum.herb.lsa.umich.edu/?page_id=254&amp;recordid={0}"><h2>{0}</h2></a>'
+            '<div class="detail-list"><p>Genus: {1}</p><p>Species: {2}</p><p>Order: Chytridiales</p><p>Substrate/Host: no data</p>'
+            '<p>Collector: not evident</p><p>Country: Peru</p></div></li>')
+    html = "<html><body><ul>" + card.format("JEL0005", "Geranomyces", "variabilis") + card.format("AF03", "", "") + card.format("JEL0005", "", "") + "</ul></body></html>"
+    root = email.message.EmailMessage()
+    root.set_content(html, subtype="html")
+    root.add_related(b"\xff\xd8", "image", "jpeg", cid="x")
+    path.write_bytes(root.as_bytes())
+
+
+def test_czeum_mhtml(tmp_path):
+    from cultureclubdb.scrape import czeum_mhtml as cz
+    p = tmp_path / "s.mhtml"
+    make_mhtml(p)
+    rows, n = cz.parse_cards(cz.html_from_mhtml(p))
+    assert n == 3 and [r["strain_id"] for r in rows] == ["JEL0005", "AF03"]      # the duplicate card is folded in
+    r = rows[0]
+    assert r["name"] == "Geranomyces variabilis" and r["order"] == "Chytridiales" and r["country"] == "Peru"
+    assert r["substrate"] == "" and r["collector"] == ""                         # "no data" / "not evident" become empty
+    assert cz.main(["--mhtml", str(p), "--out", str(tmp_path / "czeum.csv")]) == 0
+    assert (tmp_path / "czeum.csv").read_text().splitlines()[0] == ",".join(cz.COLUMNS)
+
+
+def test_czeum_mhtml_without_cards_fails(tmp_path):
+    from cultureclubdb.scrape import czeum_mhtml as cz
+    import email.message
+    m = email.message.EmailMessage()
+    m.set_content("<html><body>challenge</body></html>", subtype="html")
+    (tmp_path / "x.mhtml").write_bytes(m.as_bytes())
+    assert cz.main(["--mhtml", str(tmp_path / "x.mhtml"), "--out", str(tmp_path / "o.csv")]) == 2
