@@ -8,9 +8,11 @@ VECTORS = Path(__file__).parent / "vectors" / "nrrl_ids.tsv"
 
 
 def cases():
+    out = []
     for ln in VECTORS.read_text(encoding="utf-8").splitlines():
         raw, _, exp = ln.partition("\t")
-        yield pytest.param(raw, exp, id=repr(raw))
+        out.append(pytest.param(raw, exp, id=repr(raw)))
+    return out
 
 
 @pytest.mark.parametrize("raw,expected", cases())
