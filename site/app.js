@@ -3,7 +3,7 @@
   "use strict";
   var NRRLID = window.NRRLID;
   var $ = function (id) { return document.getElementById(id); };
-  var worker = new Worker("worker.js");
+  var worker = new Worker("worker.js?v=dev");
   var rendered = 0;
   function markRendered() { document.documentElement.dataset.rendered = String(++rendered); }   // lets tests wait for a render
   var seq = 0, meta = null, ready = false, state = { q: "", off: 0 };

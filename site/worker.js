@@ -6,7 +6,7 @@ const byExtra = new Map();                  // other-collection records: "FGSC:A
 const isNRRL = (r) => r.a.startsWith("NRRL:");
 const PAGE = 50;
 
-importScripts("normalize_id.js");
+importScripts("normalize_id.js?v=dev");
 const { parse, canonical } = self.NRRLID;
 
 function aliasKey(q) {
