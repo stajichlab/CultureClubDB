@@ -1,0 +1,10 @@
+id: arsef
+code: ARSEF
+label: ARS Collection of Entomopathogenic Fungal Cultures (ARSEF)
+home: https://www.ars.usda.gov/northeast-area/ithaca-ny/robert-w-holley-center-for-agriculture-health/emerging-pests-and-pathogens-research/docs/mycology/page-2-arsef-catalogues/
+link: https://www.ars.usda.gov/northeast-area/ithaca-ny/robert-w-holley-center-for-agriculture-health/emerging-pests-and-pathogens-research/docs/mycology/page-2-arsef-catalogues/   # catalogs are PDFs; no per-strain page
+csv: arsef.csv
+id_col: strain_id
+name_col: name
+extra: {catalog: Name taken from}
+source: ARSEF number index of the PDF catalogs (All Catalogs Complete Oct 2017, plus the June 2020 Metarhizium, Isaria, Entomophthorales, Coleoptera, Lepidoptera and Diptera subsets, whose newer names override). The Beauveria subset has no number index and is not read. Parsed by `python -m cultureclubdb.scrape arsef_pdf` (needs pdfplumber).
