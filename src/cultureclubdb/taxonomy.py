@@ -7,7 +7,8 @@ reported, never guessed.
 import re
 from collections import defaultdict
 
-SYNONYM_CLASSES = {"synonym", "equivalent name", "genbank synonym", "genbank anamorph", "anamorph", "teleomorph", "includes"}
+SYNONYM_CLASSES = {"synonym", "genbank synonym", "genbank anamorph", "anamorph", "teleomorph"}
+STRAIN_CLASSES = {"equivalent name", "includes"}   # strain-level designations ("... NRRL Y-366"), kept apart from old names
 UNRANKED = {"sp", "sp.", "spp", "spp.", "cf.", "aff.", "species", "sp.."}
 
 
@@ -27,6 +28,16 @@ def candidate_keys(name):
     return keys
 
 
+def strip_authority(name):
+    """`Candida parapsilosis (Ashford) Langeron & Talice` -> `Candida parapsilosis`. Cuts at the first token after the
+    epithet that starts with `(` or an uppercase letter; `var.`/`f.`/`subsp.` infraspecific words are kept."""
+    toks = name.split()
+    for i in range(2, len(toks)):
+        if toks[i][0] == "(" or toks[i][0].isupper():
+            return " ".join(toks[:i])
+    return name
+
+
 def _lines(path):
     with open(path, encoding="utf-8") as fh:
         for ln in fh:
@@ -38,7 +49,7 @@ def _lines(path):
 def resolve(names_dmp, wanted):
     """wanted: set of name keys. Returns (hits, taxa): hits[key] = ('scientific'|'synonym', taxid) or ('ambiguous', ids);
     taxa[taxid] = {'name': scientific name, 'synonyms': [{'name', 'class'}]} for the linked taxids only."""
-    sci, syn = defaultdict(set), defaultdict(set)
+    sci, syn, auth = defaultdict(set), defaultdict(set), defaultdict(set)
     for taxid, name, cls in _lines(names_dmp):
         k = name_key(name)
         if k in wanted:
@@ -46,9 +57,13 @@ def resolve(names_dmp, wanted):
                 sci[k].add(taxid)
             elif cls in SYNONYM_CLASSES:
                 syn[k].add(taxid)
+        if cls in SYNONYM_CLASSES:
+            ka = name_key(strip_authority(name))
+            if ka != k and ka in wanted:
+                auth[ka].add(taxid)          # synonym stored with an authority tail
     hits = {}
     for k in wanted:
-        for how, table in (("scientific", sci), ("synonym", syn)):
+        for how, table in (("scientific", sci), ("synonym", syn), ("synonym", auth)):
             ids = table.get(k, set())
             if len(ids) == 1:
                 hits[k] = (how, next(iter(ids)))
@@ -60,11 +75,15 @@ def resolve(names_dmp, wanted):
     taxa = {}
     for taxid, name, cls in _lines(names_dmp):
         if taxid in ids:
-            t = taxa.setdefault(taxid, {"name": "", "synonyms": []})
+            t = taxa.setdefault(taxid, {"name": "", "synonyms": [], "strain_names": []})
             if cls == "scientific name":
                 t["name"] = name
             elif cls in SYNONYM_CLASSES:
-                t["synonyms"].append({"name": name, "class": cls})
+                clean = strip_authority(name)
+                if all(name_key(x["name"]) != name_key(clean) for x in t["synonyms"]):
+                    t["synonyms"].append({"name": clean, "class": cls, **({"raw": name} if clean != name else {})})
+            elif cls in STRAIN_CLASSES:
+                t["strain_names"].append(name)
     return hits, taxa
 
 
