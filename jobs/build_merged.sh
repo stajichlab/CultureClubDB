@@ -18,4 +18,6 @@ if [ "${NONPUBLIC_EXCLUDE:-0}" = 1 ]; then EXTRA+=(--exclude-nonpublic); OUT=$OU
 cd "$REPO"
 uv run python -I -m cultureclubdb.build --fungi "$RAW"/Fungi_Catalog*.xlsx --prokaryote "$RAW"/Porkaryote_Catalog*.xlsx \
     --patent "$RAW"/patent_in_catalog*.xlsx "${EXTRA[@]}" --names-dmp "$NAMES_DMP" --out "$OUT"
-ls -la "$OUT"
+uv run python -I -m cultureclubdb.export_site "$OUT" "$OUT/site_data"
+ls -la "$OUT" "$OUT/site_data"
+gzip -c "$OUT/site_data/site.json" | wc -c | awk '{printf "site.json gzip bytes: %d\n", $1}'

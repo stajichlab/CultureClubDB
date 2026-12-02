@@ -11,3 +11,4 @@ isolatesDB_nrrl_*.csv
 __pycache__/
 .pytest_cache/
 build/
+site/data/
