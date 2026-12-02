@@ -16,8 +16,10 @@ const cache = new Map();
 
 http.createServer((req, res) => {
   const url = new URL(req.url, "http://x").pathname;
-  let file = url === "/data/site.json" ? dataFile : path.join(root, url === "/" ? "index.html" : url);
-  if (!file.startsWith(root) && file !== dataFile) { res.writeHead(403).end(); return; }
+  let file = url === "/data/site.json" ? dataFile
+    : url.startsWith("/__tests/") ? path.join(here, path.basename(url))        // timing harness pages, not part of the site
+    : path.join(root, url === "/" ? "index.html" : url);
+  if (!file.startsWith(root) && file !== dataFile && !file.startsWith(here)) { res.writeHead(403).end(); return; }
   fs.readFile(file, (err, buf) => {
     if (err) { res.writeHead(404).end("not found"); return; }
     const type = types[path.extname(file)] || "application/octet-stream";

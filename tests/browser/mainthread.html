@@ -1,0 +1,31 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>worker.js on the main thread (timing harness only; not shipped)</title>
+<script>
+// Chrome's CDP CPU throttling applies to pages, not workers. This runs the identical site/worker.js code on the main thread so the
+// throttle reaches it, and records the same phase timings plus per-query search time.
+globalThis.importScripts = function () {
+  for (var i = 0; i < arguments.length; i++) {
+    var x = new XMLHttpRequest(); x.open("GET", "/" + arguments[i], false); x.send();
+    (0, eval)(x.responseText + "\n//# sourceURL=" + arguments[i]);
+  }
+};
+var xhr = new XMLHttpRequest(); xhr.open("GET", "/worker.js", false); xhr.send();
+(0, eval)(xhr.responseText + "\n//# sourceURL=worker.js");
+var t0 = performance.now(), res = { phases: {}, queries: [] }, waiters = [];
+window.addEventListener("message", function (e) {
+  var m = e.data;
+  if (m.type === "exact-ready") { res.phases = Object.assign({}, m.timings); res.exact_ready_wall_ms = performance.now() - t0; }
+  else if (m.type === "ready") { Object.assign(res.phases, m.timings); res.text_ready_wall_ms = performance.now() - t0; }
+  else if (m.type === "results") res.queries.push({ ms: m.ms, total: m.total });
+  if (m.type === "ready" || m.type === "results") waiters.splice(0).forEach(function (f) { f(m); });
+});
+function send(data) { return new Promise(function (r) { waiters.push(r); window.dispatchEvent(new MessageEvent("message", { data: data })); }); }
+(async function () {
+  await send({ type: "init", url: "/data/site.json" });
+  var qs = ["Y-182", "1234", "ATCC 22738", "Fusarium", "Absidia corymbifra", "Poland", "soil", "Candida parapsilosis"], seq = 0;
+  for (var rep = 0; rep < 5; rep++) for (var i = 0; i < qs.length; i++)
+    await send({ type: "search", seq: ++seq, q: qs[i], offset: 0, filters: { internal: false, typeOnly: false, collections: [] } });
+  document.documentElement.dataset.mainResult = JSON.stringify(res);
+})();
+</script>
