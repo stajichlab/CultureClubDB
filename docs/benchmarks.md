@@ -33,3 +33,6 @@ An exact lookup issued while the text index is still building returns in 23-51 m
 - The text index is the cost to cut: it covers names, old names, taxonomy synonyms and a free-text field (source, substrate, location, media,
   products, aliases). Indexing only names first and the free-text field afterwards, or splitting the data so exact lookup needs a much
   smaller first file, are the candidate fixes. Not done; the targets above are unchanged.
+
+## Status
+Deferred by the owner on 2026-12-01: the current text-index design is accepted as is; tuning for phone-class devices is parked until later. The targets above stay as the goal.
