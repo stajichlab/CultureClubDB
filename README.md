@@ -41,7 +41,7 @@ the data contains them (see `docs/display_flag.md`).
 ## Tests
 ```bash
 uv run pytest                  # Python: normalizer vectors, merge, taxonomy, export (synthetic fixtures)
-node --test tests/js           # JS normalizer against the same vectors
+node --test "tests/js/*.test.mjs"           # JS normalizer against the same vectors
 tests/browser/run.sh           # browser test on the synthetic fixture (41 checks), no real data needed
 DATA=site/data/site.json tests/browser/run_timing.sh   # load/query timings on real data; see docs/benchmarks.md for the worker-throttling caveat
 ```

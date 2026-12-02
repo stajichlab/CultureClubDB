@@ -137,7 +137,7 @@
     var id = r.a.slice(r.a.indexOf(":") + 1);
     var url = (src.link || "").replace("{id}", encodeURIComponent(id)).replace("{rid}", encodeURIComponent(r.ri || id));
     var rows = [["Strain", esc(label(r))], ["Name as listed", '<span class="name">' + esc(r.n) + "</span>"]];
-    if (r.gp) rows.push(["Category", esc(r.gp)]);
+    if (r.gp && !(r.x || []).some(function (p) { return p[1] === r.gp; })) rows.push(["Category", esc(r.gp)]);
     (r.x || []).forEach(function (p) { rows.push([esc(p[0]), esc(p[1])]); });
     rows.push(["Collection", esc(src.label || "")]);
     var term = encodeURIComponent('"' + label(r) + '"');
