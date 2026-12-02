@@ -10,3 +10,4 @@ isolatesDB_nrrl_*.csv
 .venv/
 __pycache__/
 .pytest_cache/
+build/
