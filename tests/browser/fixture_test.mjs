@@ -57,11 +57,11 @@ export default async function run(page) {
   r = await q('Fusarium');
   eq('genus', r.accs.sort(), ['NRRL 1400', 'NRRL 1401']);
   check('HTML in a name is escaped, not rendered', r.html.includes('&lt;img src=x&gt;') && !(await page.locator('#view img').count()), r.html.slice(0, 200));
-  r = await q('united states'); check('normalized country: long form finds raw US(1945)', r.accs.includes('NRRL 1403'), r.accs);
-  r = await q('usa'); check('normalized country: short form too', r.accs.includes('NRRL 1403'), r.accs);
   await act(() => page.setChecked('#f-type', true));
   eq('type strains only', await page.locator('.row a.acc').allTextContents(), ['NRRL 1401']);
   await act(() => page.setChecked('#f-type', false));
+  r = await q('united states'); check('normalized country: long form finds raw US(1945)', r.accs.includes('NRRL 1403'), r.accs);
+  r = await q('usa'); check('normalized country: short form too', r.accs.includes('NRRL 1403'), r.accs);
   r = await q('Bacillus'); eq('prokaryote names', r.accs.length, 3);
   await act(() => page.setChecked('#f-prokaryote', false));
   eq('collection filter excludes them', await page.locator('.row a.acc').count(), 0);
