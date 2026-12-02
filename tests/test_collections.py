@@ -141,3 +141,22 @@ def test_czeum_mhtml_without_cards_fails(tmp_path):
     m.set_content("<html><body>challenge</body></html>", subtype="html")
     (tmp_path / "x.mhtml").write_bytes(m.as_bytes())
     assert cz.main(["--mhtml", str(tmp_path / "x.mhtml"), "--out", str(tmp_path / "o.csv")]) == 2
+
+
+def test_cbs_download(tmp_path):
+    from cultureclubdb.scrape import cbs_download as cbs
+    head = ["ID", "CBS number", "Date of accession", "Other collections", "Status of the strain", "Type of organism", "Taxon name", "new.Taxon name"]
+    rows = [["106638", "CBS 155606", "2026/07/09", "BRIP 76303 a", "ex type of Neocosmospora easleyae", "Filamentous fungi", "Neocosmospora easleyae", ""],
+            ["106933", "CBS 155811", "2026/08/14", "FMR 21119", "ex-type of Acidiella metalloradicicola", "Filamentous fungi", "-", "Acidiella metalloradicicola"],
+            ["1", "", "", "", "", "", "ignored: no CBS number", ""],
+            ["106638", "CBS 155606", "", "", "", "", "duplicate row", ""]]
+    p = tmp_path / "d.tsv"
+    p.write_text("\n".join("\t".join(r) for r in [head] + rows) + "\n")
+    out, skipped = cbs.parse_rows(cbs.read_table(p))
+    assert skipped == 1
+    assert out == [{"strain_id": "155606", "record_id": "106638", "name": "Neocosmospora easleyae"},
+                   {"strain_id": "155811", "record_id": "106933", "name": "Acidiella metalloradicicola"}]
+    assert cbs.main(["--table", str(p), "--out", str(tmp_path / "cbs.csv")]) == 0
+    assert (tmp_path / "cbs.csv").read_text().splitlines()[1] == "155606,106638,Neocosmospora easleyae"
+    (tmp_path / "bad.tsv").write_text("a\tb\tc\n1\t2\t3\n")
+    assert cbs.main(["--table", str(tmp_path / "bad.tsv"), "--out", str(tmp_path / "x.csv")]) == 2

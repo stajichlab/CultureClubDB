@@ -156,6 +156,8 @@
     if (m.type === "exact-ready") {
       meta = m.meta; ready = true;
       addCollectionFilters(meta.sources);
+      var more = meta.sources.filter(function (x) { return x.public && x.home; });
+      if (more.length) $("more-sources").innerHTML = "Also lists strains from: " + more.map(function (x) { return '<a href="' + esc(x.home) + '">' + esc(x.label) + "</a>"; }).join("; ") + ".";
       $("ack").textContent = meta.acknowledgement;
       $("release").textContent = "Built " + meta.built_utc.slice(0, 10) + " · " + meta.records.toLocaleString() + " strains" + (meta.taxonomy.mtime_utc ? " · NCBI Taxonomy " + meta.taxonomy.mtime_utc : "");
       if (!meta.exclude_nonpublic && meta.by_group.internal) { $("internal-label").hidden = false; }

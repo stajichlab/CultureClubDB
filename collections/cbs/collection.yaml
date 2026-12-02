@@ -1,0 +1,11 @@
+id: cbs
+code: CBS
+label: CBS-KNAW culture collection (Westerdijk Fungal Biodiversity Institute)
+home: https://wi.knaw.nl/fungal_table
+link: https://wi.knaw.nl/fungal_table        # no per-strain URL known yet; replace when the owner finds the strain-page pattern ({id} = CBS number, {rid} = site ID)
+csv: cbs.csv
+id_col: strain_id
+name_col: name
+record_id_col: record_id
+status: waiting for a hand-downloaded table (Type of organism = Filamentous fungi); then `python -m cultureclubdb.scrape cbs_download --table FILE --out collections/cbs/cbs.csv`
+source: downloaded by hand from the CBS search page (single-page app; not scraped)
