@@ -9,6 +9,7 @@ set -euo pipefail
 PROJ=~/projects/NRRL
 REPO=${REPO:-$PROJ/repo}
 RAW=${RAW:?set RAW to a raw/<date> directory}
+NAMES_DMP=${NAMES_DMP:-/bigdata/stajichlab/shared/projects/Fungi/PopSeq/cache/taxdump/names.dmp}   # read only
 TAG=${TAG:-$(basename "$RAW")}
 INTERNAL=$PROJ/internal/isolatesDB_nrrl_8-12-14.csv
 OUT=$PROJ/build/$TAG
@@ -16,5 +17,5 @@ EXTRA=()
 if [ "${NONPUBLIC_EXCLUDE:-0}" = 1 ]; then EXTRA+=(--exclude-nonpublic); OUT=$OUT.public; elif [ -f "$INTERNAL" ]; then EXTRA+=(--internal "$INTERNAL"); fi
 cd "$REPO"
 uv run python -I -m cultureclubdb.build --fungi "$RAW"/Fungi_Catalog*.xlsx --prokaryote "$RAW"/Porkaryote_Catalog*.xlsx \
-    --patent "$RAW"/patent_in_catalog*.xlsx "${EXTRA[@]}" --out "$OUT"
+    --patent "$RAW"/patent_in_catalog*.xlsx "${EXTRA[@]}" --names-dmp "$NAMES_DMP" --out "$OUT"
 ls -la "$OUT"

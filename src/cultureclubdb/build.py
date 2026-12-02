@@ -22,6 +22,7 @@ import openpyxl
 import yaml
 
 from .accession import parse
+from . import taxonomy
 
 SCHEMA = Path(__file__).resolve().parents[2] / "schema"
 INTERNAL = "NRRL_2014_internal"
@@ -116,7 +117,8 @@ def read_rows(path, source, cols):
         yield d
 
 
-FLAT_COLS = ["accession", "group", "sources", "current_name", "genus", "species", "old_names", "aliases", "alias_unparsed",
+FLAT_COLS = ["accession", "group", "sources", "current_name", "genus", "species", "old_names", "taxid", "taxonomy_synonyms",
+             "aliases", "alias_unparsed",
              "type_strain", "risk_group", "source", "accession_date", "substrate", "location_detail", "country",
              "optimum_temp", "media", "media_id", "products"]
 
@@ -126,9 +128,17 @@ def name_key(n):
     return re.sub(r"\s+", " ", re.sub(r"[^\w\s.-]", "", n.lower())).strip()
 
 
-def write_flat(recs, out):
+def write_flat(recs, out, taxa=None):
     """strains.tsv: one row per strain, old names and aliases as `;`-joined columns.
     names.tsv: one row per (name, strain) so any current, former, variant or cross-reference name finds its strain."""
+    if taxa:
+        with open(out / "taxa_names.tsv", "w", encoding="utf-8", newline="") as th:
+            tw = csv.writer(th, delimiter="\t")
+            tw.writerow(["name_key", "name", "class", "taxid", "scientific_name"])
+            for taxid, t in taxa.items():
+                tw.writerow([name_key(t["name"]), t["name"], "scientific name", taxid, t["name"]])
+                for x in t["synonyms"]:
+                    tw.writerow([name_key(x["name"]), x["name"], x["class"], taxid, t["name"]])
     with open(out / "strains.tsv", "w", encoding="utf-8", newline="") as fh, \
             open(out / "names.tsv", "w", encoding="utf-8", newline="") as nh:
         w, nw = csv.writer(fh, delimiter="\t"), csv.writer(nh, delimiter="\t")
@@ -137,7 +147,10 @@ def write_flat(recs, out):
         for r in recs:
             cur = r.get("name", "")
             parts = cur.split()
-            row = {"accession": r["accession"], "group": r["group"], "sources": ";".join(r["sources"]),
+            t = (taxa or {}).get(r.get("taxid", ""), {})
+            row = {"taxid": r.get("taxid", ""),
+                   "taxonomy_synonyms": ";".join(x["name"] for x in t.get("synonyms", []) if name_key(x["name"]) != name_key(cur)),
+                   "accession": r["accession"], "group": r["group"], "sources": ";".join(r["sources"]),
                    "current_name": cur, "genus": parts[0] if parts else "", "species": parts[1] if len(parts) > 1 else "",
                    "old_names": ";".join(o["name"] for o in r.get("other_names", [])),
                    "aliases": ";".join(a["norm"] for a in r["aliases"]),
@@ -155,7 +168,7 @@ def sha(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
-def build(sources, out, exclude_nonpublic=False):
+def build(sources, out, exclude_nonpublic=False, names_dmp=None):
     cols, registry = load_columns(), load_registry()
     recs, report = {}, {"unparsed_ids": [], "unparsed_alias_tokens": Counter(), "name_conflicts": [], "duplicates": []}
     manifest = {"built_utc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "sources": {}}
@@ -217,8 +230,14 @@ def build(sources, out, exclude_nonpublic=False):
     ordered = sorted(recs.values(), key=lambda r: (r["prefix"], r["number"], r["suffix"]))
     out = Path(out)
     out.mkdir(parents=True, exist_ok=True)
+    taxa = {}
+    if names_dmp:
+        taxa, manifest["taxonomy"] = taxonomy.link(ordered, names_dmp)
+        manifest["taxonomy"]["names_dmp"] = {"file": str(names_dmp), "bytes": Path(names_dmp).stat().st_size,
+                                              "mtime_utc": dt.datetime.fromtimestamp(Path(names_dmp).stat().st_mtime, dt.timezone.utc).date().isoformat()}
+        (out / "taxa.json").write_text(json.dumps(taxa, ensure_ascii=False, separators=(",", ":")))
     (out / "strains.json").write_text(json.dumps(ordered, ensure_ascii=False, separators=(",", ":")))
-    write_flat(ordered, out)
+    write_flat(ordered, out, taxa)
     manifest["records"] = len(ordered)
     manifest["by_group"] = dict(Counter(r["group"] for r in ordered))
     manifest["exclude_nonpublic"] = exclude_nonpublic
@@ -236,12 +255,13 @@ def main(argv=None):
     ap.add_argument("--internal")
     ap.add_argument("--out", required=True)
     ap.add_argument("--exclude-nonpublic", action="store_true")
+    ap.add_argument("--names-dmp", help="NCBI taxdump names.dmp (read only) to link taxids and synonyms")
     a = ap.parse_args(argv)
     srcs = [("nrrl_fungi", a.fungi), ("nrrl_prokaryote", a.prokaryote), ("nrrl_patent", a.patent)]
     if a.internal:
         srcs.append((INTERNAL, a.internal))
-    m, r = build(srcs, a.out, a.exclude_nonpublic)
-    print(json.dumps({k: m[k] for k in ("records", "by_group")}),
+    m, r = build(srcs, a.out, a.exclude_nonpublic, a.names_dmp)
+    print(json.dumps({k: m[k] for k in ("records", "by_group", "taxonomy") if k in m}),
           f"unparsed_ids={len(r['unparsed_ids'])} dups={len(r['duplicates'])} name_conflicts={len(r['name_conflicts'])} "
           f"alias_tokens_unparsed={sum(n for _, _, n in r['unparsed_alias_tokens'])}")
 
