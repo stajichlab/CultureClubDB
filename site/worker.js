@@ -147,7 +147,8 @@ onmessage = async (e) => {
       const { ids, why } = search(m.q, m.filters);
       const page = ids.slice(m.offset || 0, (m.offset || 0) + PAGE).map((i) => ({ r: D.recs[i], why: why.get(i) }));
       postMessage({ type: "results", seq: m.seq, total: ids.length, offset: m.offset || 0, page, textReady, ms: performance.now() - t0,
-                    internalHidden: !m.filters.internal ? search(m.q, { ...m.filters, internal: true }).ids.length - ids.length : 0 });
+                    internalHidden: !m.filters.internal ? search(m.q, { ...m.filters, internal: true }).ids.length - ids.length : 0,
+                    typeHidden: m.filters.typeOnly ? search(m.q, { ...m.filters, typeOnly: false }).ids.length - ids.length : 0 });
     } else if (m.type === "export") {
       postMessage({ type: "export", text: exportTsv(search(m.q, m.filters).ids) });
     } else if (m.type === "detail") {

@@ -86,6 +86,10 @@ export default async function run(page) {
   const fd = (await page.textContent('#view')).replace(/\s+/g, ' ');
   check('collection detail: fields', /FGSC A1234/.test(fd) && /nidulans/.test(fd) && /riboA1;wA3/.test(fd) && /Aspergillus test group/.test(fd), fd.slice(0, 300));
   eq('collection detail: link back', await page.getAttribute('#view a[href*="fgsc.net"]', 'href'), 'https://www.fgsc.net/strain_detail.php?id=101');
+  await act(() => page.goto(base + '#/?q=FGSC&type=1'));
+  check('type-only filter that hides everything says so', /hides \d+ other match/.test(await page.textContent('#view')), await page.textContent('#view'));
+  await act(() => page.click('#show-all-types'));
+  check('"Show all" turns the filter off', !(await page.isChecked('#f-type')) && (await page.locator('.row a.acc').count()) >= 3);
   // detail page
   await act(() => page.goto(base + '#/strain/NRRL-1234'));
   await page.waitForSelector('dl.detail');

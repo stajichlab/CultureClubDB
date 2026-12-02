@@ -84,6 +84,7 @@
     $("status").textContent = s;
     var html = "";
     if (m.internalHidden > 0) html += '<div class="notice">' + m.internalHidden.toLocaleString() + " more match" + (m.internalHidden === 1 ? "" : "es") + " in the NRRL 2014 internal records (hidden). <button class=\"link\" id=\"show-int\">Include them</button></div>";
+    if (m.typeHidden > 0) html += '<div class="notice">"Type strains only" is on and hides ' + m.typeHidden.toLocaleString() + " other match" + (m.typeHidden === 1 ? "" : "es") + ' (some collections do not flag type strains). <button class="link" id="show-all-types">Show all</button></div>';
     html += m.page.map(rowHtml).join("");
     var pages = "";
     if (m.total > 50) {
@@ -96,6 +97,7 @@
     if (!m.total && state.q) html += '<p>No matches. Try a bare number (1234), another collection number (ATCC 22738), or part of a name.</p>';
     $("view").innerHTML = html + pages;
     var b;
+    if ((b = $("show-all-types"))) b.onclick = function () { $("f-type").checked = false; state.off = 0; runSearch(); };
     if ((b = $("show-int"))) b.onclick = function () { $("f-internal").checked = true; state.off = 0; runSearch(); };
     if ((b = $("prev"))) b.onclick = function () { state.off = Math.max(0, state.off - 50); runSearch(); window.scrollTo(0, 0); };
     if ((b = $("next"))) b.onclick = function () { state.off += 50; runSearch(); window.scrollTo(0, 0); };
