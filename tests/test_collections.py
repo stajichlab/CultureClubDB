@@ -160,3 +160,21 @@ def test_cbs_download(tmp_path):
     assert (tmp_path / "cbs.csv").read_text().splitlines()[1] == "155606,106638,Neocosmospora easleyae"
     (tmp_path / "bad.tsv").write_text("a\tb\tc\n1\t2\t3\n")
     assert cbs.main(["--table", str(tmp_path / "bad.tsv"), "--out", str(tmp_path / "x.csv")]) == 2
+
+
+def test_phaff_rows():
+    from cultureclubdb.scrape import phaff_xlsx as ph
+    head = ["Strain ID number", "Genus", "species", "WDCM GCM Other Collection Numbers", "Source host material category", "WDCM GCM Isolated From",
+            "WDCM GCM Geographic Origin", "WDCM GCM Date of Isolation", "Genome sequencing citations", "Ownership of strain"]
+    rows = [head,
+            ["40-119", "Saccharomyces", "cerevisiae", "UCDVEN 1119; CBS 586", "Food fruit", "Grapes", "California, USA", "1939", None, "Owned by UCD or UC"],
+            ["40-105", "Saccharomyces", "cerevisiae", None, "Unknown", "Unknown", "unknown", "<1942", None, "Not owned by UCD or UC"],
+            [None, "Saccharomyces", "x", None, None, None, None, None, None, None],
+            ["40-119", "Saccharomyces", "dup", None, None, None, None, None, None, None]]
+    out, skipped = ph.parse_rows(rows)
+    assert skipped == 1 and [r["strain_id"] for r in out] == ["40-119", "40-105"]
+    assert out[0]["name"] == "Saccharomyces cerevisiae" and out[0]["other_numbers"] == "UCDVEN 1119; CBS 586"
+    assert out[1]["host_category"] == "" and out[1]["origin"] == "" and out[1]["date"] == "<1942"      # "Unknown" becomes empty
+    import pytest
+    with pytest.raises(ValueError, match="expected columns"):
+        ph.parse_rows([["a", "b"], ["1", "2"]])

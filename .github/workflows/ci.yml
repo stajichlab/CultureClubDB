@@ -16,3 +16,4 @@ jobs:
           node-version: 24
       - run: uv run pytest -q
       - run: node --test "tests/js/*.test.mjs"
+      - run: uv run python tools/manifest.py check

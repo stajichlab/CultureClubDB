@@ -1,0 +1,210 @@
+# Data-source manifest for CultureClubDB: where every dataset comes from, how it was obtained, how to refresh it, and what we
+# know about reuse. Hand-edited. Rows and checksums of committed CSVs live in MANIFEST.lock.json, written by `tools/manifest.py update`
+# and verified by `tools/manifest.py check` (also run in CI), so the data and this file cannot drift apart silently.
+#
+# Fields per source
+#   id          matches collections/<id>/ for collections; otherwise a short name
+#   status      in-use | pending (declared, data not in yet) | private (used in builds, never published) | planned
+#   public      true if the data may appear in the public site bundle
+#   method      download | scrape | pdf | spreadsheet | saved-page | external (produced by another project)
+#   landing     the human-facing page; files: the exact files/URLs used, with the dates we retrieved them
+#   command     how the data is turned into the repo/HPCC form (run from the repo root)
+#   cadence     how often we expect to refresh; refresh: the steps
+#   terms       what we know about reuse, and who decided (owner = Jason Stajich)
+#   contact     who to ask when automated access is blocked or terms are unclear
+manifest_version: 1
+policy:
+  default_cadence: every 6 months or on demand (these collections change slowly)
+  politeness: identify as CultureClubDB-research with the repo URL; honour robots.txt and Crawl-Delay; cache pages; never work around a block
+  publish: public data only goes out through a data/<release> pull request that the owner merges (docs/deploy.md); the guard refuses non-public records
+
+sources:
+  - id: nrrl_fungi
+    label: USDA-ARS NRRL Fungi catalog
+    status: in-use
+    public: true
+    method: download
+    owner: USDA-ARS National Center for Agricultural Utilization Research (NRRL Culture Collection)
+    landing: https://apps.ars.usda.gov/nrrl/
+    files:
+      - {name: Fungi_Catalog_April2026.xlsx, url: "https://apps.ars.usda.gov/sites/default/files/assets/tenants/nrrl/documents/2026-04/Fungi_Catalog_April2026.xlsx", published: "2026-04", retrieved: "2026-12-01", sha256: 89ab522ca71e9f60ce53d243ad4f27fc7f1132e017ad39db5d50701c5d1b88f6, rows_used: 26906}
+    command: sbatch jobs/phase0_schema_discovery.sh   # finds the current links by link text on the landing page and archives raw/<date>/
+    cadence: every 6 months or on demand
+    refresh: "1) run the Phase 0 job to archive the new xlsx under raw/<date>/; 2) RAW=... sbatch jobs/build_merged.sh (NONPUBLIC_EXCLUDE=1 COLLECTIONS=1 for a public bundle); 3) tools/publish_data.sh <release> <build-tag>; 4) update files: above"
+    terms: US government work; acknowledge "Microbial strains used in this work were provided by the USDA-ARS Culture Collection (NRRL)." Owner decided public use (2026-11).
+    notes: file URLs change with each release (dated folders), so links are found by text, not fixed.
+
+  - id: nrrl_prokaryote
+    label: USDA-ARS NRRL Prokaryote catalog
+    status: in-use
+    public: true
+    method: download
+    owner: USDA-ARS NRRL
+    landing: https://apps.ars.usda.gov/nrrl/
+    files:
+      - {name: Porkaryote_Catalog_2026.xlsx, url: "https://apps.ars.usda.gov/sites/default/files/assets/tenants/nrrl/documents/2026-11/Porkaryote_Catalog_2026.xlsx", published: "2026-11", retrieved: "2026-12-01", sha256: 13839a1fdae6113647daa691b23212857b4b940b6e25c7e2dfa3bbd5480df8f2, rows_used: 6973}
+    command: sbatch jobs/phase0_schema_discovery.sh
+    cadence: every 6 months or on demand
+    refresh: same as nrrl_fungi
+    terms: same as nrrl_fungi
+
+  - id: nrrl_patent
+    label: USDA-ARS NRRL Patent deposit catalog
+    status: in-use
+    public: true
+    method: download
+    owner: USDA-ARS NRRL
+    landing: https://apps.ars.usda.gov/nrrl/
+    files:
+      - {name: patent_in_catalog_Aug2025.xlsx, url: "https://apps.ars.usda.gov/sites/default/files/assets/tenants/nrrl/documents/2025-12/patent_in_catalog_Aug2025.xlsx", published: "2025-08", retrieved: "2026-12-01", sha256: 7f74efadec40f6b258db49066a7c677a51408f1936e8aa232a8a52d1edb16792, rows_used: 4006}
+    command: sbatch jobs/phase0_schema_discovery.sh
+    cadence: every 6 months or on demand
+    refresh: same as nrrl_fungi
+    terms: same as nrrl_fungi
+    notes: six strains are named differently here and in the main catalogs (docs/data_quality.md); reporting them to NRRL is an owner decision.
+
+  - id: nrrl_2014_internal
+    label: NRRL internal isolates DB export, 2014-08-12
+    status: private
+    public: false
+    method: external
+    owner: USDA-ARS NRRL (internal export provided to the owner)
+    landing: ""
+    files:
+      - {name: isolatesDB_nrrl_8-12-14.csv, retrieved: "2026-11", sha256: c0b1b2cc9b75c0b5938d350750c60e14269be7de94e4ae86ef20711c4d5b6860, rows_used: 9388}
+    command: build_merged.sh reads it from ~/projects/NRRL/internal/ on the HPCC (never committed)
+    cadence: none (a one-time 2014 export)
+    refresh: not refreshed
+    terms: internal; never committed or published (owner, 2026-12-02). Columns are described by the ZyGoLife isolates schema.sql, copy in schema/reference/isolates_schema.sql.
+
+  - id: ncbi_taxonomy
+    label: NCBI Taxonomy names.dmp
+    status: in-use
+    public: true
+    method: external
+    owner: NCBI
+    landing: https://www.ncbi.nlm.nih.gov/taxonomy
+    files:
+      - {name: names.dmp, retrieved: "2026-11-06", note: "read-only copy in the PopSeq cache (/bigdata/stajichlab/shared/projects/Fungi/PopSeq/cache/taxdump/); PopSeq owns the download"}
+    command: build reads it via --names-dmp; nothing is downloaded here
+    cadence: follows PopSeq's refresh
+    refresh: ask PopSeq to refresh its taxdump cache, then rebuild
+    terms: NCBI data is public domain; cited on the about page.
+
+  - id: fgsc
+    label: Fungal Genetics Stock Center (FGSC) catalog
+    status: in-use
+    public: true
+    method: scrape
+    owner: Fungal Genetics Stock Center
+    landing: https://www.fgsc.net/catalog.php
+    data_file: collections/fgsc/fgsc.csv
+    files:
+      - {name: catalog_list/catalog_details pages, url: "https://www.fgsc.net/catalog.php", retrieved: "2026-12-02", note: "145 pages, 1.5 s apart, robots.txt allows"}
+    command: sbatch jobs/scrape_collection.sh fgsc
+    cadence: on demand
+    refresh: "sbatch jobs/scrape_collection.sh fgsc (add --refresh to ignore the page cache); copy collections/fgsc/fgsc.csv back; python tools/manifest.py update"
+    terms: "page footer says All Rights Reserved. We keep only identifiers, species, genes and alleles, with a link back. Owner approved including it in the public release (2026-12-02)."
+    contact: FGSC (see fgsc.net contact page)
+    notes: species is an epithet only (e.g. crassa); the category text carries the genus. Some strains sit under a mislabeled category.
+
+  - id: czeum
+    label: Collection of Zoosporic Eufungi at the University of Michigan (CZEUM)
+    status: in-use
+    public: true
+    method: saved-page
+    owner: University of Michigan Herbarium (CZEUM)
+    landing: https://czeum.herb.lsa.umich.edu/search-collection/
+    data_file: collections/czeum/czeum.csv
+    files:
+      - {name: "Search Collection - ... (CZEUM).mhtml", retrieved: "2026-12-02", note: "saved by the owner in a browser; not committed (273 MB with images)"}
+    command: python -m cultureclubdb.scrape czeum_mhtml --mhtml FILE --out collections/czeum/czeum.csv
+    cadence: on demand
+    refresh: save the search page again in a browser after the results load (it lists every record), then run the command; or ask the curators for an export
+    terms: the site blocks automated access (Cloudflare challenge, HTTP 403), so it is never fetched by tools. Redistribution terms not stated; owner approved including it in the public release (2026-12-02).
+    contact: CZEUM curators, University of Michigan Herbarium
+    notes: strain pages are linked as https://czeum.herb.lsa.umich.edu/one-strain/?recordid=<ID>
+
+  - id: arsef
+    label: ARS Collection of Entomopathogenic Fungal Cultures (ARSEF)
+    status: in-use
+    public: true
+    method: pdf
+    owner: USDA-ARS Emerging Pests and Pathogens Research Unit, Ithaca NY
+    landing: https://www.ars.usda.gov/northeast-area/ithaca-ny/robert-w-holley-center-for-agriculture-health/emerging-pests-and-pathogens-research/docs/mycology/page-2-arsef-catalogues/
+    data_file: collections/arsef/arsef.csv
+    files:
+      - {name: All Catalogs Complete_Oct2017.pdf, url: "https://www.ars.usda.gov/ARSUserFiles/80620520/ARSEFpdfs/All%20Catalogs%20Complete_Oct2017.pdf", published: "2017-10", retrieved: "2026-12-02"}
+      - {name: Metarhizium_June2020.pdf, url: "https://www.ars.usda.gov/ARSUserFiles/80620520/Metarhizium_June2020.pdf", published: "2020-06", retrieved: "2026-12-02"}
+      - {name: Isaria_June2020.pdf, url: "https://www.ars.usda.gov/ARSUserFiles/80620520/Isaria_June2020.pdf", published: "2020-06", retrieved: "2026-12-02"}
+      - {name: Entomophthorales_June2020.pdf, url: "https://www.ars.usda.gov/ARSUserFiles/80620520/Entomophthorales_June2020.pdf", published: "2020-06", retrieved: "2026-12-02"}
+      - {name: Coleoptera_June2020.pdf, url: "https://www.ars.usda.gov/ARSUserFiles/80620520/Coleoptera_June2020.pdf", published: "2020-06", retrieved: "2026-12-02"}
+      - {name: Lepidoptera_June2020.pdf, url: "https://www.ars.usda.gov/ARSUserFiles/80620520/Lepidoptera_June2020.pdf", published: "2020-06", retrieved: "2026-12-02"}
+      - {name: Diptera_June2020.pdf, url: "https://www.ars.usda.gov/ARSUserFiles/80620520/Diptera_June2020.pdf", published: "2020-06", retrieved: "2026-12-02"}
+      - {name: Beauveria_June2020.pdf, url: "https://www.ars.usda.gov/ARSUserFiles/80620520/Beauveria_June2020.pdf", published: "2020-06", retrieved: "2026-12-02", note: "no number index; not read"}
+    command: "uv run --with pdfplumber python -m cultureclubdb.scrape arsef_pdf --pdf Complete.pdf --pdf Metarhizium.pdf ... --out collections/arsef/arsef.csv (later PDFs override earlier names)"
+    cadence: when ARSEF posts new catalogs (the newest is June 2020; the page was last modified 2025-03-13)
+    refresh: check the landing page for newer PDFs, download them (once each), rerun the command with the newest last
+    terms: US government publication (USDA-ARS). Catalogs only; ordering goes through the ARSEF curator.
+    contact: ARSEF curator (listed on page 1 of the catalog PDF)
+    notes: a "live search" of ARSEF is mentioned on the landing page but not linked; ask the curator if a database export exists.
+
+  - id: cbs
+    label: CBS-KNAW culture collection (Westerdijk Fungal Biodiversity Institute), filamentous fungi
+    status: pending
+    public: true
+    method: spreadsheet
+    owner: Westerdijk Fungal Biodiversity Institute
+    landing: https://wi.knaw.nl/fungal_table
+    data_file: collections/cbs/cbs.csv
+    files: []
+    command: python -m cultureclubdb.scrape cbs_download --table FILE --out collections/cbs/cbs.csv
+    cadence: on demand
+    refresh: run the search in a browser (Type of organism = Filamentous fungi), use the site's download, give the file to the command
+    terms: not stated. robots.txt sets Crawl-Delay 10; the page is a single-page app on a third-party service (webservices.bio-aware.com), so it is not scraped.
+    contact: Westerdijk Institute collection staff (ask for a CBS number / taxon name export)
+    notes: waiting for a downloaded table. Name rule (Taxon name, else new.Taxon name) is unconfirmed. No per-strain URL known yet.
+
+  - id: phaff
+    label: Phaff Yeast Culture Collection (UC Davis), Saccharomyces strains in UCDFST
+    status: in-use
+    public: true
+    method: spreadsheet
+    owner: Phaff Yeast Culture Collection, University of California Davis
+    landing: https://phaffcollection.ucdavis.edu/
+    data_file: collections/phaff/phaff.csv
+    files:
+      - {name: "Saccharomyces in UCDFST Jan 2026 v2.xlsx", url: "https://phaffcollection.ucdavis.edu/sites/g/files/dgvnsk7181/files/media/documents/Saccharomyces%20in%20UCDFST%20Jan%202026%20v2.xlsx", published: "2026-01-21", retrieved: "2026-12-02", note: "published date = server Last-Modified"}
+    command: python -m cultureclubdb.scrape phaff_xlsx --xlsx FILE --out collections/phaff/phaff.csv
+    cadence: on demand (the file name carries its month, so check the landing page for a newer version)
+    refresh: download the new spreadsheet (one request), run the command, python tools/manifest.py update
+    terms: not stated on the file page; owner requested inclusion (2026-12-02). The sheet's Ownership column (owned or not owned by UCD/UC) is shown on each strain.
+    contact: Phaff Collection curators
+    notes: only Saccharomyces is in this file; other genera of the collection are not listed.
+    wanted: "the rest of the collection (all strain IDs start with UCDFST). Its online ordering search, https://phaffcollection.ucdavis.edu/search-online-ordering, answers automated requests with a Cloudflare block (HTTP 403, 2026-12-02), so it is not fetched by tools. Options: ask the curators for an export, or save the result pages by hand and parse them."
+
+  - id: biosample_aliases
+    label: NCBI BioSample strain aliases
+    status: planned
+    public: true
+    method: external
+    owner: NCBI via PopSeq
+    landing: https://github.com/stajichlab/PopSeq/issues/64
+    files: []
+    command: none yet
+    cadence: follows PopSeq
+    refresh: PopSeq issue #64 asks for a strain-alias table from BioSample alone (no SRA dependency); merge it when it exists
+    terms: public NCBI data
+
+  - id: unite_refseq_its
+    label: UNITE and NCBI RefSeq targeted loci (ITS/rDNA)
+    status: planned
+    public: true
+    method: download
+    owner: UNITE; NCBI
+    landing: https://unite.ut.ee/repository.php
+    files: []
+    command: none yet
+    cadence: with each UNITE release
+    refresh: not started; check each release's license and DOI first
+    terms: to be checked before any hosting

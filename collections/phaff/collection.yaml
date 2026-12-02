@@ -1,0 +1,11 @@
+id: phaff
+code: UCDFST
+label: Phaff Yeast Culture Collection (UC Davis), Saccharomyces strains
+home: https://phaffcollection.ucdavis.edu/
+link: https://phaffcollection.ucdavis.edu/
+csv: phaff.csv
+id_col: strain_id
+name_col: name
+group_col: host_category
+extra: {other_numbers: Other collection numbers, host_category: Source category, isolated_from: Isolated from, origin: Origin, date: Date of isolation, citations: Genome sequencing citations, ownership: Ownership}
+source: spreadsheet "Saccharomyces in UCDFST Jan 2026 v2.xlsx" published by the collection; read by `python -m cultureclubdb.scrape phaff_xlsx`. Only Saccharomyces strains are listed in that file.

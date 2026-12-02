@@ -1,0 +1,761 @@
+strain_id,name,other_numbers,host_category,isolated_from,origin,date,citations,ownership
+40-105,Saccharomyces cerevisiae,,,,,<1942,,Not owned by UCD or UC
+40-119,Saccharomyces cerevisiae,UCDVEN 1119; CBS 586,Food fruit,Grapes,"California, USA",1939,,Owned by UCD or UC
+40-126,Saccharomyces cerevisiae,,Food fruit,Sour spoiled orchard figs,"California, USA",1942,,Owned by UCD or UC
+40-14,Saccharomyces cerevisiae,UCDVEN 1114; ATCC 4360,Laboratory strain,,,1928,,Not owned by UCD or UC
+40-144,Saccharomyces cerevisiae,UCDVEN 1146,Food or beverage fermentation,Wine,,1945,,Ownership unknown
+40-146,Saccharomyces kudriavzevii,UCDVEN 1144,Food or beverage fermentation,Wine strain Champagne Ay C.,"Champagne, France",1945,,Ownership unknown
+40-148,Saccharomyces cerevisiae,UCDVEN 1148,Food or beverage fermentation,Naturally fermenting vat of wine,"Frei Bros. winery, California, USA",1935,,Owned by UCD or UC
+40-149,Saccharomyces cerevisiae,UCDVEN 1149; ATCC 2328,Food fruit,Originally from ATCC as # 2328.,,<1944,,Not owned by UCD or UC
+40-153,Saccharomyces cerevisiae,,Food or beverage fermentation,Wine,"Jerez de la Frontera, Spain",1940,,Owned by UCD or UC
+40-156,Saccharomyces cerevisiae,,Food fruit,,"Jerez de la Frontera, Spain",1940,,Owned by UCD or UC
+40-162,Saccharomyces cerevisiae,UCDVEN 1162,Food or beverage fermentation,Wine,"Arbois, France",1940,,Not owned by UCD or UC
+40-165,Saccharomyces cerevisiae,UCDVEN 1165,Food or beverage fermentation,Wine,"Arbois, France",1940,,Not owned by UCD or UC
+40-166,Saccharomyces cerevisiae,UCDVEN 1166,Food or beverage fermentation,,Switzerland,1940,,Not owned by UCD or UC
+40-167,Saccharomyces cerevisiae,UCDVEN 1167,Food or beverage fermentation,Geisenheim Wine Strain.,"Unknown, possibly Germany",1940,,Owned by UCD or UC
+40-168,Saccharomyces cerevisiae,UCDVEN 1168,Food or beverage fermentation,Wine,"Unknown, possibly Spain",1940,,Owned by UCD or UC
+40-169,Saccharomyces cerevisiae,UCDVEN 1169,Food or beverage fermentation,Steinberg wine strain.,,1940,,Owned by UCD or UC
+40-172,Saccharomyces cerevisiae,UCDVEN 1172,Food or beverage fermentation,Sherry wine strain.,,1940,,Owned by UCD or UC
+40-173,Saccharomyces cerevisiae,UCDVEN 1173,Food or beverage fermentation,Distillers yeast strain.,,1940,,Owned by UCD or UC
+40-175,Saccharomyces cerevisiae,UCDVEN 1175,Food or beverage fermentation,Zinfandel wine strains.,,1940,,Owned by UCD or UC
+40-176,Saccharomyces cerevisiae,UCDVEN 1176,Food or beverage fermentation,Waldenburg wine strain.,,1940,,Owned by UCD or UC
+40-177,Saccharomyces cerevisiae,UCDVEN 1177,Food or beverage fermentation,"European winery, Bordeaux wine strain.",Europe,1940,,Owned by UCD or UC
+40-178,Saccharomyces cerevisiae,UCDVEN 1178,Food or beverage fermentation,Muscatel wine strain.,,1940,,Owned by UCD or UC
+40-180,Saccharomyces cerevisiae,UCDVEN 1180,Food or beverage fermentation,Riesling Wine strain,,1940,,Owned by UCD or UC
+40-181,Saccharomyces cerevisiae,UCDVEN 1181,Food or beverage fermentation,Winnigen Wine strain,,1940,,Owned by UCD or UC
+40-182,Saccharomyces cerevisiae,UCDVEN 1182,Food fruit,Strain for rum production,Europe,1940,,Owned by UCD or UC
+40-213,Saccharomyces cerevisiae,UCDVEN 1213,Food or beverage fermentation,Strain “Rimac” isolated from Rimac Wine,"Minas Gerais, Brazil",1949,,Ownership unknown
+40-216,Saccharomyces cerevisiae,,Food fruit,Spoiled orange juice,"Los Angeles, USA",1939,,Owned by UCD or UC
+40-219,Saccharomyces cerevisiae,UCDVEN 1219,Food or beverage fermentation,Normal brewing strain,"San Francisco, California, USA",1942,,Ownership unknown
+40-222,Saccharomyces cerevisiae,UCDVEN 1222,Food fruit,Thompson seedless grapes,"Livingston, USA",1939,,Owned by UCD or UC
+40-223,Saccharomyces cerevisiae,UCDVEN 1223,Food fruit,White grapes,"Livingston, California, USA",1939,,Owned by UCD or UC
+40-224,Saccharomyces cerevisiae,UCDVEN 1224,Food or beverage fermentation,Thompson grape must,"Alba, California, USA",1939,,Owned by UCD or UC
+40-225,Saccharomyces cerevisiae,UCDVEN 1225,Food fruit,Muscat grape juice,"Escalon, California, USA",1939,,Owned by UCD or UC
+40-226,Saccharomyces cerevisiae,UCDVEN 1226,Food or beverage fermentation,Fermenting must,"Escalon, California, USA",1939,,Owned by UCD or UC
+40-227,Saccharomyces cerevisiae,UCDVEN 1227,Food or beverage fermentation,Fermenting must,"California, USA",1939,,Owned by UCD or UC
+40-229,Saccharomyces cerevisiae,UCDVEN 1229,Food or beverage fermentation,"Fermenting wine, Tank 85","Livermore, California, USA",1939,,Owned by UCD or UC
+40-230,Saccharomyces cerevisiae,UCDVEN 1230,Food or beverage fermentation,Semillon grape must,"Livermore, California, USA",1939,,Owned by UCD or UC
+40-232,Saccharomyces cerevisiae,UCDVEN 1232,Food fruit,Pressed grape juice,"Walnut Creek, California, USA",1939,,Owned by UCD or UC
+40-233,Saccharomyces cerevisiae,UCDVEN 1233,Food fruit,Concord grape juice,"Walnut Creek, California, USA",1939,,Owned by UCD or UC
+40-234,Saccharomyces cerevisiae,UCDVEN 1234,Food fruit,Concord grapes,"Walnut Creek, California, USA",1939,,Owned by UCD or UC
+40-235,Saccharomyces cerevisiae,UCDVEN 1235,Food fruit,Muscate grapes,"Walnut Creek, California, USA",1939,,Owned by UCD or UC
+40-237,Saccharomyces cerevisiae,UCDVEN 1237,Food fruit,Petit Sirah Hill grapes,"Dry Creek, California, USA",1939,,Owned by UCD or UC
+40-244,Saccharomyces cerevisiae,UCDVEN 1244,Food fruit,Chasselas grapes,"Concord, California, USA",1939,,Owned by UCD or UC
+40-245,Saccharomyces cerevisiae,UCDVEN 1245,Food fruit,Alicante grapes,"Concord, California, USA",1939,,Owned by UCD or UC
+40-246,Saccharomyces cerevisiae,UCDVEN 1246,Food fruit,Muscat grapes with high volatile aroma,"California, USA",1939,,Ownership unknown
+40-248,Saccharomyces cerevisiae,UCDVEN 1248,Food or beverage fermentation,Muscat must to be fortified,"Tulare Winery, California, USA",1939,,Owned by UCD or UC
+40-250,Saccharomyces cerevisiae,UCDVEN 1250,Food fruit,Old pomace from red grapes,"Walnut Creek, California, USA",1939,,Owned by UCD or UC
+40-251,Saccharomyces cerevisiae,UCDVEN 1251,Food fruit,Fresh pomace from white grapes,"Walnut Creek, California, USA",1939,,Owned by UCD or UC
+40-252,Saccharomyces cerevisiae,UCDVEN 1252,Food or beverage fermentation,Fermenting white must,"California, USA",1939,,Owned by UCD or UC
+40-253,Saccharomyces cerevisiae,UCDVEN 1253,Food fruit,Thompson Seedless & Malaga grapes,"California, USA",1939,,Owned by UCD or UC
+40-254,Saccharomyces cerevisiae,UCDVEN 1254,Food or beverage fermentation,Fermented muscat juice,"California, USA",1939,,Owned by UCD or UC
+40-255,Saccharomyces cerevisiae,UCDVEN 1255,Food fruit,Red Tokay grapes,"Walnut Creek, California, USA",1939,,Owned by UCD or UC
+40-256,Saccharomyces cerevisiae,UCDVEN 1256,Food or beverage fermentation,Tokay Yeast,"California, USA",1939,,Owned by UCD or UC
+40-257,Saccharomyces cerevisiae,UCDVEN 1257,Food fruit,Tokay grapes,"Tokay, California",1939,,Owned by UCD or UC
+40-259,Saccharomyces cerevisiae,UCDVEN 1259,Food fruit,Fermenting grape juice with film ; soil-contaminated grapes,"California, USA",1939,,Owned by UCD or UC
+40-260,Saccharomyces cerevisiae,UCDVEN 1260,Food or beverage fermentation,Di Gardi Sweet wine,"Martinez, California, USA",1939,,Owned by UCD or UC
+40-263,Saccharomyces cerevisiae,UCDVEN 1263,Food or beverage fermentation,Grape or wine,"Beaune, France",1941,,Ownership unknown
+40-264,Saccharomyces cerevisiae,UCDVEN 1264,Food or beverage fermentation,ale yeast,USA,1941,,Not owned by UCD or UC
+40-265,Saccharomyces cerevisiae,UCDVEN 1265,Food or beverage fermentation,ale yeast,USA,1941,,Not owned by UCD or UC
+40-267,Saccharomyces cerevisiae,UCDVEN 1267,Food or beverage fermentation,ale yeast,USA,1941,,Not owned by UCD or UC
+40-268,Saccharomyces cerevisiae,UCDVEN 1268,Food or beverage fermentation,ale yeast,USA,1941,,Not owned by UCD or UC
+40-269,Saccharomyces cerevisiae,ATCC 2339,,,,<1941,,Not owned by UCD or UC
+40-273,Saccharomyces cerevisiae,UCDVEN 1273; ATCC 563,Food fruit,,,<1941,,Not owned by UCD or UC
+40-282,Saccharomyces cerevisiae,UCDVEN 1282,Food fruit,Grapes of Jundiri,"State of San Paulo, Brazil.",1949,,Ownership unknown
+40-292,Saccharomyces cerevisiae,,Food fruit,Fermenting dates,"California, USA",1942,,Owned by UCD or UC
+40-299,Saccharomyces cerevisiae,,Food fruit,"Sun dried prunes, high moisture content","California, USA",<1946,,Owned by UCD or UC
+40-325,Saccharomyces cerevisiae,,Food fruit,Spoiled Calimyrna orchard figs,"Fresno, California, USA",1939,,Owned by UCD or UC
+40-327,Saccharomyces cerevisiae,,Food fruit,Spoiled Calimyrna orchard figs,"Fresno, California, USA",1939,,Owned by UCD or UC
+40-333,Saccharomyces cerevisiae,,Food fruit,Spoiled Calimyrna orchard figs,"Fresno, California, USA",1939,,Owned by UCD or UC
+40-335,Saccharomyces cerevisiae,,Food fruit,Spoiled Adriatic orchard figs,"Fresno, California, USA",1939,,Owned by UCD or UC
+40-340,Saccharomyces cerevisiae,,Food fruit,Spoiled Adriatic orchard figs,"Fresno, California, USA",1939,,Owned by UCD or UC
+40-342,Saccharomyces cerevisiae,,Food fruit,Spoiled Adriatic orchard figs,"Fresno, California, USA",1939,,Owned by UCD or UC
+40-344,Saccharomyces cerevisiae,,Food fruit,Spoiled Adriatic orchard figs,"Fresno, California, USA",1939,,Owned by UCD or UC
+40-346,Saccharomyces cerevisiae,,Food fruit,Spoiled Adriatic orchard figs,"Fresno, California, USA",1939,,Owned by UCD or UC
+40-378,Saccharomyces cerevisiae,,Food fruit,Spoiled sour orchard Calimyrna figs,"Fresno, California, USA",1939,,Owned by UCD or UC
+40-379,Saccharomyces cerevisiae,,Food fruit,Spoiled sour orchard Adriatic figs,"California, USA",1939,,Owned by UCD or UC
+40-38,Saccharomyces cerevisiae,UCDVEN 1038,Laboratory strain,Unknown source,,<1945-09,,Not owned by UCD or UC
+40-380,Saccharomyces cerevisiae,,Food fruit,Spoiled sour orchard Kadota figs,"Fresno, California, USA",1939,,Owned by UCD or UC
+40-381,Saccharomyces cerevisiae,,Food fruit,Spoiled sour orchard Adriatic figs,"Fresno, California, USA",1939,,Owned by UCD or UC
+40-409,Saccharomyces cerevisiae,UCDVEN 1409,Food or beverage fermentation,Unknown source,,<1947,,Not owned by UCD or UC
+40-411,Saccharomyces cerevisiae,UCDVEN 1411,Food or beverage fermentation,Saaz yeast #63B,,<1947,,Not owned by UCD or UC
+40-420,Saccharomyces cerevisiae,UCDVEN 1420,Food or beverage fermentation,ale; brewery top yeast originally from Kongens Bryghus in Copenhagen.,"Copenhagen, Denmark",<1947,,Not owned by UCD or UC
+40-427,Saccharomyces cerevisiae,UCDVEN 1427,Food or beverage fermentation,Flor type (film yeast),"Renmark, Australia",1948,,Not owned by UCD or UC
+40-44,Saccharomyces kudriavzevii,UCDVEN 1104,Food or beverage fermentation,Champagne wine yeast.,,<1911,,Not owned by UCD or UC
+40-444,Saccharomyces cerevisiae,UCDVEN 1444,,Unknown source,"Adelaide University, Australia",1947,,Not owned by UCD or UC
+40-445,Saccharomyces cerevisiae,UCDVEN 1445,,Unknown source,"Adelaide University, Australia",1947,,Not owned by UCD or UC
+40-446,Saccharomyces cerevisiae,UCDVEN 1446,,Unknown source,"Adelaide University, Australia",1947,,Not owned by UCD or UC
+40-447,Saccharomyces cerevisiae,UCDVEN 1447,,Unknown source,"Adelaide University, Australia",1947,,Not owned by UCD or UC
+40-448,Saccharomyces cerevisiae,UCDVEN 1448,,Unknown source,"Adelaide University, Australia",1947,,Not owned by UCD or UC
+40-461,Saccharomyces cerevisiae,,Food,Bakers yeast,,<1944,,Not owned by UCD or UC
+40-49,Saccharomyces cerevisiae,ATCC 2338; NRRL Y-129,Food or beverage fermentation,Citrus fermentation,,<1936-07-15,,Not owned by UCD or UC
+40-51,Saccharomyces cerevisiae,UCDVEN 1151,Food or beverage fermentation,Burgundy wine yeast,France,<1936-07-15,,Not owned by UCD or UC
+40-52,Saccharomyces cerevisiae,UCDVEN 1152,Food or beverage fermentation,Winery,"California, USA",1936-07-15,,Owned by UCD or UC
+40-74,Saccharomyces cerevisiae,UCDVEN 1174,Food or beverage fermentation,Wine,"California, USA",1942,,Owned by UCD or UC
+40-76,Saccharomyces cerevisiae,,,,,<1946,,Not owned by UCD or UC
+40-77,Saccharomyces cerevisiae,,Food or beverage fermentation,Wine,"Rasse Cramant, Champagne region, France",<1946,,Not owned by UCD or UC
+40-79,Saccharomyces cerevisiae,,Food or beverage fermentation,Wine,"Johannisberg, South Africa",<1946,,Not owned by UCD or UC
+NEED ID #,Saccharomyces cerevisiae,,,,,<1946,,Not owned by UCD or UC
+40-82,Saccharomyces cerevisiae,,,,,<1946,,Not owned by UCD or UC
+40-84,Saccharomyces cerevisiae,,,,,<1946,,Not owned by UCD or UC
+40-85,Saccharomyces cerevisiae,,,,"Bordeaux, France",<1946,,Not owned by UCD or UC
+40-86,Saccharomyces cerevisiae,UCDVEN 1186,Food fruit,California grapes,"Berkeley, California, USA",1946,,Owned by UCD or UC
+40-87,Saccharomyces cerevisiae,UCDVEN 1187,Food or beverage fermentation,Sauterne wine,"France, Sauterne",<1946,,Not owned by UCD or UC
+40-9,Saccharomyces kudriavzevii,UCDVEN 1109,Food or beverage fermentation,Fermenting must,"California, USA",1940-12-10,,Owned by UCD or UC
+48-27,Saccharomyces cariocanus,,,Prickly pear juice per 1948 publication,Mexico,<1948,,Not owned by UCD or UC
+48-40,Saccharomyces uvarum,,,,"California, USA",<1948,,Owned by UCD or UC
+48-41,Saccharomyces cerevisiae,,,,"California, USA",<1948,,Owned by UCD or UC
+50-149,Saccharomyces cerevisiae,NRRL Y-2204,Plant tree rotting wood,Isolated from moist bark of injured pine tree,"Keen Camp, San Jacinto Mountains, California, USA",1950,,Owned by UCD or UC
+50-331,Saccharomyces cerevisiae,,Food or beverage fermentation,Dry white wine,"California, USA",<1950,,Not owned by UCD or UC
+50-336,Saccharomyces cerevisiae,,Food or beverage fermentation,Dry white wine,"California, USA",<1950,,Not owned by UCD or UC
+51-137,Saccharomyces paradoxus,,Insect,Isolated from Drosophila azteca,"Mather, Central Sierra Nevada, California, USA",1951-07,,Owned by UCD or UC
+51-186,Saccharomyces paradoxus,,Insect,Isolated from Drosophila pseudoobscura,"Mather, Central Sierra Nevada, California, USA",1951-08,,Owned by UCD or UC
+51-206,Saccharomyces bayanus,,Insect,Isolated from Drosophila “obscura group”,"Porcupine Flat, Yosemite National Park, California, USA",1951-08,,Owned by UCD or UC
+52-153,Saccharomyces cariocanus,,Insect,Isolated from Drosophila (Obscura group),"Yosemite, California, USA",1952-06,,Owned by UCD or UC
+52-225,Saccharomyces paradoxus,,Insect,Aulacigaster sp.,"Yosemite, California, USA",1952-06,,Owned by UCD or UC
+55-48,Saccharomyces bayanus,NRRL Y-12663,Food fruit,Isolated from black currant juice,Holland,<1955-01,,Not owned by UCD or UC
+55-97,Saccharomyces cerevisiae,UCD CE 51,Food or beverage fermentation,Isolated from wine,"UCD Campus, Davis, California, USA",1955-05,,Owned by UCD or UC
+55-99,Saccharomyces cerevisiae,NRRL Y-2044,,Unknown source,,<1955-10,,Not owned by UCD or UC
+56-1,Saccharomyces cerevisiae,,Food,,,<1956,,Not owned by UCD or UC
+57-40,Saccharomyces cerevisiae,,,,,<1957,,Not owned by UCD or UC
+57-41,Saccharomyces cerevisiae,,Food or beverage fermentation,British top yeast.,UK,<1957,,Not owned by UCD or UC
+57-47,Saccharomyces cerevisiae,,Food or beverage fermentation,Lucky Lager brewing strain,"Azusa, California, USA",<1957,,Not owned by UCD or UC
+57-48,Saccharomyces cerevisiae,,Food or beverage fermentation,Lucky Lager brewing strain,"Azusa, California, USA",<1957,,Not owned by UCD or UC
+57-5,Saccharomyces cerevisiae,CBS 1782; NRRL YB-4238,Food or beverage fermentation,Isolated from super-attenuated beer,England,<1957,,Not owned by UCD or UC
+57-58,Saccharomyces cerevisiae,ATCC 13077; CBS 1636; NRRL Y-2416,Food or beverage fermentation,isolated from super attenuated beer,United Kingdom,<1957-05,,Not owned by UCD or UC
+57-70,Saccharomyces cerevisiae,,,,,<1957-08,,Not owned by UCD or UC
+60-262,Saccharomyces cerevisiae,,"Insect, plant tree",Crop of Aulacigaster sp. on exudate of Ulmus carpinifolia,"UCD campus,Davis, California, USA",1960,,Owned by UCD or UC
+60-322,Saccharomyces cerevisiae,,,Isolated from Unknown habitat,"California, USA",1960-05,,Owned by UCD or UC
+61-137,Saccharomyces bayanus,,Insect,isolated from Drosophila pseudoobscura,"Berryessa Hills,Winters, California, USA",1961-04-07,,Owned by UCD or UC
+61-190,Saccharomyces cerevisiae,,Insect,Isolated from Drosophila pseudoobscura,"Winters, California, USA",1961-07-28,,Owned by UCD or UC
+61-196,Saccharomyces cerevisiae,,Insect,Isolated from Drosophila pseudoobscura,"Pacific Coast, Gualala, California, USA",1961-06-28,,Owned by UCD or UC
+61-22,Saccharomyces cerevisiae,ATCC 9804; CBS 400; NRRL Y-12633,Food or beverage fermentation,Isolated from palm wine Type strain of Saccharomyces chevalieri.,"Ivory Coast, South Africa",<1961,,Not owned by UCD or UC
+61-220,Saccharomyces paradoxus,,Insect,Aulacigaster sp.,"Gualala River, Pacific coast, California, USA",1961-06,,Owned by UCD or UC
+61-232,Saccharomyces cerevisiae,,Insect,Isolated from Drosophila viridis,"Gualala River, California, USA",1961-06,,Owned by UCD or UC
+61-351,Saccharomyces cerevisiae,,Plant tree exudate or flux,Isolated from slime flux of Ulmus carpinifolia,"UCD Campus, Davis, California, USA",1961-01,,Owned by UCD or UC
+62-186,Saccharomyces paradoxus or cariocanus,,Insect,wasp nest,"Saskatoon, Canada",1962,,Owned by UCD or UC
+62-9,Saccharomyces cerevisiae,,,,,<1962,,Not owned by UCD or UC
+63-10,Saccharomyces cerevisiae,,Laboratory strain,,,<1963,,Ownership unknown
+63-11,Saccharomyces cerevisiae,,Laboratory strain,,,<1963,,Ownership unknown
+63-13,Saccharomyces cerevisiae,,Laboratory strain,,,<1963,,Ownership unknown
+63-14,Saccharomyces cerevisiae,,Laboratory strain,,,<1963,,Ownership unknown
+63-15,Saccharomyces cerevisiae,,Laboratory strain,,,<1963,,Ownership unknown
+63-16,Saccharomyces cerevisiae,,Laboratory strain,,,<1963,,Ownership unknown
+63-17,Saccharomyces cerevisiae,,Laboratory strain,,,<1963,,Ownership unknown
+63-18,Saccharomyces cerevisiae,,Laboratory strain,,,<1963,,Ownership unknown
+63-22,Saccharomyces cerevisiae,,Laboratory strain,,,<1963,,Ownership unknown
+63-23,Saccharomyces cerevisiae,,Laboratory strain,,,<1963,,Ownership unknown
+63-24,Saccharomyces cerevisiae,,Laboratory strain,,,<1963,,Ownership unknown
+63-26,Saccharomyces cerevisiae,,Laboratory strain,,,<1963,,Ownership unknown
+63-27,Saccharomyces cerevisiae,,Laboratory strain,,,<1963,,Ownership unknown
+63-28,Saccharomyces cerevisiae,,Laboratory strain,,,<1963,,Ownership unknown
+63-32,Saccharomyces cerevisiae,,Laboratory strain,,,<1963,,Ownership unknown
+63-35,Saccharomyces cerevisiae,,Laboratory strain,,,<1963,,Ownership unknown
+63-36,Saccharomyces cerevisiae,,Laboratory strain,,,<1963,,Ownership unknown
+63-37,Saccharomyces cerevisiae,,Laboratory strain,,,<1963,,Not owned by UCD or UC
+63-38,Saccharomyces cerevisiae,,Laboratory strain,,,<1963,,Owned by UCD or UC
+66-1051,Saccharomyces cerevisiae,,Food or beverage fermentation,F.S. 216 Class isolate from commercial olive brine.,"California, USA",1966,,Owned by UCD or UC
+67-80,Saccharomyces pastorianus,NRRL Y-48769,Food or beverage fermentation,brewing yeast,"Brooklyn, New York, USA",<1967,,Not owned by UCD or UC
+68-115,Saccharomyces cerevisiae,,Food bread,Isolated from French sour dough bread. Orig. # S-1.,France,<1968,,Not owned by UCD or UC
+68-44,Saccharomyces cerevisiae,UCDVEN 522,Food or beverage fermentation,"Montrachet, Enology strain.",France,<1968,,Owned by UCD or UC
+68-45,Saccharomyces cerevisiae,UCDVEN 519,Food or beverage fermentation,Spanish flor sherry yeast.,Spain,<1968,,Owned by UCD or UC
+69-1006,Saccharomyces cariocanus,,"Insect frass, plant tree",Isolated from frass of a willow tree (Salix sp.) Bact. Class isolate 10/69.,"California, USA",1969-10,,Owned by UCD or UC
+69-44,Saccharomyces cerevisiae,DBVPG 20,Food or beverage fermentation,Isolated from red must; produces 18-19% alcohol.,,<1969,,Not owned by UCD or UC
+69-53,Saccharomyces cerevisiae,,Food or beverage fermentation,"brewing yeast, ale. Used commercially in APV tower fermenters.","Nutfield, UK",<1969,,Not owned by UCD or UC
+70-1,Saccharomyces bayanus,,Food bread,Strain isolated from bread dough that had been propagated since 1790.,"Tennessee, USA",<1970,,Not owned by UCD or UC
+70-12,Saccharomyces cerevisiae,ATCC 26108; CBS 8803,Laboratory strain,Lab strain,USA,<1970,Chen et al 2018 Cell doi: 10.1016/j.cell.2018.10.023,Not owned by UCD or UC
+70-21,Saccharomyces pastorianus,,,,,<1970,,
+70-22,Saccharomyces cerevisiae,,,,,<1970,,Not owned by UCD or UC
+70-50,Saccharomyces cerevisiae,,,,,<1970,,Not owned by UCD or UC
+71-101,Saccharomyces bayanus,,Plant tree exudate or flux,Isolated by Carson from non-frothing flux of Myoporum sandwicense in Hawaii.,"Hawaii, USA",<1971,,Owned by UCD or UC
+71-183,Saccharomyces cerevisiae,,Laboratory strain,"Adenine deficient mutant, mating type a",Laboratory,<1971,,Owned by UCD or UC
+71-184,Saccharomyces cerevisiae,,Laboratory strain,"Adenine deficient mutant, mating type a",Laboratory,<1971,,Owned by UCD or UC
+71-35,Saccharomyces cerevisiae,ATCC 9080; CBS 2354; NRRL Y-1089,,Unknown source,,<1971,,Not owned by UCD or UC
+71-5,Saccharomyces bayanus,,Food bread,Isolated from sour dough bread.,"Albany, California, USA",<1971,,Not owned by UCD or UC
+72-129,Saccharomyces cerevisiae,,Plant tree exudate or flux,Oak exudate (Quercus gambelii) on butterfly trail,"Mt. Lemmon, Tucson, Arizona, USA",1971-10,,Owned by UCD or UC
+72-140,Saccharomyces bayanus,,Plant tree exudate or flux,"Exudate of Myoporum sandwicense, Moist flux with Drosophila heedii larvae.","Saddle Road, Ahumoa, Hawaii, Hawaii, USA",1972-03,,Owned by UCD or UC
+72-143,Saccharomyces cariocanus or paradoxus,,Plant tree exudate or flux,Exudate of Myoporum sandwicense,"Saddle Road, Ahumoa, Hawaii, Hawaii, USA",1972-03,,Owned by UCD or UC
+72-145,Saccharomyces bayanus,,Plant tree exudate or flux,Exudate of Myoporum sandwicense,"Saddle Road, Ahumoa, Hawaii, Hawaii, USA",1972-03,,Owned by UCD or UC
+72-149,Saccharomyces paradoxus or cariocanus,,Plant tree exudate or flux,Exudate of Myoporum sandwicense,"Saddle Road, Ahumoa, Hawaii, Hawaii, USA",1972-03,,Owned by UCD or UC
+72-197,Saccharomyces cerevisiae,,Food processing equipment,"Isolated from final vibrating screen in Thai Prapinpon Oriental Food Factory, Thailand, 3/72",Thailand,1972-03,,Owned by UCD or UC
+72-57,Saccharomyces cerevisiae,NRRL Y-48768,,Unknown source,,<1972,,Not owned by UCD or UC
+72-58,Saccharomyces cerevisiae,,,,,<1972,,Not owned by UCD or UC
+72-61,Saccharomyces bayanus,,,Re-identified 12/99 by Phaff as S.bayanus.,,<1972,,Not owned by UCD or UC
+73-538.2,Saccharomyces paradoxus or cariocanus,,Plant tree exudate or flux,Isolated from slime under bark of Koa tree #2.,"Hawaii, Hawaii, USA",1973-02-13,,Owned by UCD or UC
+74-34,Saccharomyces cerevisiae,,,,,<1974,,Not owned by UCD or UC
+74-42,Saccharomyces cerevisiae,,Food or beverage fermentation,Isolated in Phaff’s lab from a sample of Chenin Blanc wine from Chappellet Vineyards as a majority isolates. 6-74.,"USA, California",<1974,,Owned by UCD or UC
+74-43,Saccharomyces bayanus,,Food or beverage fermentation,Isolated in Dr. Phaff’s lab from a sample of Riesling wine from Chappellet Vineyards as the only occurring yeast. 6-74.,"USA, California",<1974,,Owned by UCD or UC
+74-44,Saccharomyces cerevisiae,,Food or beverage fermentation,Isolated in Dr. Phaff’s lab from Chenin Blanc wine as minority organism. 6/74,"Chappellet Vineyards, California, USA",1974-06,,Owned by UCD or UC
+74-49,Saccharomyces cerevisiae,,Food dairy,Isolated from spoiled cottage cheese by a student in Dr. Collins’ lab (FS&T).,"USA, California",<1974,,Owned by UCD or UC
+74-83,Saccharomyces cerevisiae,,Food,Baker’s yeast isolate from Fleischman’s compressed small yeast cake by H. Phaff.,,<1974,,Not owned by UCD or UC
+75-12,Saccharomyces cerevisiae,UCDVEN 519,Food or beverage fermentation,"Wine strain Flor, Universal Food Corp.",Spain,<1975,,Not owned by UCD or UC
+75-15,Saccharomyces cerevisiae,"Hartwell number X21801 A: Haplont, mating type a(mates with 75-16); used for mating factor characterization.",Laboratory strain,Lab strain,USA,<1975,,Not owned by UCD or UC
+75-26,Saccharomyces cerevisiae,Hartwell number A364A: a ad1 ad2 ur1 hi7 ly2 ty.,Laboratory strain,Lab strain,USA,<1975,,Not owned by UCD or UC
+75-28,Saccharomyces cerevisiae,Hartwell number 182.6.3: cdc 24 a ur ty ar th,Laboratory strain,Lab strain,USA,<1975,,Not owned by UCD or UC
+75-29,Saccharomyces cerevisiae,Hartwell number 428: cdc 13 a.,Laboratory strain,Lab strain,USA,<1975,,Not owned by UCD or UC
+75-35,Saccharomyces cerevisiae,Hartwell number #332: cdc11 mating type a1 allele 1; Mutant in cytokinesis.,Laboratory strain,Lab strain,USA,<1975,,Not owned by UCD or UC
+75-38,Saccharomyces cerevisiae,Hartwell number #182-6-3 cdc 24 mating type a1 ur1 ty1 ar1 th1 allele 1; Mutant in bud emergence.,Laboratory strain,Lab strain,USA,<1975,,Not owned by UCD or UC
+75-4,Saccharomyces cerevisiae,,Food fruit,Isolated from a pineapple concentrate used in industry (Dr. Collin’s lab).,"USA, California",1975,,Owned by UCD or UC
+75-40,Saccharomyces cerevisiae,Hartwell number #17012 cdc 10 mating type a1 allele 1; Mutant in cytokinesis.,Laboratory strain,Lab strain,USA,<1975,,Not owned by UCD or UC
+76-171,Saccharomyces cerevisiae,,Food or beverage fermentation,"Isolated from ale starter 12/76, Anchor Steam Beer.","San Francisco, California, USA",1976-12,,Not owned by UCD or UC
+76-172,Saccharomyces cerevisiae,NRRL Y-48767,Food or beverage fermentation,isolated from ale starter 12/76,"Anchor Steam Beer, San Francisco, California, USA",1976-12,,Not owned by UCD or UC
+76-89,Saccharomyces cerevisiae,ATCC 38039,,,,<1976,,Owned by UCD or UC
+76-96,Saccharomyces cerevisiae,IMATN 838,,,,<1976,,Not owned by UCD or UC
+77-104,Saccharomyces bayanus,,Food or beverage fermentation,Cabernet Sauvignon 1975 (Menzel 1),"Napa, California, USA",1975,,Owned by UCD or UC
+77-54,Saccharomyces cerevisiae,,,,,<1977,,Owned by UCD or UC
+77-67,Saccharomyces cerevisiae,,,,,<1977,,Not owned by UCD or UC
+77-81,Saccharomyces cerevisiae,,,A. Martini,,<1977,,Not owned by UCD or UC
+78-105,Saccharomyces cerevisiae,,,,,<1978,,Not owned by UCD or UC
+78-106,Saccharomyces cerevisiae,,,,,<1978,,Not owned by UCD or UC
+78-44,Saccharomyces cerevisiae,UCDV&E 505,Food or beverage fermentation,Kunkee #505 Champagne yeast,,<1978,,Owned by UCD or UC
+78-68,Saccharomyces cerevisiae,,Food or beverage fermentation,Cakebread Chardonnay,"California, USA",<1978,,Not owned by UCD or UC
+78-69,Saccharomyces cerevisiae,,Food or beverage fermentation,Cakebread Chardonnay,"California, USA",<1978,,Owned by UCD or UC
+78-70,Saccharomyces cerevisiae,,,,,<1978,,Not owned by UCD or UC
+78-71,Saccharomyces cerevisiae,,,,,<1978,,Not owned by UCD or UC
+79-15,Saccharomyces cerevisiae,,Food or beverage fermentation,used for sake production,Japan,<1979,,Not owned by UCD or UC
+79-296,Saccharomyces cerevisiae,,Food or beverage fermentation,wine yeast “Ausmanns hausen” obtained from wine consultant L. Wara,,<1979,,Not owned by UCD or UC
+79-297,Saccharomyces cerevisiae,,Food or beverage fermentation,wine yeast “Champagne” obtained from wine consultant L. Wara,,<1979,,Not owned by UCD or UC
+79-298,Saccharomyces cerevisiae,,Food or beverage fermentation,wine yeast “Trockenbeeren auslesen”,Probably Germany,<1979,,Not owned by UCD or UC
+79-41,Saccharomyces cerevisiae,CBS 426,Insect honey pollen or provision,isolated from honey by O. Verona,Italy,<1979,,Not owned by UCD or UC
+79-42,Saccharomyces cerevisiae,CBS 2709,Insect,isolated from Drosophila pinicola by H.J. Phaff,"Sierra Nevada, California, USA",<1979,,Owned by UCD or UC
+79-45,Saccharomyces cerevisiae,ATCC 14083; CBS 4093; NRRL YB-4515,Food or beverage fermentation,isolated from white wine by J. Santa Maria,Spain,<1979,,Not owned by UCD or UC
+79-46,Saccharomyces cerevisiae,CBS 6508,Laboratory strain,Unknown source,Germany,<1979,,Not owned by UCD or UC
+80-14,Saccharomyces cerevisiae,,Food or beverage fermentation,Isolated by filtration from 1979 Carnelian Noureau wine,,1979,,Not owned by UCD or UC
+80-15,Saccharomyces cerevisiae,,,,,<1980,,Not owned by UCD or UC
+82-16,Saccharomyces cerevisiae,NRRL Y-47864,Food or beverage fermentation,Lager beer yeast obtained from Thousand Oaks Brewery.,"Thousand Oaks, California, USA",<1982,,Not owned by UCD or UC
+96-36,Saccharomyces uvarum or pastorianus,NCYC #242; NRRL Y-48763,Food or beverage fermentation,Lager strain; Isolated by B.M. Brown(1951); Whitbread strain; Burton Ale Yeast;,"California, USA",1951,,Not owned by UCD or UC
+96-37,Saccharomyces bayanus,NCYC # 1324.,Food or beverage fermentation,Lager strain.,England,1967,,Not owned by UCD or UC
+96-40,Saccharomyces cerevisiae,,Food or beverage fermentation,Sierra Nevada Yeast.,"USA, California",<1996,,Not owned by UCD or UC
+96-41,Saccharomyces cerevisiae,,Food or beverage fermentation,Rubicon Yeast.,,<1996,,Not owned by UCD or UC
+96-42,Saccharomyces cerevisiae,,industrial strain,Carlsberg Yeast.,,<1996,,Not owned by UCD or UC
+62-268,Saccharomyces paradoxus or cariocanus,,Plant flower,Unidentified flower,Canada,<1962,,Owned by UCD or UC
+82-800,Saccharomyces cerevisiae,NCTC 903; ATCC 2700; NRRL Y-236,Food or beverage fermentation,Frohberg bottom yeast,Probably USA,<1982,,Not owned by UCD or UC
+82-801,Saccharomyces cerevisiae,ATCC 24966,Food or beverage fermentation,Brewer’s yeast,,<1982,,Not owned by UCD or UC
+82-802,Saccharomyces cerevisiae,ATCC 26251,,,,<1982,,Not owned by UCD or UC
+82-803,Saccharomyces cerevisiae,ATCC 26602; NRRL Y-11857; NRRL Y-11877,Food,Sugar refinery sample,England,<1982,,Not owned by UCD or UC
+75-27,Saccharomyces cerevisiae,Hartwell’s no. 135.1.1: cdc4 aty- le+ ly- ad1(2),Laboratory strain,Lab strain,USA,<1975,,Not owned by UCD or UC
+75-36,Saccharomyces cerevisiae,"Hartwell no. 471: cdc 12, mating type a, allele 1 (cytokinesis)",Laboratory strain,Lab strain,USA,<1975,,Not owned by UCD or UC
+75-39,Saccharomyces cerevisiae,"Hartwell no. 104: cdc3, mating type a, allele 1 (cytokinesis)",Laboratory strain,Lab strain,USA,<1975,,Not owned by UCD or UC
+96-152.4,Saccharomyces cerevisiae,,Food or beverage fermentation,NA Chardonnay,"Marin, California, USA",1996,,Not owned by UCD or UC
+96-152.5,Saccharomyces cerevisiae,,Food or beverage fermentation,NA Chardonnay,"Marin County, California, USA",1996,,Not owned by UCD or UC
+96-153,Saccharomyces cerevisiae,,Food or beverage fermentation,Barley wine yeast slurry,"Stockton, California, USA",1996,,Not owned by UCD or UC
+96-154.1,Saccharomyces cerevisiae,,Food or beverage fermentation,Stout yeast slurry,"Stockton, California, USA",1996,,Not owned by UCD or UC
+96-155,Saccharomyces cerevisiae,,Food or beverage fermentation,Barley wine yeast slurry,"Stockton, California, USA",1996,,Not owned by UCD or UC
+96-156,Saccharomyces cerevisiae,,Food or beverage fermentation,Red beer yeast slurry,"Stockton, California, USA",1996,,Not owned by UCD or UC
+76-97,Saccharomyces cerevisiae,,Laboratory strain,Lab strain,USA,<1978,,Not owned by UCD or UC
+76-98,Saccharomyces cerevisiae,,Laboratory strain,Lab strain,USA,<1978,,Not owned by UCD or UC
+83-41,Saccharomyces bayanus,"ATCC 36022, UCDVEN 505",Food or beverage fermentation,California champagne,"California, USA",<1983,,Owned by UCD or UC
+40-8,Saccharomyces cerevisiae,,,,,>1940,,Ownership unknown
+72-3,Saccharomyces cerevisiae,,,,,<1972,,Ownership unknown
+74-12,Saccharomyces pastorianus,,Food or beverage fermentation,,,<1974,,Ownership unknown
+74-26,Saccharomyces cerevisiae,,Food or beverage fermentation,,,<1974,,Not owned by UCD or UC
+76-60,Saccharomyces cerevisiae,,,,,1975,,Not owned by UCD or UC
+77-84,Saccharomyces cerevisiae,,,,,<1977,,Not owned by UCD or UC
+79-299,Saccharomyces cerevisiae,,,,,<1979,,Not owned by UCD or UC
+80-268,Saccharomyces cerevisiae,,,Wine,"Burgundy, France",<1980,,Owned by UCD or UC
+84-10,Saccharomyces cerevisiae,,Food,raspberry soda,USA,<1984,,Ownership unknown
+86-11,Saccharomyces cerevisiae,,Food or beverage fermentation,Distiller’sstrain.,,<1986,,Ownership unknown
+81-267,Saccharomyces cerevisiae,,Food or beverage fermentation,,,1981,,Not owned by UCD or UC
+81-292,Saccharomyces cerevisiae,,Food or beverage fermentation,Champagne wine,,<1981,,Not owned by UCD or UC
+84-8,Saccharomyces cerevisiae,,Food or beverage fermentation,,,<1984,,Not owned by UCD or UC
+84-9,Saccharomyces cerevisiae,,Food,Cherry soda,USA,<1984,,Ownership unknown
+84-13,Saccharomyces cerevisiae,NCYC 1088,Food or beverage fermentation,ale yeast,UK,<1984,,Not owned by UCD or UC
+84-16,Saccharomyces cerevisiae,NCYC 1332,Food or beverage fermentation,Ale yeast,UK,<1984,,Not owned by UCD or UC
+85-2,Saccharomyces cerevisiae,,Food or beverage fermentation,sake strain Kyokai Sake Yeast B-7,Japan,<1985,,Not owned by UCD or UC
+85-3,Saccharomyces cerevisiae,,Food or beverage fermentation,sake strain Kyokai Sake Yeast #A-18,Japan,<1985,,Not owned by UCD or UC
+85-4,Saccharomyces cerevisiae,Sake Yeast # 613 Kyokai # B-A-1”,Food or beverage fermentation,Kyokai Sake,Japan,<1985,,Not owned by UCD or UC
+85-33,Saccharomyces cerevisiae,,Food or beverage fermentation,"Wheat beer yeast, commercial strain",,<1985,,Not owned by UCD or UC
+85-34,Saccharomyces cerevisiae,,Food,,,<1985,,Not owned by UCD or UC
+85-27,Saccharomyces cerevisiae,,Food or beverage fermentation,ale yeast,"Victoria, British Columbia, Canada",<1985,,Not owned by UCD or UC
+85-28,Saccharomyces cerevisiae,,Food or beverage fermentation,ale yeast,"Victoria, British Columbia, Canada",<1985,,Not owned by UCD or UC
+85-29,Saccharomyces cerevisiae,,Food or beverage fermentation,ale yeast,"Seattle, Washington, USA",<1985,,Not owned by UCD or UC
+85-30,Saccharomyces cerevisiae,,Food or beverage fermentation,ale yeast,"Portland,Oregon, USA",<1985,,Not owned by UCD or UC
+85-32,Saccharomyces cerevisiae,,Food or beverage fermentation,ale yeast,"Hopland, California, USA",<1985,,Not owned by UCD or UC
+86-7,Saccharomyces cerevisiae,,,,,<1986,,Not owned by UCD or UC
+86-9,Saccharomyces cerevisiae,,Food or beverage fermentation,Gesenheim wine strain,Probably Germany,<1986,,Not owned by UCD or UC
+86-15,Saccharomyces cerevisiae,,Food bread,Bakers yeast,,<1986,,Not owned by UCD or UC
+86-17,Saccharomyces cerevisiae,,,,,<1986,,Not owned by UCD or UC
+86-20,Saccharomyces cerevisiae,,,,,<1986,,Not owned by UCD or UC
+86-35,Saccharomyces cerevisiae,,,Unknown source,,<1986,,Not owned by UCD or UC
+86-37,Saccharomyces cerevisiae,,,,,<1986,,
+01-110,Saccharomyces cerevisiae,"ATCC 36022, UCDVEN 505",Food or beverage fermentation,Champagne strain,,<2001,,Not owned by UCD or UC
+01-111,Saccharomyces cerevisiae,"ATCC 42928, UCDVEN 506",Food or beverage fermentation,Bordeaux strain,France,<2001,,Not owned by UCD or UC
+01-112,Saccharomyces cerevisiae,"ATCC 24949, UCDVEN 507",Food or beverage fermentation,Wine strain Bouzy,"France, Bouzy",<2001,,Not owned by UCD or UC
+01-113,Saccharomyces cerevisiae,"ATCC 24930, UCDVEN 509",Food or beverage fermentation,Burgundy strain,France,<2001,,Not owned by UCD or UC
+01-114,Saccharomyces cerevisiae,"ATCC 24931, UCDVEN 512",Food or beverage fermentation,Cognac strain,,<2001,,Not owned by UCD or UC
+01-115,Saccharomyces cerevisiae,"ATCC 36025, UCDVEN 513",Food or beverage fermentation,Distiller’s strain,,<2001,,Not owned by UCD or UC
+01-116,Saccharomyces cerevisiae,UCDVEN 520; ATCC 42934,Food or beverage fermentation,Malaga strain,,<2001,,Not owned by UCD or UC
+01-117,Saccharomyces cerevisiae,"ATCC 42935, UCDVEN 521",Food or beverage fermentation,Marsala strain,,<2001,,Not owned by UCD or UC
+01-118,Saccharomyces cerevisiae,"ATCC 42936, UCDVEN 523",Food or beverage fermentation,Moselle strain,,<2001,,Not owned by UCD or UC
+01-119,Saccharomyces cerevisiae,"ATCC 42937, UCDVEN 524",Food or beverage fermentation,Wine strain Muscatel,,<2001,,Owned by UCD or UC
+01-120,Saccharomyces cerevisiae,"ATCC 42938, UCDVEN 525",Food or beverage fermentation,Port strain,,<2001,,Owned by UCD or UC
+01-121,Saccharomyces cerevisiae,"ATCC 42939, UCDVEN 526",Food or beverage fermentation,Rhine strain,Probably Germany,<2001,,Not owned by UCD or UC
+01-122,Saccharomyces cerevisiae,"ATCC 42940, UCDVEN 527",Food or beverage fermentation,Riesling strain,Probably Germany,<2001,,Not owned by UCD or UC
+01-123,Saccharomyces cerevisiae,"ATCC 42941, UCDVEN 529",Food or beverage fermentation,Steinberg strain,Probably Germany,<2001,,Not owned by UCD or UC
+01-124,Saccharomyces cerevisiae,"ATCC 36027, UCDVEN 530",Food or beverage fermentation,Wine strain Tokay,"Hungary, Tokay region",<2001,,Owned by UCD or UC
+01-125,Saccharomyces cerevisiae,"ATCC 42942, UCDVEN 532",Food or beverage fermentation,Waldenberg strain,Probably Germany,<2001,,Not owned by UCD or UC
+01-126,Saccharomyces cerevisiae,"ATCC 42934, UCDVEN 533",Food or beverage fermentation,Winninger strain,,<2001,,Not owned by UCD or UC
+01-127,Saccharomyces cerevisiae,ATCC 42944; UCDVEN 539,Food or beverage fermentation,Cabernet strain,,<2001,,Not owned by UCD or UC
+01-128,Saccharomyces cerevisiae,ATCC 42945; UCDV&E 541,Food or beverage fermentation,Champagne strain,,<2001,,Not owned by UCD or UC
+01-129,Saccharomyces cerevisiae,"ATCC 42946, UCDVEN 542",Food or beverage fermentation,Jerez 1946 strain,Spain,1946,,Not owned by UCD or UC
+01-130,Saccharomyces cerevisiae,"ATCC 42927, UCDVEN 544",Food or beverage fermentation,Porto strain,Portugal,<2001,,Not owned by UCD or UC
+01-131,Saccharomyces cerevisiae,"ATCC 42949, UCDVEN 546",Food or beverage fermentation,Romanee strain,France,<2001,,Not owned by UCD or UC
+01-132,Saccharomyces cerevisiae,UCDVEN 594 or 549?,Food or beverage fermentation,"Wine strain Prise de Mousse Champagne, Pasteur Institute",France,<2001,,Not owned by UCD or UC
+01-133,Saccharomyces cerevisiae,UCDVEN 1047,Food or beverage fermentation,Simi white (wine?) strain,,<2001,,Not owned by UCD or UC
+01-135,Saccharomyces bayanus,Strain DVBPG # 6171,Food or beverage fermentation,Isolated from turbid beer,Italy,<2001,,Not owned by UCD or UC
+01-142,Saccharomyces cerevisiae,DVBPG # 6173 109-2-6-4,,,Italy,<2001,,Not owned by UCD or UC
+01-146,Saccharomyces paradoxus,DVBPG # 6411,,DBVPG #6411,,<2001,,Not owned by UCD or UC
+01-157,Saccharomyces pastorianus,DBVPG 6047; ATCC 12752; CBS 1538; NRRL Y-1551,Laboratory strain,hist derived from Hansen's culture of 23 Jan 1888,,2001-12,,Not owned by UCD or UC
+01-158,Saccharomyces cerevisiae,DBVPG 6173; ATCC 18824; CBS 1171; NRRL Y-12632,Food or beverage fermentation,CBS 1171. DBVPG 6173. Saccharomyces cerevisiae neotype strain. Orangeboom brewery,"Rotterdam, Netherlands",<2001,,Not owned by UCD or UC
+01-159,Saccharomyces bayanus,DBVPG 6171; CBS 380; NRRL Y-12624,Food or beverage fermentation,DBVPG 6171,,<2001-12,,Not owned by UCD or UC
+01-161,Saccharomyces paradoxus,DBVPG 6411; CBS 432; NRRL Y-17217,Plant tree exudate or flux,"FX, tree exudate",,2001-12,,Not owned by UCD or UC
+01-163,Saccharomyces bayanus,DBVPG 6253; CBS 1546,Food or beverage fermentation,Isolated from beer,The Netherlands,<2001,,Not owned by UCD or UC
+01-164,Saccharomyces cerevisiae,DBVPG 6254; CBS 429,Food or beverage fermentation,Isolated from fermenting must of champagne grapes,,1899,,Not owned by UCD or UC
+01-165,Saccharomyces cerevisiae,DBVPG 6907,,Unknown source,,<2001,,Not owned by UCD or UC
+01-166,Saccharomyces cerevisiae,DBVPG 6859; ATCC 201562,Insect,DBVPG 6859. Sent to DBVPG as Saccharomyces cariocanus. ATCC #201562,Brazil,2001-12,,Not owned by UCD or UC
+01-167,Saccharomyces paradoxus,DBVPG 6698; CBS 7400,Food,DBVPG 6698. Sent to DBVPG as Saccharomyces douglasii. Grows poorly at 37oC.,,<2001,,Not owned by UCD or UC
+40-89,Saccharomyces cerevisiae,,,,,>1940,,Ownership unknown
+02-208,Saccharomyces cerevisiae,,Food or beverage fermentation,"Olive brine, not inoculated, 1978-79. 11-14-1978","Lindsey, California, USA",1978-11-14,,Not owned by UCD or UC
+02-210,Saccharomyces cariocanus,,Food or beverage fermentation,"Olive brine tank #41 1978-1979, 11-8-1978","Visalia, California, USA",1978-11-08,,Owned by UCD or UC
+02-217,Saccharomyces cerevisiae,,Food or beverage fermentation,"Olive brine, not inoculated 1978-1979. 4-25-1979.","Lindsey, California, USA",1979-04-25,,Not owned by UCD or UC
+02-232,Saccharomyces cerevisiae,,Food or beverage fermentation,Isolated from olive brine,"Boise, Idaho, USA",1987-05-15,,Not owned by UCD or UC
+04-301,Saccharomyces bayanus,VKM collection # 1146-6B,Food fruit,Isolated from grape berries,,<2004,,Not owned by UCD or UC
+04-302,Saccharomyces bayanus,VKM collection # 471-2B,Food fruit,Isolated from grape berries,,<2004,,Not owned by UCD or UC
+04-303,Saccharomyces bayanus,VKM collection # 472-2A,Food fruit,Isolated from grape berries,,<2004,,Not owned by UCD or UC
+04-304,Saccharomyces bayanus,VKM collection # 477-5D,,Unknown source,"Moldavia, Russia",<2004,,Not owned by UCD or UC
+04-305,Saccharomyces bayanus,VKM collection # 478-9B,Food fruit,Isolated from grape berries,,<2004,,Not owned by UCD or UC
+04-306,Saccharomyces bayanus,VKM collection # 488-10B,Air,Isolated from vineyard air,"Moldovia, Russia",<2004,,Not owned by UCD or UC
+04-307,Saccharomyces bayanus,VKM collection # 369-4A,Food or beverage fermentation,Isolated from wine,"Moldavia, Russia",<2004,,Not owned by UCD or UC
+04-308,Saccharomyces bayanus,SCU collection # 11-4A,Food or beverage fermentation,Isolated from wine,France,<2004,,Not owned by UCD or UC
+04-309,Saccharomyces bayanus,SCU collection # 13-1B,Food or beverage fermentation,Isolated from wine,,<2004,,Not owned by UCD or UC
+04-310,Saccharomyces bayanus,SCU collection # 74-1C,Food or beverage fermentation,Isolated from wine,France,<2004,,Not owned by UCD or UC
+04-311,Saccharomyces paradoxus,Naumov collection # 42-1B,,Unknown source,"Vladivostok, Far East of Russia.",<2004,,Not owned by UCD or UC
+04-312,Saccharomyces paradoxus,Naumov collection # 43-2A,,Unknown source,"Vladivostok, Far East of Russia",<2004,,Not owned by UCD or UC
+04-313,Saccharomyces paradoxus,Naumov collection # 44-1A,,Unknown source,"Ternei City, Far East of Russia",<2004,,Not owned by UCD or UC
+04-314,Saccharomyces paradoxus,Naumov collection # 46-2A,,Unknown source,"nature reserve ‘Sikhote-Alinsky”, Far East of Russia",<2004,,Not owned by UCD or UC
+04-315,Saccharomyces paradoxus,N collection # 48-1B,,Unknown source,"village Rjazanovka of Khazansky district, Far East of Russia.",<2004,,Not owned by UCD or UC
+04-316,Saccharomyces uvarum,ATCC 10615; CBS 381; NRRL Y-1566; ATCC 10615;DBVPG 6049;IFO 0614;IGC 4566;MUCL 39480;NCYC 507;NRRL Y-1566;CLIB 388;PYCC 4566,Food or beverage fermentation,"BR, Spoiled beer",Japan,<2004,,Not owned by UCD or UC
+04-317,Saccharomyces cerevisiae,ATCC 2367; CBS 423; NRRL Y-1536,Food or beverage fermentation,Wine,Switzerland,<2004,,Not owned by UCD or UC
+04-318,Saccharomyces bayanus,ATCC 10611; CBS 431; NRRL Y-1555,Food or beverage fermentation,Fermenting juice of Marx pears,,<2004,,Not owned by UCD or UC
+04-319,Saccharomyces eubayanus X uvarum,CBS 1505; NRRL Y-1527; DBVPG 6260;NRRL Y-1527;CLIB 254,Food fruit,Juice of Fendant grapes,,<2004,,Not owned by UCD or UC
+04-320,Saccharomyces pastorianus,CBS 1503; NRRL Y-1525,Food or beverage fermentation,"Brewer’s yeast (in publication by Hansen, Carlsberg Lab, 1908)",Denmark,1908,,Not owned by UCD or UC
+04-321,Saccharomyces pastorianus,CBS 1513; NRRL Y-12693,Food or beverage fermentation,"Beer, Brewer’s yeast","Copenhagen, Denmark",<2004,,Not owned by UCD or UC
+04-210,Saccharomyces cerevisiae,Mrak EM93; CBS 204501; ATCC 204501,Food fruit,Fig. Strain EM93.,"Merced, California, USA",<2004,,Owned by UCD or UC
+05-780,Saccharomyces cerevisiae,,"Insect, fruit",Beetle from infested Prunus Bokhariensis fruit,"Wolfskill Experimental Orchard, near Winters, California, USA",2005,,Owned by UCD or UC
+67-570W,Saccharomyces cerevisiae,,Plant tree exudate or flux,Exudate of Tilia japonica root. 6/67.,"Yamabe, Japan",1967-06,,Owned by UCD or UC
+67-570,Saccharomyces cerevisiae,,Plant tree exudate or flux,Exudate of Tilia japonica root. 6/67.,"Yamabe, Japan",1967-06,,Owned by UCD or UC
+61-359W,Saccharomyces paradoxus,,Plant tree exudate or flux,Isolated from slime flux of Ulmus carpinifolia,"UCD campus, Davis, California, USA",1961-01,,Owned by UCD or UC
+72-198,Saccharomyces cerevisiae,,Food processing equipment,"Isolated from final vibrating screen in Thai Prapinpon Oriental Food Factory, Thailand, 3/72",Thailand,1972-03,,Owned by UCD or UC
+06-645,Saccharomyces cerevisiae,,Insect,Bactrocera oleae (olive fruit fly) adult female,"Zalom Lab, UCD campus, Davis, California, USA",2006,,Owned by UCD or UC
+06-152,Saccharomyces cerevisiae,,Food or beverage fermentation,Wine,"Tokaj wine region, Hungary",<2006,,Not owned by UCD or UC
+08-117,Saccharomyces cerevisiae,"YJM # 223, original number 90-79 in collection of K A Clemons and D A Stevens, Stanford",Clinical isolate,Clinical,"California, USA",<2008,,Not owned by UCD or UC
+08-118,Saccharomyces cerevisiae,"John McCusker and Ludo Muller, Duke University, Durham NC. YJM # 263. Duke obtained",,Unknown source,,<2008,,Not owned by UCD or UC
+08-119,Saccharomyces cerevisiae,"YJM # 264. Duke obtained from collection of K A Clemons and D A Stevens, Stanford",Food,Unknown source,,<2008,,Not owned by UCD or UC
+08-120,Saccharomyces cerevisiae,"YJM # 432, original ID number B68551-10 in collection of F. Odds, Academic Medical Center, Amsterdam, the Netherlands.",Clinical isolate,Clinical,"Amsterdam, Netherlands",<2008,,Not owned by UCD or UC
+08-121,Saccharomyces cerevisiae,"YJM # 434, original number B68019c in collection of F. Odds, Academic Medical Center, Amsterdam, the Netherlands.",Clinical isolate,Clinical,"Amsterdam, Netherlands",<2008,,Not owned by UCD or UC
+08-122,Saccharomyces cerevisiae,"John McCusker and Ludo Muller, Duke University, Durham NC. YJM # 435, original",Clinical isolate,Clinical,"Amsterdam, Netherlands",<2008,,Not owned by UCD or UC
+08-123,Saccharomyces cerevisiae,,Clinical isolate,Clinical,"Amsterdam, Netherlands",<2008,,Not owned by UCD or UC
+08-124,Saccharomyces cerevisiae,,Clinical isolate,Clinical,"Amsterdam, Netherlands",<2008,,Not owned by UCD or UC
+08-125,Saccharomyces cerevisiae,,Clinical isolate,Clinical,"Amsterdam, Netherlands",<2008,,Not owned by UCD or UC
+08-126,Saccharomyces cerevisiae,,Clinical isolate,Clinical,"Amsterdam, Netherlands",<2008,,Not owned by UCD or UC
+08-127,Saccharomyces cerevisiae,,Clinical isolate,Clinical,"California, USA",<2008,,Not owned by UCD or UC
+08-128,Saccharomyces cerevisiae,,Clinical isolate,Clinical,"California, USA",<2008,,Not owned by UCD or UC
+08-129,Saccharomyces cerevisiae,,Clinical isolate,Clinical,"California, USA",<2008,,Not owned by UCD or UC
+08-131,Saccharomyces cerevisiae,,Clinical isolate,Clinical,"California, USA",<2008,,Not owned by UCD or UC
+08-132,Saccharomyces cerevisiae,,Clinical isolate,Clinical,"California, USA",<2008,,Not owned by UCD or UC
+08-133,Saccharomyces cerevisiae,,Clinical isolate,Clinical,"California, USA",<2008,,Not owned by UCD or UC
+08-134,Saccharomyces cerevisiae,,Clinical isolate,Clinical,"California, USA",<2008,,Not owned by UCD or UC
+08-135,Saccharomyces cerevisiae,,Clinical isolate,Clinical,"California, USA",<2008,,Not owned by UCD or UC
+08-136,Saccharomyces cerevisiae,,Clinical isolate,Clinical,"California, USA",<2008,,Not owned by UCD or UC
+08-137,Saccharomyces cerevisiae,,Clinical isolate,Clinical,Germany,<2008,,Not owned by UCD or UC
+08-138,Saccharomyces cerevisiae,,Clinical isolate,Clinical,"Texas, USA",<2008,,Not owned by UCD or UC
+08-139,Saccharomyces cerevisiae,,Clinical isolate,Clinical,"Texas, USA",<2008,,Not owned by UCD or UC
+08-140,Saccharomyces cerevisiae,,Clinical isolate,Clinical,"Texas, USA",<2008,,Not owned by UCD or UC
+08-141,Saccharomyces cerevisiae,,Clinical isolate,Clinical,"Texas, USA",<2008,,Not owned by UCD or UC
+08-143,Saccharomyces cerevisiae,,Clinical isolate,Clinical,"Texas, USA",<2008,,Not owned by UCD or UC
+08-144,Saccharomyces cerevisiae,,Clinical isolate,Clinical,"Texas, USA",<2008,,Not owned by UCD or UC
+08-145,Saccharomyces cerevisiae,,Clinical isolate,Clinical,"Texas, USA",<2008,,Not owned by UCD or UC
+08-146,Saccharomyces cerevisiae,,Clinical isolate,Clinical,"Michigan, USA",<2008,,Not owned by UCD or UC
+08-147,Saccharomyces cerevisiae,,Clinical isolate,Clinical,"Michigan, USA",<2008,,Not owned by UCD or UC
+08-148,Saccharomyces cerevisiae,,Clinical isolate,Clinical,"Michigan, USA",<2008,,Not owned by UCD or UC
+08-149,Saccharomyces cerevisiae,,Clinical isolate,Clinical,"Michigan, USA",<2008,,Not owned by UCD or UC
+08-150,Saccharomyces cerevisiae,,Clinical isolate,Clinical,"Michigan, USA",<2008,,Not owned by UCD or UC
+08-151,Saccharomyces cerevisiae,,Clinical isolate,Clinical,"North Carolina, USA",<2008,,Not owned by UCD or UC
+08-152,Saccharomyces cerevisiae,,Clinical isolate,Clinical,Italy,<2008,,Not owned by UCD or UC
+08-153,Saccharomyces cerevisiae,,Clinical isolate,Clinical,Italy,<2008,,Not owned by UCD or UC
+08-154,Saccharomyces cerevisiae,,Clinical isolate,Clinical,Italy,<2008,,Not owned by UCD or UC
+08-155,Saccharomyces cerevisiae,,Clinical isolate,Clinical,Italy,<2008,,Not owned by UCD or UC
+08-156,Saccharomyces cerevisiae,,Clinical isolate,Clinical,Italy,<2008,,Not owned by UCD or UC
+08-157,Saccharomyces cerevisiae,,Clinical isolate,Clinical,Italy,<2008,,Not owned by UCD or UC
+08-158,Saccharomyces cerevisiae,,Clinical isolate,Clinical,Italy,1996,,Not owned by UCD or UC
+08-159,Saccharomyces cerevisiae,,Clinical isolate,Clinical,Italy,<2008,,Not owned by UCD or UC
+08-160,Saccharomyces cerevisiae,,Clinical isolate,Clinical,Italy,<2008,,Not owned by UCD or UC
+08-161,Saccharomyces cerevisiae,,Clinical isolate,Clinical,Italy,<2008,,Not owned by UCD or UC
+08-162,Saccharomyces cerevisiae,,Clinical isolate,Clinical,Italy,<2008,,Not owned by UCD or UC
+08-163,Saccharomyces cerevisiae,,Clinical isolate,Clinical,Italy,<2008,,Not owned by UCD or UC
+08-164,Saccharomyces cerevisiae,,Clinical isolate,Clinical,Italy,<2008,,Not owned by UCD or UC
+08-165,Saccharomyces cerevisiae,,Industrial strain,Commercial,Italy,<2008,,Not owned by UCD or UC
+08-166,Saccharomyces cerevisiae,,Industrial strain,Commercial,Italy,<2008,,Not owned by UCD or UC
+08-167,Saccharomyces cerevisiae,,Industrial strain,Commercial,Italy,<2008,,Not owned by UCD or UC
+08-168,Saccharomyces cerevisiae,,Industrial strain,Commercial,Italy,<2008,,Not owned by UCD or UC
+08-169,Saccharomyces cerevisiae,,Clinical isolate,Clinical,Italy,<2008,,Not owned by UCD or UC
+08-170,Saccharomyces cerevisiae,,Clinical isolate,Clinical,Italy,<2008,,Not owned by UCD or UC
+08-171,Saccharomyces cerevisiae,,Clinical isolate,Clinical,Italy,<2008,,Not owned by UCD or UC
+08-172,Saccharomyces cerevisiae,,Clinical isolate,Clinical,Italy,<2008,,Not owned by UCD or UC
+08-173,Saccharomyces cerevisiae,,Clinical isolate,Clinical,Italy,<2008,,Not owned by UCD or UC
+08-174,Saccharomyces cerevisiae,,Clinical isolate,Clinical,Italy,<2008,,Not owned by UCD or UC
+08-175,Saccharomyces cerevisiae,,,Unknown source,,<2008,,Not owned by UCD or UC
+08-176,Saccharomyces cerevisiae,,,Unknown source,,<2008,,Not owned by UCD or UC
+08-177,Saccharomyces cerevisiae,,,Unknown source,,<2008,,Not owned by UCD or UC
+08-178,Saccharomyces cerevisiae,,Clinical isolate,clinical,UK,<2008,,Not owned by UCD or UC
+08-179,Saccharomyces cerevisiae,,Clinical isolate,clinical,UK,<2008,,Not owned by UCD or UC
+08-180,Saccharomyces cerevisiae,,Clinical isolate,clinical,UK,<2008,,Not owned by UCD or UC
+08-181,Saccharomyces cerevisiae,,Clinical isolate,clinical,UK,<2008,,Not owned by UCD or UC
+08-182,Saccharomyces cerevisiae,,Clinical isolate,clinical,UK,<2008,,Not owned by UCD or UC
+08-183,Saccharomyces cerevisiae,,Clinical isolate,clinical,UK,<2008,,Not owned by UCD or UC
+08-184,Saccharomyces cerevisiae,,Clinical isolate,clinical,UK,<2008,,Not owned by UCD or UC
+08-185,Saccharomyces cerevisiae,,Clinical isolate,clinical,"Michigan, USA",<2008,,Not owned by UCD or UC
+08-186,Saccharomyces cerevisiae,,Clinical isolate,clinical,"Michigan, USA",<2008,,Not owned by UCD or UC
+08-187,Saccharomyces cerevisiae,,Clinical isolate,clinical,"Michigan, USA",<2008,,Not owned by UCD or UC
+08-188,Saccharomyces cerevisiae,,Clinical isolate,clinical,"Michigan, USA",<2008,,Not owned by UCD or UC
+08-189,Saccharomyces cerevisiae,,Clinical isolate,clinical,"Michigan, USA",<2008,,Not owned by UCD or UC
+08-190,Saccharomyces cerevisiae,,Clinical isolate,clinical,"Michigan, USA",<2008,,Not owned by UCD or UC
+08-191,Saccharomyces cerevisiae,,Clinical isolate,clinical,"Michigan, USA",<2008,,Not owned by UCD or UC
+08-192,Saccharomyces cerevisiae,,Clinical isolate,clinical,"Michigan, USA",<2008,,Not owned by UCD or UC
+08-193,Saccharomyces cerevisiae,,Clinical isolate,clinical,"Michigan, USA",<2008,,Not owned by UCD or UC
+08-194,Saccharomyces cerevisiae,,Clinical isolate,clinical,"Michigan, USA",<2008,,Not owned by UCD or UC
+08-195,Saccharomyces cerevisiae,,Clinical isolate,clinical,"Michigan, USA",<2008,,Not owned by UCD or UC
+08-196,Saccharomyces cerevisiae,,Clinical isolate,clinical,"Michigan, USA",<2008,,Not owned by UCD or UC
+08-197,Saccharomyces cerevisiae,,Clinical isolate,clinical,"Michigan, USA",<2008,,Not owned by UCD or UC
+08-198,Saccharomyces cerevisiae,,Clinical isolate,clinical,"Michigan, USA",<2008,,Not owned by UCD or UC
+08-199,Saccharomyces cerevisiae,,Clinical isolate,clinical,"Michigan, USA",<2008,,Not owned by UCD or UC
+08-200,Saccharomyces cerevisiae,,Clinical isolate,clinical,"Michigan, USA",<2008,,Not owned by UCD or UC
+08-201,Saccharomyces cerevisiae,,Clinical isolate,clinical,"Michigan, USA",<2008,,Not owned by UCD or UC
+08-202,Saccharomyces cerevisiae,,Clinical isolate,clinical,"Michigan, USA",<2008,,Not owned by UCD or UC
+08-203,Saccharomyces cerevisiae,,Clinical isolate,clinical,"Michigan, USA",<2008,,Not owned by UCD or UC
+08-204,Saccharomyces cerevisiae,,Clinical isolate,clinical,"Michigan, USA",<2008,,Not owned by UCD or UC
+08-205,Saccharomyces cerevisiae,,Clinical isolate,clinical,"Michigan, USA",<2008,,Not owned by UCD or UC
+08-206,Saccharomyces cerevisiae,,Clinical isolate,clinical,"Michigan, USA",<2008,,Not owned by UCD or UC
+08-207,Saccharomyces cerevisiae,,Clinical isolate,clinical,UK,<2008,,Not owned by UCD or UC
+08-213,Saccharomyces cerevisiae,,,Unknown source,,<2008,,Not owned by UCD or UC
+08-214,Saccharomyces cerevisiae,,Food bread,"fermipan baking yeast, 11 g packet","Delft, Netherlands",<2008,,Not owned by UCD or UC
+08-142,Saccharomyces cerevisiae,,Clinical isolate,Clinical,"Texas, USA",<2008,,Not owned by UCD or UC
+09-109,Saccharomyces cerevisiae,Duke YJM145,,Unknown source,Lab strain,1989,,Not owned by UCD or UC
+09-110,Saccharomyces cerevisiae,CBS 2808,Food fruit,"grapes, Blauer Portugieser",Probabkly Austria or Slovenia,1954,,Not owned by UCD or UC
+09-111,Saccharomyces cerevisiae,CBS 2807,Food or beverage fermentation,wine,,<1994,,Not owned by UCD or UC
+09-112,Saccharomyces cerevisiae,Duke YJM 280,Clinical isolate,perioneal fluid,United States,<1994,,Not owned by UCD or UC
+09-113,Saccharomyces cerevisiae,"Duke YJM308,",Clinical isolate,paracentesis fluid,"California, United States",1990,,Not owned by UCD or UC
+09-114,Saccharomyces cerevisiae,Duke YJM320,Clinical isolate,blood,United States,<1994,,Not owned by UCD or UC
+09-115,Saccharomyces cerevisiae,Duke YJM326,,Unknown source,United States,<1994,,Not owned by UCD or UC
+09-116,Saccharomyces cerevisiae,Duke YJM332,Food or beverage fermentation,"wine, natural fermentation",,<1994,,Not owned by UCD or UC
+09-117,Saccharomyces cerevisiae,Duke YJM339,,Unknown source,,<1994,,Not owned by UCD or UC
+09-118,Saccharomyces cerevisiae,Duke YJM421,Clinical isolate,ascites fluid,United States,<1994,,Not owned by UCD or UC
+09-119,Saccharomyces cerevisiae,Duke YJM434,,Unknown source,,<1997,,Not owned by UCD or UC
+09-120,Saccharomyces cerevisiae,Duke YJM436,Clinical isolate,mouth,United Kingdom,<1994,,Not owned by UCD or UC
+09-121,Saccharomyces cerevisiae,Duke YJM440,Clinical isolate,blood,"San Francisco Bay Area, United States",1992,,Not owned by UCD or UC
+09-122,Saccharomyces cerevisiae,Duke YJM454,Clinical isolate,clinical isolate,"San Francisco Bay Area, United States",1989,,Not owned by UCD or UC
+09-123,Saccharomyces cerevisiae,Duke YJM627,,Unknown source,France,<2009,,Not owned by UCD or UC
+09-124,Saccharomyces cerevisiae,Duke YJM789,Clinical isolate,Lung of an AIDS patient,Lab strain,<1989,,Not owned by UCD or UC
+09-125,Saccharomyces cerevisiae,Duke YJM1124,Clinical isolate,"Clinical isolate, original name MMRL124; obtained from W. Schell/T. Mitchell","USA, North Carolina",<2009,,Not owned by UCD or UC
+09-126,Saccharomyces cerevisiae,Duke YJM1125,Clinical isolate,"Clinical isolate, original name MMRL125; obtained from W. Schell/T. Mitchell",,<2009,,Not owned by UCD or UC
+09-127,Saccharomyces cerevisiae,Duke YJM1129,Food or beverage fermentation,"Non-clinical, segregant of NRRL Y-53 (=NRRL Y-567), Fermentation (distillery)","USA, Ohio, Cincinnati",<1912,,Not owned by UCD or UC
+09-128,Saccharomyces cerevisiae,Duke YJM1138,Clinical isolate,"Clinical isolate, original name MMRL 2138; obtained from W. Schell/T. Mitchell",Tanzania,<2009,,Not owned by UCD or UC
+09-129,Saccharomyces cerevisiae,Duke YJM1139,Clinical isolate,"Clinical isolate, original name MMRL 2195; obtained from W. Schell/T. Mitchell",Tanzania,<2009,,Not owned by UCD or UC
+09-130,Saccharomyces cerevisiae,Duke YJM1140,Clinical isolate,"Clinical isolate, original name MMRL 2416; obtained from W. Schell/T. Mitchell",Tanzania,<2009,,Not owned by UCD or UC
+09-131,Saccharomyces cerevisiae,Duke YJM1141,Clinical isolate,"Clinical isolate, original name MMRL 2297; obtained from W. Schell/T. Mitchell",Tanzania,<2009,,Not owned by UCD or UC
+09-132,Saccharomyces cerevisiae,Duke YJM1142,Clinical isolate,"Clinical isolate, original name MMRL 2218; obtained from W. Schell/T. Mitchell",Tanzania,<2009,,Not owned by UCD or UC
+09-133,Saccharomyces cerevisiae,Duke YJM1143,Clinical isolate,"Clinical isolate, original name MMRL 2236; obtained from W. Schell/T. Mitchell",Tanzania,<2009,,Not owned by UCD or UC
+09-134,Saccharomyces cerevisiae,Duke YJM1144,Clinical isolate,"Clinical isolate, original name MMRL 2237; obtained from W. Schell/T. Mitchell",Tanzania,<2009,,Not owned by UCD or UC
+09-135,Saccharomyces cerevisiae,Duke YJM1145,Clinical isolate,"Clinical isolate, original name MMRL 2244; obtained from W. Schell/T. Mitchell",Tanzania,<2009,,Not owned by UCD or UC
+09-136,Saccharomyces cerevisiae,Duke YJM1146,Clinical isolate,"Clinical isolate, original name MMRL 2248; obtained from W. Schell/T. Mitchell",Tanzania,<2009,,Not owned by UCD or UC
+09-137,Saccharomyces cerevisiae,Duke YJM1178,Clinical isolate,"Clinical isolate, original name MMRL 2497; obtained from W. Schell/T. Mitchell","USA, North Carolina",<2009,,Not owned by UCD or UC
+09-138,Saccharomyces cerevisiae,Duke YJM1259,Clinical isolate,Clinical isolate,"USA, North Carolina",<2009,,Not owned by UCD or UC
+09-139,Saccharomyces cerevisiae,Duke YJM1289,Clinical isolate,Clinical isolate; obtained from J. Bakken,"USA, Minnesota",<2009,,Not owned by UCD or UC
+09-442,Saccharomyces cerevisiae,,Food or beverage fermentation,Fermenting olives,"UC Davis campus, Davis, California, USA",2009,,Owned by UCD or UC
+09-448,Saccharomyces cerevisiae,,Food or beverage fermentation,Fermenting olives,"UC Davis campus, Davis, California, USA",2009,,Owned by UCD or UC
+09-458,Saccharomyces cerevisiae,,Food or beverage fermentation,Fermenting olives,"UC Davis campus, Davis, California, USA",2009,,Owned by UCD or UC
+09-461,Saccharomyces cerevisiae,,Food or beverage fermentation,Fermenting olives,"UC Davis campus, Davis, California, USA",2009,,Owned by UCD or UC
+10-101,Saccharomyces cerevisiae,,Laboratory strain,Strain S288C,Japan,<2010,,Not owned by UCD or UC
+10-102,Saccharomyces cerevisiae,,Laboratory strain,Strain Sigma 1278b,Japan,<2010,,Not owned by UCD or UC
+11-121,Saccharomyces cerevisiae,YJM237,Food fruit,Rotten fig,"California, USA",<2011,,Not owned by UCD or UC
+11-122,Saccharomyces cerevisiae,YJM145; DBVPG 6872; CBS 7833,Clinical isolate,Clinical,"Kansas, USA",<2011,,Not owned by UCD or UC
+11-123,Saccharomyces cerevisiae,YJM189,Food or beverage fermentation,Distillery,"North Carolina, USA",<2011,,Not owned by UCD or UC
+11-124,Saccharomyces cerevisiae,YJM193,Food or beverage fermentation,Distillery,"North Carolina, USA",<2011,,Not owned by UCD or UC
+11-125,Saccharomyces cerevisiae,YJM195,Food or beverage fermentation,Palm wine,Nigeria,<2011,,Not owned by UCD or UC
+11-126,Saccharomyces cerevisiae,YJM244; CBS 1227,Clinical isolate,Clinical,Romania,<2011,,Not owned by UCD or UC
+11-127,Saccharomyces cerevisiae,YJM247; CBS 4411,Mammal,Pig rectum,"North Carolina, USA",<2011,,Not owned by UCD or UC
+11-128,Saccharomyces cerevisiae,YJM 248; CBS 2910,Clinical isolate,Faeces,"North Carolina, USA",<2011,,Not owned by UCD or UC
+11-129,Saccharomyces bayanus,YJM 269; CBS 2808,Food or beverage fermentation,Wine,"North Carolina, USA",<2011,,Not owned by UCD or UC
+11-130,Saccharomyces bayanus,YJM 270; CBS 2807,Food or beverage fermentation,Wine,Slovenia,<2011,,Not owned by UCD or UC
+11-131,Saccharomyces cerevisiae,YJM271; CBS 1782,Food or beverage fermentation,Brewery,"North Carolina, USA",<2011,,Not owned by UCD or UC
+11-132,Saccharomyces cerevisiae,YJM280; DBVPG 6873; CBS 7835,Clinical isolate,Clinical,"North Carolina, USA",<2011,,Not owned by UCD or UC
+11-133,Saccharomyces cerevisiae,YJM320; DBVPG 6874; CBS 7837,Clinical isolate,Clinical,"North Carolina, USA",<2011,,Not owned by UCD or UC
+11-134,Saccharomyces cerevisiae,YJM326; CBS 7838,Clinical isolate,Clinical,"North Carolina, USA",<2011,,Not owned by UCD or UC
+11-135,Saccharomyces cerevisiae,YJM339; CBS 7839,Clinical isolate,Clinical,"North Carolina, USA",<2011,,Not owned by UCD or UC
+11-136,Saccharomyces cerevisiae,YJM428; CBS 7836,Clinical isolate,Clinical,"North Carolina, USA",<2011,,Not owned by UCD or UC
+11-137,Saccharomyces cerevisiae,YJM450,Clinical isolate,Clinical,"California, USA",<2011,,Not owned by UCD or UC
+11-139,Saccharomyces cerevisiae,YJM453,Clinical isolate,Clinical,"North Carolina, USA",<2011,,Not owned by UCD or UC
+11-140,Saccharomyces cerevisiae,YJM456,Clinical isolate,Clinical,"North Carolina, USA",<2011,,Not owned by UCD or UC
+11-141,Saccharomyces cerevisiae,YJM470,Clinical isolate,Clinical,"California, USA",<2011,,Not owned by UCD or UC
+11-142,Saccharomyces cerevisiae,YJM541,Clinical isolate,Clinical,"California, USA",<2011,,Not owned by UCD or UC
+11-143,Saccharomyces cerevisiae,YJM554,Clinical isolate,Clinical,"California, USA",<2011,,Not owned by UCD or UC
+11-144,Saccharomyces cerevisiae,YJM555,Clinical isolate,Clinical,"California, USA",<2011,,Not owned by UCD or UC
+11-146,Saccharomyces cerevisiae,YJM681,Clinical isolate,Clinical,"California, USA",<2011,,Not owned by UCD or UC
+11-147,Saccharomyces cerevisiae,YJM682,Clinical isolate,Clinical,"North Carolina, USA",<2011,,Not owned by UCD or UC
+11-148,Saccharomyces cerevisiae,YJM683,Clinical isolate,Clinical,"North Carolina, USA",<2011,,Not owned by UCD or UC
+11-149,Saccharomyces cerevisiae,YJM689,Clinical isolate,Clinical,"North Carolina, USA",<2011,,Not owned by UCD or UC
+11-150,Saccharomyces cerevisiae,YJM693,Clinical isolate,Clinical,"North Carolina, USA",<2011,,Not owned by UCD or UC
+11-151,Saccharomyces cerevisiae,YJM969,Clinical isolate,Clinical,Italy,<2011,,Not owned by UCD or UC
+11-152,Saccharomyces cerevisiae,YJM972,Clinical isolate,Clinical,Italy,<2011,,Not owned by UCD or UC
+11-156,Saccharomyces cerevisiae,YJM984,Clinical isolate,Clinical,Italy,<2011,,Not owned by UCD or UC
+11-157,Saccharomyces cerevisiae,YJM987,Clinical isolate,Clinical,Italy,<2011,,Not owned by UCD or UC
+11-158,Saccharomyces cerevisiae,YJM990,Clinical isolate,Clinical,Italy,<2011,,Not owned by UCD or UC
+11-159,Saccharomyces cerevisiae,YJM993,Clinical isolate,Clinical,Italy,<2011,,Not owned by UCD or UC
+11-160,Saccharomyces cerevisiae,YJM996,Clinical isolate,Clinical,Italy,<2011,,Not owned by UCD or UC
+11-161,Saccharomyces cerevisiae,YJM1077,Laboratory strain,Laboratory,"North Carolina, USA",<2011,,Not owned by UCD or UC
+11-162,Saccharomyces cerevisiae,YJM1078,Clinical isolate,Clinical,Portugal,<2011,,Not owned by UCD or UC
+11-163,Saccharomyces cerevisiae,YJM1083,Clinical isolate,Clinical,"North Carolina, USA",<2011,,Not owned by UCD or UC
+11-165,Saccharomyces cerevisiae,YJM1132,Clinical isolate,Clinical,UK,<2011,,Not owned by UCD or UC
+11-166,Saccharomyces cerevisiae,YJM1133,Clinical isolate,Clinical,"North Carolina, USA",<2011,,Not owned by UCD or UC
+11-167,Saccharomyces cerevisiae,YJM1190,Clinical isolate,Clinical,"Michigan, USA",<2011,,Not owned by UCD or UC
+11-168,Saccharomyces cerevisiae,YJM1192,Clinical isolate,Clinical,"Michigan, USA",<2011,,Not owned by UCD or UC
+11-169,Saccharomyces cerevisiae,YJM1197,Clinical isolate,Clinical,"Michigan, USA",<2011,,Not owned by UCD or UC
+11-170,Saccharomyces cerevisiae,YJM1199,Clinical isolate,Clinical,"Michigan, USA",<2011,,Not owned by UCD or UC
+11-171,Saccharomyces cerevisiae,YJM1202,Clinical isolate,Clinical,"Michigan, USA",<2011,,Not owned by UCD or UC
+11-172,Saccharomyces cerevisiae,YJM1250,Food,Sugar cane,"North Carolina, USA",<2011,,Not owned by UCD or UC
+11-173,Saccharomyces cerevisiae,YJM1252,Food,Alpechin,Spain,<2011,,Not owned by UCD or UC
+11-174,Saccharomyces cerevisiae,YJM1273,Plant tree,Oak tree,"Pennsylvania, USA",<2011,,Not owned by UCD or UC
+11-175,Saccharomyces cerevisiae,YJM1290,Laboratory strain,Laboratory,"North Carolina, USA",<2011,,Not owned by UCD or UC
+11-176,Saccharomyces cerevisiae,YJM1293,Food or beverage fermentation,Wine,"California, USA",<2011,,Owned by UCD or UC
+11-177,Saccharomyces cerevisiae,YJM1304,Clinical isolate,Clinical,"North Carolina, USA",<2011,,Not owned by UCD or UC
+11-178,Saccharomyces cerevisiae,YJM1307,Clinical isolate,Clinical,"Washington DC, USA",<2011,,Not owned by UCD or UC
+11-179,Saccharomyces cerevisiae,YJM1311,Clinical isolate,Clinical,"Michigan, USA",<2011,,Not owned by UCD or UC
+11-180,Saccharomyces cerevisiae,YJM1326,Clinical isolate,Clinical,"Minnesota, USA",<2011,,Not owned by UCD or UC
+11-181,Saccharomyces cerevisiae,YJM1332,Food or beverage fermentation,Wine,Italy,<2011,,Not owned by UCD or UC
+11-182,Saccharomyces cerevisiae,YJM1336,Food or beverage fermentation,Wine,Italy,<2011,,Not owned by UCD or UC
+11-183,Saccharomyces cerevisiae,YJM1337,Food or beverage fermentation,Wine,Italy,<2011,,Not owned by UCD or UC
+11-184,Saccharomyces cerevisiae,YJM1338,Food fruit,Sour fig,"Maryland, USA",<2011,,Not owned by UCD or UC
+11-185,Saccharomyces cerevisiae,YJM1339,Food fruit,Sour fig,"California, USA",<2011,,Not owned by UCD or UC
+11-186,Saccharomyces cerevisiae,YJM1341,Food or beverage fermentation,Wine,South Africa,<2011,,Not owned by UCD or UC
+11-187,Saccharomyces cerevisiae,YJM1342,Soil,Soil,South Africa,<2011,,Not owned by UCD or UC
+11-188,Saccharomyces cerevisiae,YJM1343; CBS 7840,Clinical isolate,Clinical,"North Carolina, USA",<2011,,Not owned by UCD or UC
+11-189,Saccharomyces cerevisiae,YJM1355,Food,Molasses,"Illinois, USA",<2011,,Not owned by UCD or UC
+11-190,Saccharomyces cerevisiae,YJM1356,Food fruit,Cider,"North Carolina, USA",<2011,,Not owned by UCD or UC
+11-191,Saccharomyces cerevisiae,YJM1381,Food or beverage fermentation,Rum fermentation,Trinidad,<2011,,Not owned by UCD or UC
+11-192,Saccharomyces cerevisiae,YJM1383,Food,Coconut,Philippines,<2011,,Not owned by UCD or UC
+11-193,Saccharomyces cerevisiae,YJM1385,Food,Sugar refinery,"Maryland, USA",<2011,,Not owned by UCD or UC
+11-194,Saccharomyces cerevisiae,YJM1386,Food,Sugar cane,Jamaica,<2011,,Not owned by UCD or UC
+11-195,Saccharomyces cerevisiae,YJM1387,Food or beverage fermentation,Wine,Japan,<2011,,Not owned by UCD or UC
+11-197,Saccharomyces cerevisiae,YJM1389,Industrial site,Sewage,Thailand,<2011,,Not owned by UCD or UC
+11-198,Saccharomyces cerevisiae,YJM1399,Plant tree,Wild cherry tree,"North Carolina, USA",<2011,,Not owned by UCD or UC
+11-199,Saccharomyces cerevisiae,YJM1400,Food fruit,Guava,Philippines,<2011,,Not owned by UCD or UC
+11-501,Saccharomyces cerevisiae,YJM1401,Food fruit,Papaya,Philippines,<2011,,Not owned by UCD or UC
+11-502,Saccharomyces cerevisiae,YJM1402,Food fruit,Grape vine,"North Carolina, USA",<2011,,Not owned by UCD or UC
+11-503,Saccharomyces cerevisiae,YJM1403,Food fruit,Papaya,Philippines,<2011,,Not owned by UCD or UC
+11-504,Saccharomyces cerevisiae,YJM1414,Food or beverage fermentation,Wine,France,<2011,,Not owned by UCD or UC
+11-505,Saccharomyces cerevisiae,YJM1415,Food or beverage fermentation,Wine,France,<2011,,Not owned by UCD or UC
+11-506,Saccharomyces cerevisiae,YJM1416,Soil,Soil,"North Carolina, USA",<2011,,Not owned by UCD or UC
+11-507,Saccharomyces cerevisiae,YJM1417,Food fruit,Cider,"North Carolina, USA",<2011,,Not owned by UCD or UC
+11-508,Saccharomyces cerevisiae,YJM1418,Plant tree,Oak tree,"North Carolina, USA",<2011,,Not owned by UCD or UC
+11-601,Saccharomyces cerevisiae,Marco’s Lab strain ID: PP6,Food or beverage fermentation,"Olive brine, pilot fermentation of Sicilian style olives","Davis, California, USA",2011,,Owned by UCD or UC
+11-607,Saccharomyces cerevisiae,Marco’s Lab strain ID: BGY6,Food or beverage fermentation,"Olive brine, pilot fermentation of Sicilian style olives","Davis, California, USA",2011,,Owned by UCD or UC
+11-611,Saccharomyces cerevisiae,Marco’s Lab strain ID: BGY15,Food or beverage fermentation,"Olive, pilot fermentation of Sicilian style olives","Davis, California, USA",2011,,Owned by UCD or UC
+11-614,Saccharomyces cerevisiae,Marco’s Lab strain ID: BGY22,Food or beverage fermentation,"Olive, pilot fermentation of Sicilian style olives","Davis, California, USA",2011,,Owned by UCD or UC
+11-621,Saccharomyces cerevisiae,Marco’s Lab strain ID: AJ15,Food or beverage fermentation,"Olive, pilot fermentation of Sicilian style olives","Davis, California, USA",2011,,Owned by UCD or UC
+11-622,Saccharomyces cerevisiae,Marco’s Lab strain ID: AJ16,Food or beverage fermentation,"Olive, pilot fermentation of Sicilian style olives","Davis, California, USA",2011,,Owned by UCD or UC
+11-625,Saccharomyces cerevisiae,Marco’s Lab strain ID: BGY37,Food or beverage fermentation,"Olive, pilot fermentation of Sicilian style olives","Davis, California, USA",2011,,Owned by UCD or UC
+11-628,Saccharomyces cerevisiae,Marco’s Lab strain ID: BGY50,Food or beverage fermentation,"Olive, pilot fermentation of Sicilian style olives","Davis, California, USA",2011,,Owned by UCD or UC
+11-632,Saccharomyces cerevisiae,Marco’s Lab strain ID: BGY55,Food or beverage fermentation,"Olive, pilot fermentation of Sicilian style olives","Davis, California, USA",2011,,Owned by UCD or UC
+11-636,Saccharomyces cerevisiae,Marco’s Lab strain ID: BGY63,Food or beverage fermentation,"Olive, pilot fermentation of Sicilian style olives","Davis, California, USA",2011,,Owned by UCD or UC
+11-637,Saccharomyces cerevisiae,Marco’s Lab strain ID: BGY67,Food or beverage fermentation,"Olive, pilot fermentation of Sicilian style olives","Davis, California, USA",2011,,Owned by UCD or UC
+11-629,Saccharomyces cerevisiae,Marco’s Lab strain ID: BGY52,Food or beverage fermentation,"Olive, pilot fermentation of Sicilian style olives","Davis, California, USA",2011,,Owned by UCD or UC
+11-638,Saccharomyces cerevisiae,Marco’s Lab strain ID: BGY74,Food or beverage fermentation,"Olive, pilot fermentation of Sicilian style olives","Davis, California, USA",2011,,Owned by UCD or UC
+11-510,Saccharomyces mikatae,AS 2.2407=ATCC MYA-4448=CBS 8839=DBVPG 7991=IFO 1815=IFO 1815-2A=MUCL 46199=Naumov 1815-2A=NCYC 2888,Soil,Soil,Japan,<2011,,Not owned by UCD or UC
+11-511,Saccharomyces pastorianus,CCRC 21971; DBVPG 6047; IFO 0613; IGC 4601; NCYC 392; CBS 1538; ATCC 12752; NRRL Y-27171,,Isolated from Hansen’s culture of 23 Jan 1888,Netherlands,<2011,,Not owned by UCD or UC
+11-512,Saccharomyces bayanus,BI CZAS 00323/2; CBS 395; CCRC 21970; CCY 48-79; CCY 48-80; DBVPG 6179; DSM 70547; IFO 0615; IGC 4567; NCYC 509; NRRL Y-12663,Food fruit,Isolated from juice,Netherlands,<2011,,Not owned by UCD or UC
+11-514,Saccharomyces cariocanus,AS 2.2374; ATCC 201563; CBS 7995; CBS 8841; MUCL 46197; N 50816-4B; NCYC 2890; UFRJ 50816; UFRJ 50816-4B; NRRL Y-27337,Insect,Drosophila sp.,"Rio de Janeiro, Brazil",<2011,,Not owned by UCD or UC
+11-515,Saccharomyces kudriavzevii,CBS 8840=DBVPG 7267=IFO 1802=N 1802-2D=NCYC 2889=NRRL Y-27470 = PYCC 5919,Fungus or mushroom,"Isolated from MUS, Homothallic monosporic culture of IFO 1802, Australia",Australia,<2011,,Not owned by UCD or UC
+11-720.1,Saccharomyces cerevisiae,,Food or beverage fermentation,"Olive, pilot fermentation of Sicilian style olives","Davis, California, USA",2011,,Owned by UCD or UC
+11-720.2,Saccharomyces cerevisiae,,Food or beverage fermentation,"Olive, pilot fermentation of Sicilian style olives","Davis, California, USA",2011,,Owned by UCD or UC
+11-719.1,Saccharomyces cerevisiae,,Food or beverage fermentation,"Olive, pilot fermentation of Sicilian style olives","Davis, California, USA",2011,,Owned by UCD or UC
+11-719.2,Saccharomyces cerevisiae,,Food or beverage fermentation,"Olive, pilot fermentation of Sicilian style olives","Davis, California, USA",2011,,Owned by UCD or UC
+11-719.3,Saccharomyces cerevisiae,,Food or beverage fermentation,"Olive, pilot fermentation of Sicilian style olives","Davis, California, USA",2011,,Owned by UCD or UC
+11-719.4,Saccharomyces cerevisiae,,Food or beverage fermentation,"Olive, pilot fermentation of Sicilian style olives","Davis, California, USA",2011,,Owned by UCD or UC
+11-724.1,Saccharomyces cerevisiae,,Food or beverage fermentation,"Olive, pilot fermentation of Sicilian style olives","Davis, California, USA",2011,,Owned by UCD or UC
+11-724.3,Saccharomyces cerevisiae,,Food or beverage fermentation,"Olive, pilot fermentation of Sicilian style olives","Davis, California, USA",2011,,Owned by UCD or UC
+11-724.4,Saccharomyces cerevisiae,,Food or beverage fermentation,"Olive, pilot fermentation of Sicilian style olives","Davis, California, USA",2011,,Owned by UCD or UC
+14-101,Saccharomyces cerevisiae,,Food or beverage fermentation,Isolated from olive fermentation,"Davis, Califronia, USA",2012,,Owned by UCD or UC
+14-221,Saccharomyces cerevisiae,,Food or beverage fermentation,Isolated from experimental olive fermentation,"University of California Davis, California, USA",,,Owned by UCD or UC
+14-292,Saccharomyces cerevisiae or paradoxus,,Food or beverage fermentation,Isolated from experimental olive fermentation,"University of California Davis, California, USA",2104,,Owned by UCD or UC
+13-502,Saccharomyces cerevisiae,,Food or beverage fermentation,Isolated from experimental olive fermentation,"University of California Davis, California, USA",,,Owned by UCD or UC
+13-517,Saccharomyces cerevisiae,,Food or beverage fermentation,Isolated from experimental olive fermentation,"University of California Davis, California, USA",,,Owned by UCD or UC
+15-300,Saccharomyces cerevisiae,McCusker (Duke U) YJM189,Food or beverage fermentation,Distillery,,Parent strain isolated <1955; this segregant developed in (2014?),"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-301,Saccharomyces cerevisiae,McCusker (Duke U) YJM193,Food or beverage fermentation,Distillery,,Parent strain isolated <1980; this segregant developed in (2014?),"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-302,Saccharomyces cerevisiae,McCusker (Duke U) YJM195,Food or beverage fermentation,Isolated from wine,Nigeria,Parent strain isolated <1973; this segregant developed in (2014?),"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-303,Saccharomyces cerevisiae,McCusker (Duke U) YJM244,Clinical isolate,Isolated from abscess on epididymis,Romania,Parent strain isolated <1929; this segregant developed in (2014?),"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-304,Saccharomyces cerevisiae,McCusker (Duke U) YJM248,Clinical isolate,Isolated from feces,,Parent strain isolated <1957; this segregant developed in (2014?),"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-305,Saccharomyces cerevisiae,McCusker (Duke U) YJM270,Food or beverage fermentation,Isolated from wine,Slovenia,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-306,Saccharomyces cerevisiae,McCusker (Duke U) YJM271,Food or beverage fermentation,Brewery,,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-307,Saccharomyces cerevisiae,McCusker (Duke U) YJM320,Clinical isolate,Isolated from clinical sample,"California, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-308,Saccharomyces cerevisiae,McCusker (Duke U) YJM326,Clinical isolate,Isolated from clinical sample,"California, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-309,Saccharomyces cerevisiae,McCusker (Duke U) YJM428,Clinical isolate,Isolated from clinical sample,"California, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-310,Saccharomyces cerevisiae,McCusker (Duke U) YJM450,Clinical isolate,Isolated from clinical sample,"California, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-311,Saccharomyces cerevisiae,McCusker (Duke U) YJM451,Clinical isolate,Clinical,,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-312,Saccharomyces cerevisiae,McCusker (Duke U) YJM453,Clinical isolate,Clinical,,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-313,Saccharomyces cerevisiae,McCusker (Duke U) YJM456,Clinical isolate,Isolated from clinical sample,"California, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-314,Saccharomyces cerevisiae,McCusker (Duke U) YJM470,Clinical isolate,Isolated from clinical sample,"California, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-315,Saccharomyces cerevisiae,McCusker (Duke U) YJM541,Clinical isolate,Isolated from clinical sample,"California, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-316,Saccharomyces cerevisiae,McCusker (Duke U) YJM554,Clinical isolate,Isolated from clinical sample,"California, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-317,Saccharomyces cerevisiae,McCusker (Duke U) YJM555,Clinical isolate,Isolated from clinical sample,"California, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-318,Saccharomyces cerevisiae,McCusker (Duke U) YJM627,Laboratory strain,Laboratory strain,,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-319,Saccharomyces cerevisiae,McCusker (Duke U) YJM681,Clinical isolate,Isolated from clinical sample,"California, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-320,Saccharomyces cerevisiae,McCusker (Duke U) YJM682,Clinical isolate,Isolated from clinical source,"Texas, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-321,Saccharomyces cerevisiae,McCusker (Duke U) YJM683,Clinical isolate,Isolated from clinical source,"Texas, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-322,Saccharomyces cerevisiae,McCusker (Duke U) YJM689,Clinical isolate,Isolated from clinical source,"Texas, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-323,Saccharomyces cerevisiae,McCusker (Duke U) YJM693,Clinical isolate,Isolated from clinical source,"Texas, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-324,Saccharomyces cerevisiae,McCusker (Duke U) YJM969,Clinical isolate,Isolated from clinical source,Italy,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-325,Saccharomyces cerevisiae,McCusker (Duke U) YJM972,Clinical isolate,Isolated from clinical source,Italy,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-326,Saccharomyces cerevisiae,"McCusker (Duke U) YJM975. 2nd attempt to send to Miroslava, Praha, Jan 2019.",Clinical isolate,Isolated from clinical source,Italy,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-327,Saccharomyces cerevisiae,McCusker (Duke U) YJM978,Clinical isolate,Isolated from clinical source,Italy,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-328,Saccharomyces cerevisiae,McCusker (Duke U) YJM981,Clinical isolate,Isolated from clinical source,Italy,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-329,Saccharomyces cerevisiae,McCusker (Duke U) YJM984,Clinical isolate,Isolated from clinical source,Italy,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-330,Saccharomyces cerevisiae,McCusker (Duke U) YJM987,Clinical isolate,Isolated from clinical source,Italy,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-331,Saccharomyces cerevisiae,McCusker (Duke U) YJM990,Clinical isolate,Isolated from clinical source,Italy,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-332,Saccharomyces cerevisiae,McCusker (Duke U) YJM993,Clinical isolate,Isolated from clinical source,Italy,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-333,Saccharomyces cerevisiae,McCusker (Duke U) YJM996,Clinical isolate,Isolated from clinical source,Italy,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-334,Saccharomyces cerevisiae,McCusker (Duke U) YJM1077,Laboratory strain,Laboratory strain,,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-335,Saccharomyces cerevisiae,McCusker (Duke U) YJM1078,Clinical isolate,Isolated from clinical source,Portugal,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-336,Saccharomyces cerevisiae,McCusker (Duke U) YJM1083,Clinical isolate,Isolated from clinical source,"North Carolina, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-337,Saccharomyces cerevisiae,McCusker (Duke U) YJM1129,Food or beverage fermentation,Distillery,"Ohio, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-338,Saccharomyces cerevisiae,McCusker (Duke U) YJM1133,Clinical isolate,Isolated from clinical source,"North Carolina, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-339,Saccharomyces cerevisiae,McCusker (Duke U) YJM1190,Clinical isolate,Isolated from clinical source,"Michigan, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-340,Saccharomyces cerevisiae,McCusker (Duke U) YJM1199,Clinical isolate,Isolated from clinical source,"Michigan, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-341,Saccharomyces cerevisiae,McCusker (Duke U) YJM1202,Clinical isolate,Isolated from clinical source,"Michigan, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-342,Saccharomyces cerevisiae,McCusker (Duke U) YJM1208,Clinical isolate,Isolated from clinical source,"Michigan, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-343,Saccharomyces cerevisiae,McCusker (Duke U) YJM1242,Food fruit,Isolated from fruit,"Illinois, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-344,Saccharomyces cerevisiae,McCusker (Duke U) YJM1244,Food fruit,Isolated from fruit,Indonesia,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-345,Saccharomyces cerevisiae,McCusker (Duke U) YJM1248,Food or beverage fermentation,Isolated from wine,Africa,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-346,Saccharomyces cerevisiae,McCusker (Duke U) YJM1250,Food,Isolated from sugar cane,,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-347,Saccharomyces cerevisiae,McCusker (Duke U) YJM1252,Food,Isolated from alpechin,Spain,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-348,Saccharomyces cerevisiae,McCusker (Duke U) YJM1273,Plant tree,Isolated from oak tree,"Pennsylvania, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-349,Saccharomyces cerevisiae,McCusker (Duke U) YJM1281,Plant tree,Isolated from oak tree,"Pennsylvania, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-350,Saccharomyces cerevisiae,McCusker (Duke U) YJM1290,Laboratory strain,Laboratory strain,,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-351,Saccharomyces cerevisiae,McCusker (Duke U) YJM1293,Plant,unkown,"California, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-352,Saccharomyces cerevisiae,McCusker (Duke U) YJM1304,Clinical isolate,Isolated from clinical source,"Texas, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-353,Saccharomyces cerevisiae,McCusker (Duke U) YJM1307,Clinical isolate,Isolated from clinical sample,"Washington DC, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-354,Saccharomyces cerevisiae,McCusker (Duke U) YJM1311,Clinical isolate,Isolated from clinical source,"Michigan, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-355,Saccharomyces cerevisiae,McCusker (Duke U) YJM1326,Clinical isolate,Isolated from clinical source,"Minnesota, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-356,Saccharomyces cerevisiae,McCusker (Duke U) YJM1332,Food or beverage fermentation,Isolated from wine,Italy,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-357,Saccharomyces cerevisiae,McCusker (Duke U) YJM1336,Food or beverage fermentation,Isolated from wine,Italy,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-358,Saccharomyces cerevisiae,McCusker (Duke U) YJM1338,Food fruit,Isolated from fig,"Maryland, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-359,Saccharomyces cerevisiae,McCusker (Duke U) YJM1341,Food or beverage fermentation,Isolated from wine,South Africa,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-360,Saccharomyces cerevisiae,McCusker (Duke U) YJM1342,Soil,Soil,South Africa,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-361,Saccharomyces cerevisiae,McCusker (Duke U) YJM1355,Food,Isolated from molasses,"Illinois, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-362,Saccharomyces cerevisiae,McCusker (Duke U) YJM1356,Food fruit,Isolated from cider,,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-363,Saccharomyces cerevisiae,McCusker (Duke U) YJM1381,Food or beverage fermentation,Isolated from rum fermentation,Trinidad,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-364,Saccharomyces cerevisiae,McCusker (Duke U) YJM1383,Food,Isolated from coconut,Philipines,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-365,Saccharomyces cerevisiae,McCusker (Duke U) YJM1385,Industrial strain,Sugar refinery,"Maryland, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-366,Saccharomyces cerevisiae,McCusker (Duke U) YJM1386,Food,Isolated from sugar cane,Jamaica,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-367,Saccharomyces cerevisiae,McCusker (Duke U) YJM1387,Food or beverage fermentation,Isolated from wine,Japan,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-368,Saccharomyces cerevisiae,McCusker (Duke U) YJM1388,Food,Isolated from fermented tapioca,Malaya,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-369,Saccharomyces cerevisiae,McCusker (Duke U) YJM1389,Industrial site,Isolated from sewage,Thailand,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-370,Saccharomyces cerevisiae,McCusker (Duke U) YJM1399,Plant tree exudate or flux,Isolated from wild cherry tree gum,,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-371,Saccharomyces cerevisiae,McCusker (Duke U) YJM1400,Food fruit,Isolated from guava,Philipines,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-372,Saccharomyces cerevisiae,McCusker (Duke U) YJM1401,Food fruit,Isolated from papaya,Philipines,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-373,Saccharomyces cerevisiae,McCusker (Duke U) YJM1402,Food fruit,Isolated from grape vine,,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-374,Saccharomyces cerevisiae,McCusker (Duke U) YJM1415,Food or beverage fermentation,Isolated from wine,France,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-375,Saccharomyces cerevisiae,McCusker (Duke U) YJM1417,,,"Hawaii, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-376,Saccharomyces cerevisiae,McCusker (Duke U) YJM1418,Plant tree,Isolated from oak tree,Japan,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-377,Saccharomyces cerevisiae,McCusker (Duke U) YJM1419,Food,Isolated from bagasse,,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-378,Saccharomyces cerevisiae,McCusker (Duke U) YJM1433,Food or beverage fermentation,Isolated from wine,France,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-379,Saccharomyces cerevisiae,McCusker (Duke U) YJM1434,Plant tree,Isolated from oak tree,"Pennsylvania, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-380,Saccharomyces cerevisiae,McCusker (Duke U) YJM1439,Food or beverage fermentation,Isolated from beer,West Africa,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-381,Saccharomyces cerevisiae,McCusker (Duke U) YJM1443,Food fruit,Isolated from fruit,Bahamas,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-382,Saccharomyces cerevisiae,McCusker (Duke U) YJM1444,Plant cactus,Isolated from plant,"Hawaii, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-383,Saccharomyces cerevisiae,McCusker (Duke U) YJM1447,Plant,Isolated from plant,Malaysia,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-384,Saccharomyces cerevisiae,McCusker (Duke U) YJM145,Clinical isolate,Isolated from clinical source,"Kansas, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-385,Saccharomyces cerevisiae,McCusker (Duke U) YJM1450,Clinical isolate,Isolated from clinical source,"Newcastle, UK",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-386,Saccharomyces cerevisiae,McCusker (Duke U) YJM1460,Food or beverage fermentation,Isolated from wine,Africa,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-387,Saccharomyces cerevisiae,McCusker (Duke U) YJM1463,Industrial strain,Industrial strain,Ethiopia,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-388,Saccharomyces cerevisiae,McCusker (Duke U) YJM1477,Food or beverage fermentation,Isolated from beer,"Missouri, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-389,Saccharomyces cerevisiae,McCusker (Duke U) YJM1478,Food or beverage fermentation,Isolated from kefir,,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-390,Saccharomyces cerevisiae,McCusker (Duke U) YJM1479,Food,isolated from coconut tuba,Philipines,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-391,Saccharomyces cerevisiae,McCusker (Duke U) YJM1526,Clinical isolate,Isolated from throat,,Parent isolated <1974,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-392,Saccharomyces cerevisiae,McCusker (Duke U) YJM1527,Food fruit,Isolated from fruit,"Winters, California, USA",Parent isolated 2005,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-393,Saccharomyces cerevisiae,McCusker (Duke U) YJM1529,Food or beverage fermentation,Isolated from wine,,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-394,Saccharomyces cerevisiae,McCusker (Duke U) YJM1549,Food or beverage fermentation,Isolated from fermenting fruit juice,The Netherlands,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-395,Saccharomyces cerevisiae,McCusker (Duke U) YJM1552,Food fruit,Isolated from rotten fig,"California, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-396,Saccharomyces cerevisiae,McCusker (Duke U) YJM1573,Food or beverage fermentation,Isolated from fermented food,India,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-397,Saccharomyces cerevisiae,McCusker (Duke U) YJM1574,Food or beverage fermentation,Isolated from wine,Europe,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-398,Saccharomyces cerevisiae,McCusker (Duke U) YJM1592,Industrial site,Isolated from sewage,Thailand,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-399,Saccharomyces cerevisiae,McCusker (Duke U) YJM1628,Clinical isolate,Isolated from clinical sample,"California, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-400,Saccharomyces cerevisiae,McCusker (Duke U) YJM189,Food or beverage fermentation,Distillery,,Parent strain isolated <1955; this segregant developed in (2014?),"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-401,Saccharomyces cerevisiae,McCusker (Duke U) YJM193,Food or beverage fermentation,Distillery,,Parent strain isolated <1980; this segregant developed in (2014?),"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-402,Saccharomyces cerevisiae,McCusker (Duke U) YJM195,Food or beverage fermentation,Isolated from wine,Nigeria,Parent strain isolated <1973; this segregant developed in (2014?),"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-403,Saccharomyces cerevisiae,McCusker (Duke U) YJM244,Clinical isolate,Isolated from abscess on epididymis,Romania,Parent strain isolated <1929; this segregant developed in (2014?),"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-404,Saccharomyces cerevisiae,McCusker (Duke U) YJM248,Clinical isolate,Isolated from feces,,Parent strain isolated <1957; this segregant developed in (2014?),"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-405,Saccharomyces cerevisiae,McCusker (Duke U) YJM270,Food or beverage fermentation,Isolated from wine,Slovenia,etc.,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-406,Saccharomyces cerevisiae,McCusker (Duke U) YJM271,Food or beverage fermentation,Brewery,,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-407,Saccharomyces cerevisiae,McCusker (Duke U) YJM320,Clinical isolate,Isolated from clinical sample,"California, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-408,Saccharomyces cerevisiae,McCusker (Duke U) YJM326,Clinical isolate,Isolated from clinical sample,"California, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-409,Saccharomyces cerevisiae,McCusker (Duke U) YJM428,Clinical isolate,Isolated from clinical sample,"California, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-410,Saccharomyces cerevisiae,McCusker (Duke U) YJM450,Clinical isolate,Isolated from clinical sample,"California, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-411,Saccharomyces cerevisiae,McCusker (Duke U) YJM451,Clinical isolate,Clinical,,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-412,Saccharomyces cerevisiae,McCusker (Duke U) YJM453,Clinical isolate,Clinical,,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-413,Saccharomyces cerevisiae,McCusker (Duke U) YJM456,Clinical isolate,Isolated from clinical sample,"California, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-414,Saccharomyces cerevisiae,McCusker (Duke U) YJM470,Clinical isolate,Isolated from clinical sample,"California, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-415,Saccharomyces cerevisiae,McCusker (Duke U) YJM541,Clinical isolate,Isolated from clinical sample,"California, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-416,Saccharomyces cerevisiae,McCusker (Duke U) YJM554,Clinical isolate,Isolated from clinical sample,"California, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-417,Saccharomyces cerevisiae,McCusker (Duke U) YJM555,Clinical isolate,Isolated from clinical sample,"California, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-418,Saccharomyces cerevisiae,McCusker (Duke U) YJM627,Laboratory strain,Laboratory strain,,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-419,Saccharomyces cerevisiae,McCusker (Duke U) YJM681,Clinical isolate,Isolated from clinical sample,"California, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-420,Saccharomyces cerevisiae,McCusker (Duke U) YJM682,Clinical isolate,Isolated from clinical source,"Texas, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-421,Saccharomyces cerevisiae,McCusker (Duke U) YJM683,Clinical isolate,Isolated from clinical source,"Texas, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-422,Saccharomyces cerevisiae,McCusker (Duke U) YJM689,Clinical isolate,Isolated from clinical source,"Texas, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-423,Saccharomyces cerevisiae,McCusker (Duke U) YJM693,Clinical isolate,Isolated from clinical source,"Texas, USA",<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-424,Saccharomyces cerevisiae,McCusker (Duke U) YJM969,Clinical isolate,Isolated from clinical source,Italy,<2015,"Strope, P. K.; Skelly, D. A.; Kozmin, S. G.; Mahadevan, G.; Stone, E. A.; Magwene, P. M.; Dietrich, F. S.; McCusker, J. H., The 100-genomes strains, an S. cerevisiae resource that illuminates its natural phenotypic and genotypic variation and emergence as an opportunistic pathogen. Genome research 2015, 25 (5), 762-774.",Not owned by UCD or UC
+15-425,Saccharomyces cerevisiae,McCusker (Duke U) YJM1519,,,USA,<2015,,Not owned by UCD or UC
+15-426,Saccharomyces cerevisiae,McCusker (Duke U) YJM1523,,,USA,<2015,,Not owned by UCD or UC
+15-427,Saccharomyces cerevisiae,McCusker (Duke U) YJM1524,,,,<2015,,Not owned by UCD or UC
+15-428,Saccharomyces cerevisiae,McCusker (Duke U) YJM1578,Laboratory strain,Lab strain,"Lab strain, USA",<2015,,Not owned by UCD or UC
+15-429,Saccharomyces cerevisiae,McCusker (Duke U) YJM312,Laboratory strain,Lab strain,"Lab strain, USA",<2015,,Not owned by UCD or UC
+15-430,Saccharomyces cerevisiae,McCusker (Duke U) YJM522,Laboratory strain,Lab strain,"Lab strain, USA",<2015,,Not owned by UCD or UC
+15-431,Saccharomyces cerevisiae,McCusker (Duke U) YJM523,,,USA,<2015,,Not owned by UCD or UC
+15-432,Saccharomyces cerevisiae,McCusker (Duke U) YJM653,Laboratory strain,Lab strain,"Lab strain, USA",<2015,,Not owned by UCD or UC
+15-433,Saccharomyces cerevisiae,McCusker (Duke U) YJM668,Laboratory strain,Lab strain,"Lab strain, USA",<2015,,Not owned by UCD or UC
+15-434,Saccharomyces cerevisiae,McCusker (Duke U) YJM675,Laboratory strain,Lab strain,"Lab strain, USA",<2015,,Not owned by UCD or UC
+15-435,Saccharomyces cerevisiae,McCusker (Duke U) YJM699,Laboratory strain,Lab strain,"Lab strain, USA",<2015,,Not owned by UCD or UC
+15-436,Saccharomyces cerevisiae,McCusker (Duke U) YJM789,Laboratory strain,Lab strain,"Lab strain, USA",<2015,,Not owned by UCD or UC
+15-438,Saccharomyces cerevisiae,McCusker (Duke U) YJM1119,Laboratory strain,Lab strain,"Lab strain, USA",<2015,,Not owned by UCD or UC
+15-439,Saccharomyces cerevisiae,McCusker (Duke U) YJM1195,Laboratory strain,Lab strain,"Lab strain, USA",<2015,,Not owned by UCD or UC
+15-440,Saccharomyces cerevisiae,McCusker (Duke U) YJM1287,Laboratory strain,Lab strain,"Lab strain, USA",<2015,,Not owned by UCD or UC
+15-442,Saccharomyces cerevisiae,McCusker (Duke U) YJM1617,Laboratory strain,Lab strain,"Lab strain, USA",<2015,,Not owned by UCD or UC
+15-441,Saccharomyces cerevisiae,McCusker (Duke U) YJM1615,Laboratory strain,Lab strain,"Lab strain, USA",<2015,,Not owned by UCD or UC
+15-443,Saccharomyces cerevisiae,McCusker (Duke U) YJM1618,Laboratory strain,Lab strain,"Lab strain, USA",<2015,,Not owned by UCD or UC
+15-444,Saccharomyces cerevisiae,McCusker (Duke U) YJM1847,Laboratory strain,Lab strain,"Lab strain, USA",<2015,,Not owned by UCD or UC
+15-445,Saccharomyces cerevisiae,McCusker (Duke U) YJM1869,Laboratory strain,Lab strain,"Lab strain, USA",<2015,,Not owned by UCD or UC
+15-446,Saccharomyces cerevisiae,McCusker (Duke U) S1,Laboratory strain,Lab strain,"Lab strain, USA",<2015,,Not owned by UCD or UC
+15-447,Saccharomyces cerevisiae,McCusker (Duke U) YJM1846,Laboratory strain,Lab strain,"Lab strain, USA",<2015,,Not owned by UCD or UC
+15-448,Saccharomyces cerevisiae,McCusker (Duke U) YJM1869,,,,<2015,,Not owned by UCD or UC
+15-449,Saccharomyces cerevisiae,McCusker (Duke U) yJH005,Laboratory strain,,Lab strain,<2015,,Not owned by UCD or UC
+15-450,Saccharomyces cerevisiae,McCusker (Duke U) yJH006,Laboratory strain,,Lab strain,<2015,,Not owned by UCD or UC
+16-3466,Saccharomyces sp.,,Plant tree exudate or flux,Myoporum flux,"USA, Hawaii, Waimea Area- Pulau solon cabins",1978/8/12,,Owned by UCD or UC
+16-3419,Saccharomyces paradoxus or cariocanus,,Plant tree exudate or flux,Myoporum flux with Drosophila larvae,"USA, Hawaii, Pululahua",1978-08-11,,Owned by UCD or UC
+16-6312.1,Saccharomyces uvarum or eubayanus,,,Unknown (not in spreadsheet),,2001,,Owned by UCD or UC
+21-1045,Saccharomyces cf. cerevisiae,UWOPS 1979- 65,Plant tree with fungus infection,Prunus virginiana black knot,"Canada, Ontario, municipality of Lambton Shores, Pinery Provincial Park, Wilderness Road",1979,,Owned by UCD or UC
+21-1091,Saccharomyces paradoxus,UWOPS 1979- 109,Plant tree with fungus infection,Prunus virginiana black knot,"Canada, Ontario, municipality of Lambton Shores, Pinery Provincial Park, Wilderness Road",1979,,Owned by UCD or UC
+21-1117,Saccharomyces cerevisiae,Tai-2,Food or beverage fermentation,"Sour mash, Taiwanese alcohol",Taiwan,1979,,Not owned by UCD or UC
+21-1773,Saccharomyces cerevisiae,UWOPS 1983- 883.2,"Insect, plant cactus",Drosophila latifaciaformis in Opuntia stricta,"USA, Caribbean Sea, Navassa Island",1983,,Owned by UCD or UC
+21-1802,Saccharomyces cerevisiae,UWOPS 1983- 956.1,"Insect, plant cactus",Drosophila straubae in Stenocereus hystrix,Jamaica,1983,,Owned by UCD or UC
+21-2638,Saccharomyces cerevisiae,UWOPS 1988- 2,,,,1988,,Owned by UCD or UC
+21-2677,Saccharomyces cerevisiae,UWOPS 1989- 9,Food or beverage fermentation,Tequila fermentation,"Mexico, Ruau",1989,,Owned by UCD or UC
+21-2831,Saccharomyces cerevisiae,UWOPS 1991- 5,Food or beverage fermentation,Kombucha,"Canada, Ontario, Guelph, Pest Diagnosis Clinic",1991,,Owned by UCD or UC
+21-2832,Saccharomyces cerevisiae,UWOPS 1991- 6,Food or beverage fermentation,Kombucha,"Canada, Ontario, Guelph, Pest Diagnosis Clinic",1991,,Owned by UCD or UC
+21-2835,Saccharomyces cerevisiae,UWOPS 1991- 9,Food or beverage fermentation,Kombucha,"Canada, Ontario, Guelph, Pest Diagnosis Clinic",1991,,Owned by UCD or UC
+21-3211,Saccharomyces paradoxus,UWOPS 1991- 923.1,Plant tree exudate or flux,Myoporum flux (white),"USA, Hawaii, island of Hawaii, Mauna Kea State Recreation Area - a.k.a. Gilbert Kahele Recreation Park",1991,,Owned by UCD or UC
+21-3637,Saccharomyces cerevisiae,UWOPS 1994- 424.2,Food or beverage fermentation,Pulque fermentation,"Mexico, state of Jalisco, pulque production facility",1994,,Owned by UCD or UC
+21-4617,Saccharomyces paradoxus,UWOPS 2003- 346t1,Plant tree exudate or flux,Quercus rubra flux,"Canada, Ontario, Long Point",2003,,Owned by UCD or UC
+21-4665,Saccharomyces cerevisiae or uvarum,Nottingham 275,Plant flower nectar,Bertam palm nectar,Malaysia,2003,,
+21-4686,Saccharomyces cerevisiae or uvarum,Nottingham 277,Plant flower nectar,Bertam palm nectar,Malaysia,2003,,
+21-6849,Saccharomyces cerevisiae,UWOPS OB03A,Food or beverage fermentation,Ogi-baba (Nigerian traditional fermented food),Nigeria,,,
+23-2319,Saccharomyces cerevisiae,,,,,<1942,,Not owned by UCD or UC

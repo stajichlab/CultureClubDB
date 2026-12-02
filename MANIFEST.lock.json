@@ -1,0 +1,18 @@
+{
+ "arsef": {
+  "rows": 13313,
+  "sha256": "bddd4fe34a014a97f1944241b8866435d9e511448b69de242499b7c82d08bec9"
+ },
+ "czeum": {
+  "rows": 1399,
+  "sha256": "de09b34e6de6b8488612253a6ca962230ebe3b3c29ac310b376920209fd6f687"
+ },
+ "fgsc": {
+  "rows": 20949,
+  "sha256": "3a3f76fc16bf1185d0540ecd0a96107c477047ed8d4a07168b8a936f52bc5644"
+ },
+ "phaff": {
+  "rows": 760,
+  "sha256": "d5184b0b2f423b428e134b2b853cfcc37331bb8e0ef5435e81080dbd8eefca86"
+ }
+}
