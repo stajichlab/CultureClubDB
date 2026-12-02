@@ -1,6 +1,6 @@
-# Source registry. `public: false` sources are built into a separate bundle
-# (internal/ on the HPCC, outside git) and are never written to site/data/public.
-# The toggle is a BUILD-time decision: nothing "hidden" is ever shipped to the browser.
+# Source registry. All sources merge into one dataset. Records found only in a `public: false` source get
+# group "internal" and the page shows or hides them with a toggle (`display_default`).
+# The toggle is display only; build with --exclude-nonpublic to leave them out of a deployed bundle (docs/display_flag.md).
 sources:
   nrrl_fungi:      {label: "NRRL Fungi catalog",       kind: xlsx, public: true}
   nrrl_prokaryote: {label: "NRRL Prokaryote catalog",  kind: xlsx, public: true}
@@ -10,3 +10,4 @@ sources:
     kind: csv
     file: isolatesDB_nrrl_8-12-14.csv   # lives on the HPCC under ~/projects/NRRL/internal/, never committed
     public: false
+    display_default: false

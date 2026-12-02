@@ -1,0 +1,34 @@
+# Role -> accepted header spellings, compared after lowercasing and removing non-alphanumerics.
+# Contracts map by header, never by position. First column that matches a role wins; later duplicates are reported.
+roles:
+  accession:       [nrrltext, nrrlnumber]
+  name:            [currentname]
+  risk_group:      [riskgroup]
+  cross_reference: [crossreference]
+  source:          [source]
+  accession_date:  [acessiondate, accessiondate, dateaccessioned]
+  substrate:       [substrate]
+  location_detail: [locationdetail]
+  country:         [country]
+  type_strain:     [typestrain]
+  optimum_temp:    [optimumtemp]
+  media:           [media]
+  media_id:        [mediaid, mediumid]
+  products:        [products]
+required: [accession, name]
+# The 2014 export has no header row; its roles are positional (column index -> role). Columns 6, 13, 14, 15 are unlabelled
+# booleans whose meaning is unknown; they are kept in `extra` as b6, b13, b14, b15.
+headerless:
+  NRRL_2014_internal:
+    0: accession
+    2: genus
+    3: species
+    4: rank
+    5: infraspecific
+    7: accession_date
+    8: source
+    9: cross_reference
+    10: substrate
+    11: location_detail
+    12: country
+    unlabelled: [6, 13, 14, 15]

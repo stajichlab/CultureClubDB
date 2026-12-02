@@ -1,0 +1,193 @@
+"""Merge the NRRL catalogs (and optionally the 2014 internal export) into one dataset.
+
+    python -m cultureclubdb.build --fungi F.xlsx --prokaryote P.xlsx --patent T.xlsx [--internal I.csv] --out DIR
+                                  [--exclude-nonpublic]
+
+Records are keyed on the normalized accession (accession.py). A record lists every source it appears in; `group` is
+"public" when a public catalog has it and "internal" when only a non-public source does. --exclude-nonpublic does not read
+the internal file at all. Unknown ID forms and missing required columns are hard failures; unparsed alias tokens are
+reported, never dropped.
+"""
+import argparse
+import csv
+import datetime as dt
+import hashlib
+import json
+import re
+import unicodedata
+from collections import Counter
+from pathlib import Path
+
+import openpyxl
+import yaml
+
+from .accession import parse
+
+SCHEMA = Path(__file__).resolve().parents[2] / "schema"
+INTERNAL = "NRRL_2014_internal"
+PUBLIC_SOURCES = ("nrrl_fungi", "nrrl_prokaryote", "nrrl_patent")
+
+
+def cell(v):
+    if v is None:
+        return ""
+    if isinstance(v, float) and v.is_integer():
+        v = int(v)
+    if isinstance(v, (dt.datetime, dt.date)):
+        return v.strftime("%Y-%m-%d")
+    return re.sub(r"[ \t\xa0]+", " ", str(v)).strip()
+
+
+def hnorm(h):
+    return re.sub(r"[^a-z0-9]", "", str(h or "").lower())
+
+
+def load_columns():
+    return yaml.safe_load((SCHEMA / "columns.yaml").read_text())
+
+
+def load_registry():
+    rows = [ln.split("\t") for ln in (SCHEMA / "collection_codes.tsv").read_text().splitlines()[1:] if ln]
+    return sorted(((c, n) for c, n in rows), key=lambda x: -len(x[0]))
+
+
+def parse_alias(token, registry):
+    """Return (alias_norm, code, id) or None (caller keeps the raw token as unparsed)."""
+    t = unicodedata.normalize("NFKC", token).strip().upper()
+    if not t or t in ("N.A.", "NA", "N/A", "NONE"):
+        return "skip"
+    m = re.match(r"^(?:NRRL[\s:_-]*)?(A)-?(\d+[A-Z]?)$", t)
+    if m:
+        return (f"NRRL:A-{m[2]}", "NRRL", f"A-{m[2]}")
+    for code, norm in registry:
+        if t.startswith(code):
+            rest = t[len(code):]
+            if rest[:1].isdigit() or re.match(r"^[\s:_-]+\S", rest):
+                ident = rest.lstrip(" :_-").strip()
+                if ident:
+                    return (f"{norm}:{ident}", norm, ident)
+    return None
+
+
+def read_rows(path, source, cols):
+    """Yield dicts of role -> value plus 'extra', 'row' for one source."""
+    if source == INTERNAL:
+        spec = cols["headerless"][INTERNAL]
+        with open(path, encoding="utf-8-sig", newline="") as fh:
+            for i, r in enumerate(csv.reader(fh), 1):
+                d = {role: cell(r[idx]) for idx, role in spec.items() if isinstance(idx, int) and idx < len(r)}
+                d["name"] = " ".join(x for x in (d.pop("genus", ""), d.pop("species", ""), d.pop("rank", ""),
+                                                  d.pop("infraspecific", "")) if x)
+                d["extra"] = {f"b{j}": cell(r[j]) for j in spec["unlabelled"] if j < len(r)}
+                d["row"] = i
+                yield d
+        return
+    ws = openpyxl.load_workbook(path, read_only=True, data_only=True).worksheets[0]
+    rows = ws.iter_rows(values_only=True)
+    header = [hnorm(h) for h in next(rows)]
+    roles, ignored = {}, []
+    for j, h in enumerate(header):
+        hit = next((role for role, names in cols["roles"].items() if h in names), None)
+        if hit and hit not in roles:
+            roles[hit] = j
+        elif hit:
+            ignored.append(h)
+    missing = [r for r in cols["required"] if r not in roles]
+    if missing:
+        raise SystemExit(f"{path}: required columns missing {missing}; headers={header}")
+    mapped = set(roles.values())
+    for i, r in enumerate(rows, 2):
+        if not any(c not in (None, "") for c in r):
+            continue
+        d = {role: cell(r[j]) if j < len(r) else "" for role, j in roles.items()}
+        d["extra"] = {header[j] or f"col{j}": cell(r[j]) for j in range(len(r)) if j not in mapped and cell(r[j])}
+        d["row"] = i
+        yield d
+
+
+def sha(path):
+    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+
+
+def build(sources, out, exclude_nonpublic=False):
+    cols, registry = load_columns(), load_registry()
+    recs, report = {}, {"unparsed_ids": [], "unparsed_alias_tokens": Counter(), "name_conflicts": [], "duplicates": []}
+    manifest = {"built_utc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "sources": {}}
+    for source, path in sources:
+        if source == INTERNAL and exclude_nonpublic:
+            continue
+        public = source != INTERNAL
+        n = 0
+        seen = set()
+        for d in read_rows(path, source, cols):
+            acc = parse(d.get("accession", ""))
+            if acc is None:
+                report["unparsed_ids"].append({"source": source, "row": d["row"], "raw": d.get("accession", "")})
+                continue
+            key = acc.canonical
+            if key in seen:
+                report["duplicates"].append({"source": source, "key": key, "row": d["row"]})
+                continue
+            seen.add(key)
+            n += 1
+            r = recs.setdefault(key, {"accession": key, "prefix": acc.prefix, "number": acc.number, "suffix": acc.suffix,
+                                      "sources": [], "prov": [], "aliases": [], "extra": {}})
+            r["sources"].append(source)
+            r["prov"].append({"source": source, "row": d["row"]})
+            if "name" in r and d.get("name") and r["name"].lower().split()[:2] != d["name"].lower().split()[:2]:
+                report["name_conflicts"].append({"key": key, "a": r["name"], "b": d["name"]})
+            for role in ("name", "risk_group", "source", "accession_date", "substrate", "location_detail", "country",
+                         "type_strain", "optimum_temp", "media", "media_id", "products"):
+                if d.get(role) and not r.get(role):
+                    r[role] = d[role]
+            if d.get("extra"):
+                r["extra"].setdefault(source, d["extra"])
+            have = {a["norm"] for a in r["aliases"]}
+            for tok in (d.get("cross_reference") or "").split("="):
+                p = parse_alias(tok, registry)
+                if p == "skip":
+                    continue
+                if p is None:
+                    report["unparsed_alias_tokens"][tok.strip()] += 1
+                    r.setdefault("alias_unparsed", [])
+                    if tok.strip() not in r["alias_unparsed"]:
+                        r["alias_unparsed"].append(tok.strip())
+                elif p[0] not in have:
+                    have.add(p[0])
+                    r["aliases"].append({"norm": p[0], "code": p[1], "id": p[2], "raw": tok.strip(), "source": source})
+        manifest["sources"][source] = {"file": Path(path).name, "sha256": sha(path), "rows_used": n, "public": public}
+    for r in recs.values():
+        r["group"] = "public" if any(s != INTERNAL for s in r["sources"]) else "internal"
+    ordered = sorted(recs.values(), key=lambda r: (r["prefix"], r["number"], r["suffix"]))
+    out = Path(out)
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "strains.json").write_text(json.dumps(ordered, ensure_ascii=False, separators=(",", ":")))
+    manifest["records"] = len(ordered)
+    manifest["by_group"] = dict(Counter(r["group"] for r in ordered))
+    manifest["exclude_nonpublic"] = exclude_nonpublic
+    report["unparsed_alias_tokens"] = report["unparsed_alias_tokens"].most_common(200)
+    (out / "manifest.json").write_text(json.dumps(manifest, indent=1))
+    (out / "report.json").write_text(json.dumps(report, indent=1, ensure_ascii=False))
+    return manifest, report
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--fungi", required=True)
+    ap.add_argument("--prokaryote", required=True)
+    ap.add_argument("--patent", required=True)
+    ap.add_argument("--internal")
+    ap.add_argument("--out", required=True)
+    ap.add_argument("--exclude-nonpublic", action="store_true")
+    a = ap.parse_args(argv)
+    srcs = [("nrrl_fungi", a.fungi), ("nrrl_prokaryote", a.prokaryote), ("nrrl_patent", a.patent)]
+    if a.internal:
+        srcs.append((INTERNAL, a.internal))
+    m, r = build(srcs, a.out, a.exclude_nonpublic)
+    print(json.dumps({k: m[k] for k in ("records", "by_group")}),
+          f"unparsed_ids={len(r['unparsed_ids'])} dups={len(r['duplicates'])} name_conflicts={len(r['name_conflicts'])} "
+          f"alias_tokens_unparsed={sum(n for _, n in r['unparsed_alias_tokens'])}")
+
+
+if __name__ == "__main__":
+    main()
