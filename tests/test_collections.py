@@ -143,8 +143,8 @@ def test_czeum_mhtml_without_cards_fails(tmp_path):
     assert cz.main(["--mhtml", str(tmp_path / "x.mhtml"), "--out", str(tmp_path / "o.csv")]) == 2
 
 
-def test_cbs_download(tmp_path):
-    from cultureclubdb.scrape import cbs_download as cbs
+def test_cbs_process_downloads(tmp_path):
+    from cultureclubdb.scrape import cbs_process_downloads as cbs
     head = ["ID", "CBS number", "Date of accession", "Other collections", "Status of the strain", "Type of organism", "Taxon name", "new.Taxon name"]
     rows = [["106638", "CBS 155606", "2026/07/09", "BRIP 76303 a", "ex type of Neocosmospora easleyae", "Filamentous fungi", "Neocosmospora easleyae", ""],
             ["106933", "CBS 155811", "2026/08/14", "FMR 21119", "ex-type of Acidiella metalloradicicola", "Filamentous fungi", "-", "Acidiella metalloradicicola"],

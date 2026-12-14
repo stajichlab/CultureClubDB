@@ -6,5 +6,6 @@ link: https://phaffcollection.ucdavis.edu/search-online-ordering
 csv: phaff_online.csv
 id_col: strain_id
 name_col: name
-extra: {genus: Genus, species: Species, cbs_number: CBS number, atcc_number: ATCC number, nrrl_number: NRRL number}
-source: result tables of the Phaff online-ordering search, saved by hand as MHTML (one Rhodotorula search, then genus searches and pages) and read by `python -m cultureclubdb.scrape phaff_mhtml --exclude-genus Saccharomyces`. Saccharomyces is left out because the spreadsheet collection has it. Only the table columns are kept; the per-strain detail sections were not saved.
+group_col: source_habitat_category
+extra: {genus: Genus, species: Species, cbs_number: CBS number, atcc_number: ATCC number, nrrl_number: NRRL number, other_collection_numbers: Other collection numbers, synonym: Synonym, species_name_change: Species name change, geographic_origin: Geographic origin, source_country: Source country, source_habitat_category: Habitat category, source_habitat: Habitat, source_name: History of deposit, date_of_isolation: Date of isolation}
+source: Phaff online ordering catalogue via public API (https://web.bftv.ucdavis.edu/phaff/get-records.php); fetched by `python -m cultureclubdb.scrape phaff_fetch --cache raw/phaff --out collections/phaff_online/phaff_online.csv`. Saccharomyces is excluded because the spreadsheet collection has it.
