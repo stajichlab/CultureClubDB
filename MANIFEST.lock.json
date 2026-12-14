@@ -11,6 +11,10 @@
   "rows": 1399,
   "sha256": "de09b34e6de6b8488612253a6ca962230ebe3b3c29ac310b376920209fd6f687"
  },
+ "dsmz": {
+  "rows": 2915,
+  "sha256": "e6df9a811d88a2117baa6017d1c9f800a8e77d396764f762b7ff8a88cd997998"
+ },
  "fgsc": {
   "rows": 20949,
   "sha256": "3a3f76fc16bf1185d0540ecd0a96107c477047ed8d4a07168b8a936f52bc5644"
@@ -18,6 +22,10 @@
  "ginco": {
   "rows": 16,
   "sha256": "57992ba0073a3748ddec675d721734885e84ae993ceaf1536dec30ef138c83bf"
+ },
+ "ncyc": {
+  "rows": 4065,
+  "sha256": "7a2ac609aa19e0fcbc707edf21f09041e03e00212a43c92a865b41a3e9c33ba1"
  },
  "phaff": {
   "rows": 760,

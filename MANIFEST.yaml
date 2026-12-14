@@ -241,3 +241,37 @@ sources:
     cadence: with each UNITE release
     refresh: not started; check each release's license and DOI first
     terms: to be checked before any hosting
+
+  - id: dsmz
+    label: "DSMZ, Leibniz Institute DSMZ, fungi and yeasts catalogue (2915 strains, 2934 products)"
+    status: in-use
+    public: true
+    method: scrape
+    owner: Leibniz Institute DSMZ, Braunschweig
+    landing: https://www.dsmz.de/collection/catalogue/microorganisms/catalogue/fungi
+    data_file: collections/dsmz/dsmz.csv
+    files:
+      - {name: "DSMZ fungi and yeasts catalogue (search endpoint, 294 pages of 10)", url: "https://www.dsmz.de/collection/catalogue/microorganisms/catalogue/fungi", retrieved: "2026-12-14", note: "robots.txt allows the catalogue path; one request per page, cached"}
+    command: sbatch jobs/scrape_collection.sh dsmz
+    cadence: on demand
+    refresh: sbatch jobs/scrape_collection.sh dsmz (add --refresh to ignore the cache), then python tools/manifest.py update
+    terms: "no publication terms found on the catalogue pages (checked 2026-12-14). Owner decided to publish; can be removed later."
+    contact: DSMZ catalogue (https://www.dsmz.de/)
+    notes: "one row per DSM number. Where the catalogue lists a second taxonomic name for the same DSM number, it is in synonym_names (16 cases). The scraper refuses to write unless the product count matches the site total."
+
+  - id: ncyc
+    label: "National Collection of Yeast Cultures (NCYC), Norwich, UK (4065 strains)"
+    status: in-use
+    public: true
+    method: scrape
+    owner: National Collection of Yeast Cultures, Norwich
+    landing: https://www.ncyc.co.uk/strains
+    data_file: collections/ncyc/ncyc.csv
+    files:
+      - {name: "NCYC strain catalogue (ASP.NET pager, 50 per page, 82 pages)", url: "https://www.ncyc.co.uk/strains", retrieved: "2026-12-14", note: "robots.txt allows /strains; one GET then one postback per page, cached"}
+    command: sbatch jobs/scrape_collection.sh ncyc
+    cadence: on demand
+    refresh: sbatch jobs/scrape_collection.sh ncyc (add --refresh to ignore the cache), then python tools/manifest.py update
+    terms: "no publication terms found on the strain pages (checked 2026-12-14). Owner decided to publish; can be removed later."
+    contact: NCYC (https://www.ncyc.co.uk/)
+    notes: "the total is taken from the pager text and checked against the rows collected."
