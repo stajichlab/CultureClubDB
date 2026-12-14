@@ -164,7 +164,7 @@ sources:
     refresh: in the browser, search Type of organism = Filamentous fungi and set 100 per page. For each page, do select page, download, unselect page, next page, saving each file as CBS_report<N>.xlsx. Then run the command on all files; the parser dedupes on CBS number.
     terms: not stated. robots.txt sets Crawl-Delay 10. The search runs in a third-party single-page app (webservices.bio-aware.com), so it is not scraped; the files are downloaded by hand.
     contact: Westerdijk Institute collection staff (a full export of the filamentous-fungi list would replace the page files)
-    notes: partial. 4400 distinct strains from 45 exports; about 46,535 remain. Rows without a taxon name are left blank in the export. Taxon names come from the merged "Taxon name new.Taxon name" column.
+    notes: partial. 4400 distinct strains from 45 exports; about 46,535 remain. Rows without a taxon name are left blank. Every export column is kept (locality, collector, remarks, safety level, ABS restriction and more). in the export. Taxon names come from the merged "Taxon name new.Taxon name" column.
   - id: phaff
     label: Phaff Yeast Culture Collection (UC Davis), Saccharomyces strains in UCDFST
     status: in-use
