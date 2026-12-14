@@ -3,9 +3,17 @@
   "rows": 13313,
   "sha256": "bddd4fe34a014a97f1944241b8866435d9e511448b69de242499b7c82d08bec9"
  },
+ "cbs": {
+  "rows": 4400,
+  "sha256": "6b08983d05b56a62feff3f3138e261efdf38b50c025780c8120727516521d165"
+ },
  "czeum": {
   "rows": 1399,
   "sha256": "de09b34e6de6b8488612253a6ca962230ebe3b3c29ac310b376920209fd6f687"
+ },
+ "dsmz": {
+  "rows": 2915,
+  "sha256": "e6df9a811d88a2117baa6017d1c9f800a8e77d396764f762b7ff8a88cd997998"
  },
  "fgsc": {
   "rows": 20949,
@@ -15,8 +23,16 @@
   "rows": 16,
   "sha256": "57992ba0073a3748ddec675d721734885e84ae993ceaf1536dec30ef138c83bf"
  },
+ "ncyc": {
+  "rows": 4065,
+  "sha256": "7a2ac609aa19e0fcbc707edf21f09041e03e00212a43c92a865b41a3e9c33ba1"
+ },
  "phaff": {
   "rows": 760,
   "sha256": "d5184b0b2f423b428e134b2b853cfcc37331bb8e0ef5435e81080dbd8eefca86"
+ },
+ "phaff_online": {
+  "rows": 516,
+  "sha256": "7bf20b6675c155783036a814dd77c193dfd96b71c400d9b86e07dfcb30377ac1"
  }
 }

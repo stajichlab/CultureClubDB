@@ -1,7 +1,7 @@
 """CBS (Westerdijk Fungal Biodiversity Institute, https://wi.knaw.nl/fungal_table) from a table downloaded by hand -> collections/cbs/cbs.csv.
 
 The CBS search page is a single-page app on a third-party service, so it is not scraped. Run the search in a browser
-(Type of organism = Filamentous fungi), use its download, and point this at the file (.tsv, .csv or .xlsx). We keep only the
+(Type of organism = Filamentous fungi), use its download, and point this at the file(s) (.tsv, .csv or .xlsx); several page files can be given at once. We keep only the
 CBS number and the taxon name (plus the site's internal ID, which later deep-links may need).
 
 Name rule: "Taxon name" if it has a real value, else "new.Taxon name". "-" and empty cells count as empty.
@@ -45,7 +45,8 @@ def parse_rows(rows):
         if sid in seen:
             continue
         seen.add(sid)
-        name = _clean(r.get("Taxon name")) or _clean(r.get("new.Taxon name"))
+        # the site's export sometimes merges the two columns into one header, "Taxon name new.Taxon name"
+        name = _clean(r.get("Taxon name")) or _clean(r.get("new.Taxon name")) or _clean(r.get("Taxon name new.Taxon name"))
         out.append({"strain_id": sid, "record_id": _clean(r.get("ID")), "name": name})
     return out, skipped
 
@@ -61,13 +62,16 @@ def write_csv(rows, path):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("--table", required=True, help="downloaded .tsv/.csv/.xlsx")
+    ap.add_argument("--table", required=True, nargs="+", help="one or more downloaded .tsv/.csv/.xlsx files (pages of the same search)")
     ap.add_argument("--out", required=True)
     a = ap.parse_args(argv)
-    rows = read_table(a.table)
-    if rows and "CBS number" not in rows[0]:
-        print(f"no 'CBS number' column; found {list(rows[0])[:8]}", file=sys.stderr)
-        return 2
+    rows = []
+    for path in a.table:
+        part = read_table(path)
+        if part and "CBS number" not in part[0]:
+            print(f"{path}: no 'CBS number' column; found {list(part[0])[:8]}", file=sys.stderr)
+            return 2
+        rows.extend(part)
     out, skipped = parse_rows(rows)
     if not out:
         print("no strains found", file=sys.stderr)

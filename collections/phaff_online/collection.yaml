@@ -1,0 +1,10 @@
+id: phaff_online
+code: UCDFST
+label: Phaff Yeast Culture Collection (UC Davis), online-ordering search, non-Saccharomyces strains
+home: https://phaffcollection.ucdavis.edu/search-online-ordering
+link: https://phaffcollection.ucdavis.edu/search-online-ordering
+csv: phaff_online.csv
+id_col: strain_id
+name_col: name
+extra: {genus: Genus, species: Species, cbs_number: CBS number, atcc_number: ATCC number, nrrl_number: NRRL number}
+source: result tables of the Phaff online-ordering search, saved by hand as MHTML (one Rhodotorula search, then genus searches and pages) and read by `python -m cultureclubdb.scrape phaff_mhtml --exclude-genus Saccharomyces`. Saccharomyces is left out because the spreadsheet collection has it. Only the table columns are kept; the per-strain detail sections were not saved.

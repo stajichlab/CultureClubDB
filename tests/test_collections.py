@@ -191,3 +191,11 @@ def test_ginco_table():
     import pytest
     with pytest.raises(ValueError, match="layout has changed"):
         ginco.parse("<table><thead><tr><th>x</th></tr></thead></table>")
+
+
+def test_every_collection_config_parses():
+    import yaml
+    root = Path(__file__).parent.parent / "collections"
+    for f in sorted(root.glob("*/collection.yaml")):
+        meta = yaml.safe_load(f.read_text())
+        assert isinstance(meta, dict) and meta.get("id") == f.parent.name, f"{f}: id must match its folder"

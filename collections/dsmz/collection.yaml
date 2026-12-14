@@ -1,0 +1,11 @@
+id: dsmz
+code: DSM
+label: DSMZ, Leibniz Institute DSMZ, fungi and yeasts catalogue
+home: https://www.dsmz.de/collection/catalogue/microorganisms/catalogue/fungi
+link: https://www.dsmz.de/collection/catalogue/details/culture/{rid}
+csv: dsmz.csv
+id_col: strain_id
+name_col: name
+record_id_col: record_url
+extra: {synonym_names: Other names, strain_designation: Strain designation, other_numbers: Other collection numbers, product_group: Product group}
+source: "the DSMZ fungi and yeasts catalogue (2934 products, one row per DSM number), read from the catalogue's own search endpoint by `python -m cultureclubdb.scrape dsmz`."

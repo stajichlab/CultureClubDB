@@ -1,0 +1,11 @@
+id: ncyc
+code: NCYC
+label: National Collection of Yeast Cultures (NCYC), Norwich, UK
+home: https://www.ncyc.co.uk/
+link: https://www.ncyc.co.uk/catalogue/
+csv: ncyc.csv
+id_col: strain_id
+name_col: name
+record_id_col: record_url
+extra: {habitat: Habitat, depositor: Depositor, deposit_date: Deposit date, record_url: Record URL}
+source: the NCYC strain catalogue (https://www.ncyc.co.uk/strains, all strains, 50 per page), read page by page through its own pager by `python -m cultureclubdb.scrape ncyc`.
