@@ -7,4 +7,4 @@ csv: cbs.csv
 id_col: strain_id
 name_col: name
 record_id_col: record_id
-source: the CBS search page (Type of organism = Filamentous fungi), exported by hand 100 rows at a time (select page, download, unselect page, next) and read by `python -m cultureclubdb.scrape cbs_download`. Partial: 4400 of 50,935 strains so far, from hand-saved export pages.
+source: "the CBS search page (Type of organism = Filamentous fungi), exported by hand 100 rows at a time (select page, download, unselect page, next) and read by `python -m cultureclubdb.scrape cbs_download`. Partial: 4400 of 50,935 strains so far, from hand-saved export pages."
