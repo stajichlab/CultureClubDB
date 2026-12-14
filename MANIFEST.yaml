@@ -150,21 +150,37 @@ sources:
     notes: a "live search" of ARSEF is mentioned on the landing page but not linked; ask the curator if a database export exists.
 
   - id: cbs
-    label: "CBS-KNAW culture collection (Westerdijk Fungal Biodiversity Institute), filamentous fungi (partial: 4400 of 50,935)"
+    label: "CBS-KNAW culture collection (Westerdijk Fungal Biodiversity Institute): filamentous fungi (50,935 strains), yeasts to be added"
     status: in-use
     public: true
-    method: saved-page
+    method: scrape
     owner: Westerdijk Fungal Biodiversity Institute
     landing: https://wi.knaw.nl/fungal_table
-    data_file: collections/cbs/cbs.csv
+    data_file: collections/cbs/cbs_filamentous.csv
     files:
-      - {name: "CBS search export, Type of organism = Filamentous fungi, 100 rows per page, 45 exports in Desktop/Pages/CBS (CBS_report1-26 and Chrome's Report.xlsx, Report (1)-(5)); a repeated export (CBS_report21) was removed", url: "https://wi.knaw.nl/fungal_table", retrieved: "2026-12-13", note: "exported by hand from the site: select page, download, unselect page, next page. The filtered result has 50,935 records; about 510 pages in all."}
-    command: python -m cultureclubdb.scrape cbs_download --table CBS_report*.xlsx --out collections/cbs/cbs.csv
-    cadence: on demand, page by page until the full list is saved
-    refresh: in the browser, search Type of organism = Filamentous fungi and set 100 per page. For each page, do select page, download, unselect page, next page, saving each file as CBS_report<N>.xlsx. Then run the command on all files; the parser dedupes on CBS number.
-    terms: not stated. robots.txt sets Crawl-Delay 10. The search runs in a third-party single-page app (webservices.bio-aware.com), so it is not scraped; the files are downloaded by hand.
-    contact: Westerdijk Institute collection staff (a full export of the filamentous-fungi list would replace the page files)
-    notes: partial. 4400 distinct strains from 45 exports; about 46,535 remain. Rows without a taxon name are left blank. Every export column is kept (locality, collector, remarks, safety level, ABS restriction and more). in the export. Taxon names come from the merged "Taxon name new.Taxon name" column.
+      - {name: "CBS search, Type of organism = Filamentous fungi (official API route; xlsx batches in DIR/filamentous)", url: "https://wi.knaw.nl/fungal_table", retrieved: "2026-12-14", note: "web services behind the search page, batches of 1000, 10 s delay"}
+    command: "python -m cultureclubdb.scrape cbs_fetch --out-dir DIR/filamentous --organism 'Filamentous fungi' && python -m cultureclubdb.scrape cbs_process_downloads --table DIR/filamentous/*.xlsx --out collections/cbs/cbs_filamentous.csv"
+    cadence: on demand
+    refresh: run cbs_fetch for Filamentous fungi (10 s between requests), then cbs_process_downloads on the batch files, then python tools/manifest.py update.
+    terms: "not stated. robots.txt sets Crawl-Delay 10 for the site. Owner decided the API route is official (2026-12-14)."
+    contact: Westerdijk Institute collection staff
+    notes: "Fetched from the official API with the identifying user agent, the site id (websiteid 88, required by the API), and a 10 s minimum delay. Every export column is kept (27 fields). Yeasts are a separate collection (cbs_yeast)."
+  - id: cbs_yeast
+    label: "CBS-KNAW culture collection, yeasts (Westerdijk Fungal Biodiversity Institute): 10,504 strains"
+    status: in-use
+    public: true
+    method: scrape
+    owner: Westerdijk Fungal Biodiversity Institute
+    landing: https://wi.knaw.nl/fungal_table
+    data_file: collections/cbs_yeast/cbs_yeast.csv
+    files:
+      - {name: "CBS search, Type of organism = Yeast (official API route; xlsx batches in DIR/yeast)", url: "https://wi.knaw.nl/fungal_table", retrieved: "2026-12-14", note: "web services behind the search page, batches of 1000, 10 s delay; StateIndex 2 = Yeast"}
+    command: "python -m cultureclubdb.scrape cbs_fetch --out-dir DIR/yeast --organism Yeast && python -m cultureclubdb.scrape cbs_process_downloads --table DIR/yeast/*.xlsx --out collections/cbs_yeast/cbs_yeast.csv"
+    cadence: on demand
+    refresh: run cbs_fetch for Yeast (10 s between requests), then cbs_process_downloads on the batch files, then python tools/manifest.py update.
+    terms: "not stated. robots.txt sets Crawl-Delay 10 for the site. Owner decided the API route is official (2026-12-14)."
+    contact: Westerdijk Institute collection staff
+    notes: "Same route and headers as cbs (filamentous). Organism filter Yeast = StateIndex 2 in the search payload. Every export column is kept."
   - id: phaff
     label: Phaff Yeast Culture Collection (UC Davis), Saccharomyces strains in UCDFST
     status: in-use
@@ -180,25 +196,24 @@ sources:
     refresh: download the new spreadsheet (one request), run the command, python tools/manifest.py update
     terms: not stated on the file page; owner requested inclusion (2026-12-02). The sheet's Ownership column (owned or not owned by UCD/UC) is shown on each strain.
     contact: Phaff Collection curators
-    notes: only Saccharomyces is in this file; other genera of the collection are not listed.
-    wanted: "the rest of the collection (all strain IDs start with UCDFST). Its online ordering search, https://phaffcollection.ucdavis.edu/search-online-ordering, answers automated requests with a Cloudflare block (HTTP 403, 2026-12-02), so it is not fetched by tools. Rhodotorula results were saved by hand and are in the phaff_online source; the other genera (about 355 in the filter) still need saved pages or a curator export."
+    notes: only Saccharomyces is in this file; other genera of the collection are in the phaff_online source.
 
   - id: phaff_online
-    label: "Phaff Yeast Culture Collection (UC Davis), online-ordering search results, non-Saccharomyces genera (516 strains)"
+    label: "Phaff Yeast Culture Collection (UC Davis), online catalogue, non-Saccharomyces strains (9745 strains)"
     status: in-use
     public: true
-    method: saved-page
+    method: scrape
     owner: Phaff Yeast Culture Collection, University of California Davis
     landing: https://phaffcollection.ucdavis.edu/search-online-ordering
     data_file: collections/phaff_online/phaff_online.csv
     files:
-      - {name: "Search online ordering - Phaff Yeast Culture Collection (15 result pages, MHTML): 5 Rhodotorula pages, 10 further genus pages", url: "https://phaffcollection.ucdavis.edu/search-online-ordering", retrieved: "2026-12-13", note: "saved by hand in a browser, one results page at a time. The site blocks automated requests (HTTP 403)."}
-    command: python -m cultureclubdb.scrape phaff_mhtml --mhtml PAGE*.mhtml --exclude-genus Saccharomyces --out collections/phaff_online/phaff_online.csv
-    cadence: on demand (save the result pages again when the online collection changes)
-    refresh: save each results page as MHTML in a browser, run the command with all the pages, then python tools/manifest.py update
+      - {name: "Phaff online database records JSON", url: "https://web.bftv.ucdavis.edu/phaff/get-records.php", retrieved: "2026-12-14", note: "public REST endpoint queried by the search page; fetched politely in a single request"}
+    command: python -m cultureclubdb.scrape phaff_fetch --cache raw/phaff --out collections/phaff_online/phaff_online.csv
+    cadence: on demand (the database updates periodically; rerun with --refresh)
+    refresh: rerun the command with --refresh, then python tools/manifest.py update
     terms: not stated on the search page. Owner requested inclusion (2026-12-02).
     contact: Phaff Collection curators
-    notes: 516 strains in 51 genera. Saccharomyces is excluded here because the spreadsheet source has it. Strain IDs are the collection's IDs (YY-NNNN). Detail fields (origin, isolation, date) were not saved and are not in the CSV. Other genera in the Genus filter (about 355 in all) still need their own saved pages.
+    notes: 9745 strains in 268 genera. Saccharomyces is excluded here because the spreadsheet source has it. Fetched from the collection's public records API (web.bftv.ucdavis.edu/phaff/get-records.php) that powers the search page. All 16 fields including origin, habitat, deposit history, and dates are preserved.
   - id: ginco
     label: Canadian Collection of Arbuscular Mycorrhizal Fungi (CCAMF), GINCO in vitro collection (DAOMC numbers)
     status: in-use

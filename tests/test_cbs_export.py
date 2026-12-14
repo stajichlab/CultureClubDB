@@ -1,4 +1,4 @@
-from cultureclubdb.scrape import cbs_download as cbs
+from cultureclubdb.scrape import cbs_process_downloads as cbs
 
 
 def test_merged_taxon_name_header_is_read():

@@ -1,8 +1,7 @@
-"""CBS (Westerdijk Fungal Biodiversity Institute, https://wi.knaw.nl/fungal_table) from a table downloaded by hand -> collections/cbs/cbs.csv.
+"""CBS (Westerdijk Fungal Biodiversity Institute, https://wi.knaw.nl/fungal_table) downloaded tables -> collections/cbs/cbs_filamentous.csv.
 
-The CBS search page is a single-page app on a third-party service, so it is not scraped. Run the search in a browser
-(Type of organism = Filamentous fungi), use its export, and point this at the file(s) (.tsv, .csv or .xlsx); several page files
-can be given at once.
+The CBS search page is a single-page app on a third-party service (BioloMICS). Run the search in a browser or fetch with
+`python -m cultureclubdb.scrape cbs_fetch`, then point this at the file(s) (.tsv, .csv or .xlsx); several page files can be given at once.
 
 Every column of the export is kept. The fixed columns come first: strain_id (the CBS number without "CBS"), cbs_number, record_id
 (the site's internal ID, which later deep-links may need) and name. Each other export column follows as a snake_case column (for example
