@@ -154,10 +154,15 @@ def test_cbs_download(tmp_path):
     p.write_text("\n".join("\t".join(r) for r in [head] + rows) + "\n")
     out, skipped = cbs.parse_rows(cbs.read_table(p))
     assert skipped == 1
-    assert out == [{"strain_id": "155606", "record_id": "106638", "name": "Neocosmospora easleyae"},
-                   {"strain_id": "155811", "record_id": "106933", "name": "Acidiella metalloradicicola"}]
+    assert [(r["strain_id"], r["cbs_number"], r["record_id"], r["name"]) for r in out] == [
+        ("155606", "CBS 155606", "106638", "Neocosmospora easleyae"), ("155811", "CBS 155811", "106933", "Acidiella metalloradicicola")]
+    assert out[0]["other_collections"] == "BRIP 76303 a" and out[0]["status_of_the_strain"] == "ex type of Neocosmospora easleyae"
+    assert out[1]["name"] == "Acidiella metalloradicicola" and "taxon_name" not in out[1]           # the "-" name is filled from new.Taxon name
     assert cbs.main(["--table", str(p), "--out", str(tmp_path / "cbs.csv")]) == 0
-    assert (tmp_path / "cbs.csv").read_text().splitlines()[1] == "155606,106638,Neocosmospora easleyae"
+    import csv
+    got = list(csv.DictReader(open(tmp_path / "cbs.csv")))
+    assert list(got[0])[:4] == ["strain_id", "cbs_number", "record_id", "name"] and got[0]["other_collections"] == "BRIP 76303 a"
+    assert got[0]["name"] == "Neocosmospora easleyae" and len(got) == 2
     (tmp_path / "bad.tsv").write_text("a\tb\tc\n1\t2\t3\n")
     assert cbs.main(["--table", str(tmp_path / "bad.tsv"), "--out", str(tmp_path / "x.csv")]) == 2
 

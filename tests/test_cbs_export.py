@@ -17,6 +17,6 @@ def test_several_page_files_are_merged_and_deduplicated(tmp_path):
     out = tmp_path / "cbs.csv"
     assert cbs.main(["--table", str(tmp_path / "CBS_report1.tsv"), str(tmp_path / "CBS_report2.tsv"), "--out", str(out)]) == 0
     lines = out.read_text().splitlines()
-    assert lines[0] == "strain_id,record_id,name"
+    assert lines[0].split(",")[:4] == ["strain_id", "cbs_number", "record_id", "name"]
     assert [line.split(",")[0] for line in lines[1:]] == ["100", "101", "102"]
-    assert lines[3] == "102,3,"                                                   # "-" name is left empty
+    assert lines[3].split(",")[:4] == ["102", "CBS 102", "3", ""]                   # "-" name is left empty
