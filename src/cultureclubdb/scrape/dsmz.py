@@ -24,7 +24,7 @@ BASE = "https://www.dsmz.de"
 ENDPOINT = BASE + "/collection/catalogue/microorganisms/catalogue?type=2601231117"
 PRODUCT_GROUP_FUNGI = "6"                         # "Fungi & Yeasts" in the catalogue's filter
 JS_LIB = "jsLib_1333"                              # the catalogue widget instance on the page (its name is part of the request)
-COLUMNS = ["strain_id", "name", "strain_designation", "other_numbers", "product_group", "record_url"]
+COLUMNS = ["strain_id", "name", "synonym_names", "strain_designation", "other_numbers", "product_group", "record_url"]
 FIELD_ROLES = {"strain designation": "strain_designation", "other collection no": "other_numbers"}
 
 
@@ -115,7 +115,7 @@ def parse_total(header):
 
 
 def crawl(fetcher):
-    """Every product in the fungi group. Stops early (and raises) if the page count or the product total disagree."""
+    """Every product in the fungi group, one row per DSM number. Raises if the product count and the site's total disagree."""
     def page(offset):
         form = {"controller": "user_dsmz_catalogue_products", "action": "getResults",
                 "data[filter][product_group]": PRODUCT_GROUP_FUNGI, "data[filter][search_term]": "",
@@ -129,15 +129,22 @@ def crawl(fetcher):
     total = parse_total(first["header"])
     _, offsets = parse_results(first["browser"] + first["results"])
     last = max(offsets) if offsets else 0
-    by_id, seen_pages = {}, 0
+    by_id, seen_pages, products = {}, 0, 0
     for off in range(0, last + 1):
         data = first if off == 0 else page(off)
         recs, _ = parse_results(data["results"])
         seen_pages += 1
         for r in recs:
-            by_id.setdefault(r["strain_id"], r)
-    if len(by_id) != total:
-        raise RuntimeError(f"collected {len(by_id)} products from {seen_pages} pages but the site reports {total}; "
+            products += 1
+            if r["strain_id"] not in by_id:
+                by_id[r["strain_id"]] = {**r, "synonym_names": ""}
+            elif r["name"] and r["name"] != by_id[r["strain_id"]]["name"]:
+                # the same DSM number can be listed under a second taxonomic name: keep it as a synonym, one row per strain
+                syn = by_id[r["strain_id"]]["synonym_names"].split("; ") if by_id[r["strain_id"]]["synonym_names"] else []
+                if r["name"] not in syn:
+                    by_id[r["strain_id"]]["synonym_names"] = "; ".join(syn + [r["name"]])
+    if products != total:
+        raise RuntimeError(f"collected {products} products from {seen_pages} pages but the site reports {total}; "
                            "not writing a partial list")
     return sorted(by_id.values(), key=lambda r: int(re.sub(r"\D", "", r["strain_id"]) or 0))
 

@@ -82,3 +82,15 @@ def test_cli_exit_code_on_block_and_no_output(tmp_path, monkeypatch):
     monkeypatch.setattr(PoliteFetcher, "__init__", init)
     assert dsmz.main(["--cache", str(tmp_path / "c"), "--out", str(tmp_path / "o.csv")]) == 2
     assert not (tmp_path / "o.csv").exists()
+
+
+def test_same_dsm_number_under_two_names_is_one_row_with_a_synonym(tmp_path):
+    row = FIX["results"].split('<div class="product">')[1]
+    second = row.replace("Claviceps purpurea", "Claviceps other").replace("DSM-714", "DSM-714")
+    page = {"header": "4 products", "browser": FIX["browser"], "results": FIX["results"] + '<div class="product">' + second}
+    fill = {"header": "4 products", "browser": "", "results": ""}
+    opener, _ = fake({"0": page, "1": fill, "2": fill})
+    rows = dsmz.crawl(PoliteFetcher(tmp_path, delay=0, post_opener=opener))
+    assert [r["strain_id"] for r in rows] == ["DSM-714", "DSM-715", "DSM-716"]
+    first = rows[0]
+    assert first["name"] == "Claviceps purpurea" and first["synonym_names"] == "Claviceps other"
