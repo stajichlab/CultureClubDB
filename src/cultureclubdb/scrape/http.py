@@ -83,7 +83,10 @@ class PoliteFetcher:
                           "stopping. Ask the site owner for an export instead.")
         if status != 200:
             raise RuntimeError(f"{url} -> HTTP {status}")
-        text = body.decode("utf-8", "replace")
+        try:
+            text = body.decode("utf-8")
+        except UnicodeDecodeError:
+            text = body.decode("latin-1")
         f.write_text(text, encoding="utf-8")
         return text
 
