@@ -1,0 +1,11 @@
+id: dbvpg
+code: DBVPG
+label: DBVPG, yeast culture collection (Università di Perugia, Dipartimento di Scienze Agrarie, Alimentari e Ambientali)
+home: https://dbvpg.unipg.it/en/dbvpg-catalogue/
+link: https://dbvpg.unipg.it/en/lievito/?id={rid}
+csv: dbvpg.csv
+id_col: strain_id
+name_col: name
+record_id_col: strain_id
+extra: {form_of_supply: Form of supply, synonyms: Synonymous, restrictions_on_use: Restrictions on use, nagoya_conditions: Nagoya protocol compliance conditions, risk_group: Risk Group, gmo: GMO}
+source: "the DBVPG catalogue detail pages (yeasts), read by python -m cultureclubdb.scrape dbvpg. Synonyms are truncated on the site."

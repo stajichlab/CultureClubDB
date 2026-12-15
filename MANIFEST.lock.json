@@ -15,6 +15,10 @@
   "rows": 1399,
   "sha256": "de09b34e6de6b8488612253a6ca962230ebe3b3c29ac310b376920209fd6f687"
  },
+ "dbvpg": {
+  "rows": 7133,
+  "sha256": "0edff6cd498a3ad70342f079212a18f77f7bdeb18d33827236e8d705e4dd6608"
+ },
  "dsmz": {
   "rows": 2915,
   "sha256": "e6df9a811d88a2117baa6017d1c9f800a8e77d396764f762b7ff8a88cd997998"
