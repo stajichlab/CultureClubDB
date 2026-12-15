@@ -97,3 +97,13 @@ def test_crawl_cards_detects_repeated_pages():
     page = SEARCH.read_text(encoding="utf-8", errors="replace")
     with pytest.raises(RuntimeError):
         dbvpg.crawl_cards(SearchFetcher(page, repeat_first=True))
+
+
+def test_crawl_missing_fetches_only_unknown_ids():
+    page = FIX.read_text(encoding="utf-8", errors="replace")
+    other = page.replace("1003", "1010")
+    fetcher = FakeFetcher({1003: page, 1010: other})
+    found, not_found = dbvpg.crawl_missing(fetcher, {"1003"}, 1002, 1012)
+    assert [r["strain_id"] for r in found] == ["1010"]
+    assert 1003 not in not_found and 1010 not in not_found
+    assert len(not_found) == 9  # 11 IDs in range, minus the known 1003 and the found 1010
