@@ -35,3 +35,11 @@ ul.plain { padding-left:1.1rem; margin:.25rem 0; }
 footer { color:var(--muted); font-size:.85rem; padding-bottom:32px; margin-top:2rem; border-top:1px solid var(--line); }
 a { color:var(--accent); }
 @media (max-width:560px) { dl.detail { grid-template-columns:1fr; } dl.detail dt { margin-top:.4rem; } }
+#source-menu { position:relative; }
+#source-menu summary { cursor:pointer; list-style:none; padding:.35rem .7rem; border:1px solid var(--line); border-radius:8px; background:var(--bg); color:var(--fg); user-select:none; }
+#source-menu summary::-webkit-details-marker { display:none; }
+#source-menu summary::after { content:" \25BE"; }
+#source-menu[open] summary::after { content:" \25B4"; }
+#source-menu .menu { display:flex; flex-direction:column; gap:6px; margin-top:6px; padding:.6rem .8rem; border:1px solid var(--line); border-radius:8px; background:var(--bg); min-width:18rem; }
+#source-summary { color:var(--muted); font-size:.85rem; }
+
