@@ -18,12 +18,14 @@
     <button type="submit">Search</button>
   </form>
   <div id="filters">
-    <div class="fgroup" id="collections-group">
-      <span class="flabel">Collections</span>
-      <label><input type="checkbox" id="f-fungi" checked> Fungi</label>
-      <label><input type="checkbox" id="f-prokaryote" checked> Prokaryotes</label>
-      <label><input type="checkbox" id="f-patent" checked> Patent deposits</label>
-    </div>
+    <details class="fgroup dropdown" id="source-menu">
+      <summary>Culture Collection <span id="source-summary"></span></summary>
+      <div class="menu" id="collections-group">
+        <label><input type="checkbox" id="f-fungi" checked> NRRL Fungi</label>
+        <label><input type="checkbox" id="f-prokaryote" checked> NRRL Bacteria</label>
+        <label><input type="checkbox" id="f-patent" checked> NRRL Patent deposits</label>
+      </div>
+    </details>
     <div class="fgroup modifiers" id="modifiers-group">
       <span class="flabel">Limit results</span>
       <label class="modifier"><input type="checkbox" id="f-type"> Type strains only</label>

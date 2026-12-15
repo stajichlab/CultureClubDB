@@ -22,8 +22,14 @@
       var l = document.createElement("label");
       l.innerHTML = '<input type="checkbox" id="f-' + esc(s.collection) + '" checked> ' + esc(s.label);
       $("collections-group").appendChild(l);
-      $("f-" + s.collection).addEventListener("change", function () { state.off = 0; runSearch(); });
+      updateSourceSummary();
+      $("f-" + s.collection).addEventListener("change", function () { updateSourceSummary(); state.off = 0; runSearch(); });
     });
+  }
+  function updateSourceSummary() {
+    var boxes = document.querySelectorAll("#collections-group input[type=checkbox]");
+    var on = Array.prototype.filter.call(boxes, function (b) { return b.checked; }).length;
+    $("source-summary").textContent = on === boxes.length ? "(all)" : "(" + on + " of " + boxes.length + ")";
   }
   function filters() {
     var cols = [];
@@ -190,7 +196,9 @@
   }
   window.addEventListener("hashchange", function () { if (ready) route(); });
   $("searchform").addEventListener("submit", function (ev) { ev.preventDefault(); state.q = $("q").value; state.off = 0; runSearch(); });
-  ["f-fungi", "f-prokaryote", "f-patent", "f-type", "f-internal"].forEach(function (id) { $(id).addEventListener("change", function () { state.off = 0; runSearch(); }); });
+  ["f-fungi", "f-prokaryote", "f-patent"].forEach(function (id) { $(id).addEventListener("change", function () { updateSourceSummary(); state.off = 0; runSearch(); }); });
+  ["f-type", "f-internal"].forEach(function (id) { $(id).addEventListener("change", function () { state.off = 0; runSearch(); }); });
+  updateSourceSummary();
   var t; $("q").addEventListener("input", function () { clearTimeout(t); t = setTimeout(function () { state.q = $("q").value; state.off = 0; runSearch(); }, 150); });
   worker.postMessage({ type: "init", url: DATA_URL });
 })();
