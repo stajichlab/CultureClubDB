@@ -1,5 +1,10 @@
 """DBVPG (Dipartimento di Scienze Agrarie, Alimentari e Ambientali, Università di Perugia) yeast catalogue -> collections/dbvpg/dbvpg.csv.
 
+Default mode (cards): the empty-keyword search at https://dbvpg.unipg.it/en/search-results/?pagenumber=N returns the
+result cards, 30 a page (about 240 requests). Each card gives the accession number, taxon name and synonyms, and the record
+link. The other fields (form of supply, restrictions, Nagoya conditions, risk group, GMO) are only on the detail pages, so
+--mode detail reads those too (one request per ID, about 11,000).
+
 The catalogue at https://dbvpg.unipg.it/en/dbvpg-catalogue/ searches yeast strains; each strain has a detail page at
 https://dbvpg.unipg.it/en/lievito/?id=N (N is the DBVPG accession number). The search is a plain form with no bot check, and
 robots.txt allows all paths. This module reads each detail page for the accession range (default 1000 to 11999; IDs have gaps and
@@ -77,6 +82,77 @@ def parse_record(page, requested_id):
     return rec
 
 
+SEARCH_URL = "https://dbvpg.unipg.it/en/search-results/"
+COUNT_RE = re.compile(r"([\d.,]+)\s*card found")
+
+
+def parse_cards(page):
+    """Return the result cards of one search page: strain_id, name, synonyms and record_url for each card.
+
+    Each card is the tokens before a "CARD" marker: accession number, taxon name, and optionally "Synonymous:" with the
+    synonyms. A page with no cards returns []. Raises ValueError if a card has no accession number (a layout change).
+    """
+    toks = _tokens(page)
+    rows, start = [], 0
+    for j, t in enumerate(toks):
+        if t != "CARD":
+            continue
+        chunk = toks[start:j]
+        start = j + 1
+        nums = [i for i, x in enumerate(chunk) if re.fullmatch(r"\d+", x)]
+        if not nums:
+            raise ValueError("DBVPG search card without an accession number (layout changed?)")
+        i = nums[0]
+        sid = chunk[i]
+        name = chunk[i + 1] if i + 1 < len(chunk) and chunk[i + 1] != "Synonymous:" else ""
+        syn = ""
+        if "Synonymous:" in chunk:
+            syn = " ".join(chunk[chunk.index("Synonymous:") + 1:])
+        rec = {c: "" for c in COLUMNS}
+        rec.update({"strain_id": sid, "name": name, "synonyms": syn, "record_url": BASE.format(sid)})
+        rows.append(rec)
+    return rows
+
+
+def result_count(page):
+    m = COUNT_RE.search(page)
+    return int(re.sub(r"[.,]", "", m.group(1))) if m else None
+
+
+def crawl_cards(fetcher, search_url=SEARCH_URL):
+    """Page through the empty-keyword search (30 cards a page) and return one row per strain.
+
+    Stops at the page count the site reports. Raises RuntimeError, and writes nothing, if the cards do not add up to the
+    site's count or a page repeats the previous page (pagination not working).
+    """
+    rows, seen, prev_ids, n = [], set(), None, 1
+    total = None
+    while True:
+        url = f"{search_url}?pagenumber={n}"
+        page = fetcher.post_text(url, {"textField": ""})
+        if total is None:
+            total = result_count(page)
+            if total is None:
+                raise RuntimeError("DBVPG search page has no result count (layout changed?)")
+        cards = parse_cards(page)
+        if not cards:
+            break
+        ids = [c["strain_id"] for c in cards]
+        if prev_ids is not None and ids == prev_ids:
+            raise RuntimeError(f"DBVPG search page {n} repeats the previous page; pagination is not working")
+        prev_ids = ids
+        for c in cards:
+            if c["strain_id"] not in seen:
+                seen.add(c["strain_id"])
+                rows.append(c)
+        if len(rows) >= total:
+            break
+        n += 1
+    if len(rows) != total:
+        raise RuntimeError(f"DBVPG cards collected ({len(rows)}) do not match the site count ({total}); not writing a partial list")
+    return rows
+
+
 def crawl(fetcher, lo=DEFAULT_LO, hi=DEFAULT_HI):
     rows = []
     for n in range(lo, hi + 1):
@@ -102,6 +178,8 @@ def main(argv=None):
     ap.add_argument("--out", required=True)
     ap.add_argument("--lo", type=int, default=DEFAULT_LO)
     ap.add_argument("--hi", type=int, default=DEFAULT_HI)
+    ap.add_argument("--mode", choices=["cards", "detail"], default="cards",
+                    help="cards: the search results (about 240 pages, default); detail: every detail page by ID (about 11,000)")
     ap.add_argument("--refresh", action="store_true", help="ignore cached pages and request them again")
     ap.add_argument("--delay", type=float, default=1.5)
     a = ap.parse_args(argv)
@@ -110,7 +188,7 @@ def main(argv=None):
         for old in Path(a.cache).glob("*.html"):
             old.unlink()
     try:
-        rows = crawl(f, a.lo, a.hi)
+        rows = crawl_cards(f) if a.mode == "cards" else crawl(f, a.lo, a.hi)
     except (Blocked, RuntimeError, ValueError) as e:
         print(str(e), file=sys.stderr)
         return 2
