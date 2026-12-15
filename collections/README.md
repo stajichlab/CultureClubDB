@@ -9,6 +9,7 @@ gzipped on the wire anyway. Compress only if a collection reaches hundreds of th
 |---|---|
 | `fgsc` | scraper in `src/cultureclubdb/scrape/fgsc.py`; run `jobs/scrape_collection.sh fgsc` on the HPCC |
 | `czeum` | blocked by Cloudflare; waiting for an export from the curators |
+| `exf` | scraper in `src/cultureclubdb/scrape/exf.py`; 6949 extremophilic strains from University of Ljubljana |
 
 Build with them: `python -m cultureclubdb.export_site BUILD_DIR OUT_DIR collections/` (the build job does this when `COLLECTIONS=1`).
 Redistribution: these are other organisations' catalogs. Check each site's terms before a public deploy; the owner decides.

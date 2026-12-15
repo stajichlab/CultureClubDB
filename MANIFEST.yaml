@@ -290,3 +290,20 @@ sources:
     terms: "no publication terms found on the strain pages (checked 2026-12-14). Owner decided to publish; can be removed later."
     contact: NCYC (https://www.ncyc.co.uk/)
     notes: "the total is taken from the pager text and checked against the rows collected."
+
+  - id: exf
+    label: "Microbial Culture Collection Ex (EXF), University of Ljubljana (6949 strains)"
+    status: in-use
+    public: true
+    method: scrape
+    owner: "Microbial Culture Collection Ex (EXF), University of Ljubljana, Biotechnical Faculty, Slovenia"
+    landing: https://www.ex-genebank.com/index.php/en/fungi-2
+    data_file: collections/exf/exf.csv
+    files:
+      - {name: "EXF fungi catalogue (bt_exf_index.html, 683 species pages)", url: "https://catalogue.ex-genebank.com/bt_exf_index.html", retrieved: "2026-12-15", note: "index embedded at ex-genebank.com/index.php/en/fungi-2; pages cached under --cache"}
+    command: python -m cultureclubdb.scrape exf --cache bench/scrape_cache/exf --out collections/exf/exf.csv
+    cadence: on demand
+    refresh: python -m cultureclubdb.scrape exf --cache bench/scrape_cache/exf --out collections/exf/exf.csv --refresh, then python tools/manifest.py update
+    terms: "public research catalogue; owner approved public release"
+    contact: "Microbial Culture Collection Ex (ex@bf.uni-lj.si, https://www.ex-genebank.com/index.php/en/contact-data-2)"
+    notes: "extremophilic fungi collection (salterns, glaciers, deep sea, household appliances). Strains are keyed EXF:ID."
