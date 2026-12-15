@@ -62,25 +62,32 @@
     COLS.forEach(function (c) { $("f-" + c).checked = cols.indexOf(c) >= 0; });
   }
 
-  function rowHtml(item) {
+  var TCOLS = [["acc", "Accession"], ["name", "Name"], ["type", "Type strain"], ["source", "Source collection"], ["country", "Country"], ["date", "Accession date"]];
+  function sourceLabel(x) {
+    var src = meta && meta.sources && meta.sources[x];
+    return src ? (src.label || src.collection) : "";
+  }
+  function rowTr(item) {
     var r = item.r;
-    var chips = "";
-    if (r.g) chips += '<span class="chip internal">NRRL 2014 internal</span>';
-    if (r.ty === "YES") chips += '<span class="chip">type strain</span>';
-    if (item.why && item.why !== "name/text") chips += '<span class="chip why">' + esc(item.why) + "</span>";
-    var tip = [];
-    if (r.o && r.o.length) tip.push("also known as: " + r.o.join("; "));
-    if (r.al && r.al.length) tip.push("other numbers: " + r.al.join(", ").replace(/:/g, " "));
-    var bits = [r.c, r.su, isNRRL(r) ? "" : r.gp].filter(Boolean).map(esc).join(" · ");
-    return '<div class="row"><a class="acc" href="#/strain/' + slugOf(r) + '">' + esc(label(r)) + "</a>" +
-      '<span class="name"' + (tip.length ? ' title="' + esc(tip.join(" | ")) + '"' : "") + ">" + esc(r.n) + "</span>" +
-      '<span class="meta">' + bits + "</span>" + (chips ? '<span class="chips">' + chips + "</span>" : "") + "</div>";
+    var acc = '<a class="acc" href="#/strain/' + slugOf(r) + '"' + (item.why && item.why !== "name/text" ? ' title="' + esc(item.why) + '"' : "") + ">" + esc(label(r)) + "</a>";
+    if (r.g) acc += ' <span class="chip internal">NRRL 2014 internal</span>';
+    var src = (r.s || []).map(sourceLabel).filter(Boolean).join(", ");
+    return "<tr><td>" + acc + "</td><td>" + esc(r.n || "") + "</td><td>" + (r.ty === "YES" ? "Yes" : "") + "</td><td>" +
+      esc(src) + "</td><td>" + esc(r.c || "") + "</td><td>" + esc(r.d || "") + "</td></tr>";
+  }
+  function tableHtml(page) {
+    var head = TCOLS.map(function (c) {
+      var on = state.sort && state.sort.key === c[0];
+      var arrow = on ? (state.sort.dir > 0 ? " \u25B2" : " \u25BC") : " \u2195";
+      return '<th><button class="sort" data-k="' + c[0] + '" aria-sort="' + (on ? (state.sort.dir > 0 ? "ascending" : "descending") : "none") + '">' + c[1] + arrow + "</button></th>";
+    }).join("");
+    return '<div class="tablewrap"><table class="results"><thead><tr>' + head + "</tr></thead><tbody>" + page.map(rowTr).join("") + "</tbody></table></div>";
   }
 
   function runSearch() {
     if (!ready && !meta) return;
     writeHash();
-    worker.postMessage({ type: "search", seq: ++seq, q: state.q, offset: state.off, filters: filters() });
+    worker.postMessage({ type: "search", seq: ++seq, q: state.q, offset: state.off, filters: filters(), sort: state.sort });
   }
 
   function showResults(m) {
@@ -91,7 +98,7 @@
     var html = "";
     if (m.internalHidden > 0) html += '<div class="notice">' + m.internalHidden.toLocaleString() + " more match" + (m.internalHidden === 1 ? "" : "es") + " in the NRRL 2014 internal records (hidden). <button class=\"link\" id=\"show-int\">Include them</button></div>";
     if (m.typeHidden > 0) html += '<div class="notice">"Type strains only" is on and hides ' + m.typeHidden.toLocaleString() + " other match" + (m.typeHidden === 1 ? "" : "es") + ' (some collections do not flag type strains). <button class="link" id="show-all-types">Show all</button></div>';
-    html += m.page.map(rowHtml).join("");
+    if (m.page.length) html += tableHtml(m.page);
     var pages = "";
     if (m.total > 50) {
       pages = '<div id="pager">' + (m.offset > 0 ? '<button id="prev">Previous</button>' : "") +
@@ -103,6 +110,13 @@
     if (!m.total && state.q) html += '<p>No matches. Try a bare number (1234), another collection number (ATCC 22738), or part of a name.</p>';
     $("view").innerHTML = html + pages;
     var b;
+    Array.prototype.forEach.call(document.querySelectorAll("#view button.sort"), function (btn) {
+      btn.onclick = function () {
+        var k = btn.getAttribute("data-k");
+        state.sort = state.sort && state.sort.key === k ? { key: k, dir: -state.sort.dir } : { key: k, dir: 1 };
+        state.off = 0; runSearch();
+      };
+    });
     if ((b = $("show-all-types"))) b.onclick = function () { $("f-type").checked = false; state.off = 0; runSearch(); };
     if ((b = $("show-int"))) b.onclick = function () { $("f-internal").checked = true; state.off = 0; runSearch(); };
     if ((b = $("prev"))) b.onclick = function () { state.off = Math.max(0, state.off - 50); runSearch(); window.scrollTo(0, 0); };

@@ -67,6 +67,27 @@ async function init(url) {
   postMessage({ type: "ready", timings: { index_ms: performance.now() - t2, total_ms: performance.now() - t0 } });
 }
 
+// Sort keys for the results table. Blank values sort last whatever the direction.
+const collator = new Intl.Collator("en", { numeric: true, sensitivity: "base" });
+const SORT_KEYS = {
+  acc: (r) => r.a,
+  name: (r) => r.n,
+  type: (r) => (r.ty === "YES" ? "1" : "0"),
+  source: (r) => (r.s && r.s.length && D.meta.sources[r.s[0]] ? D.meta.sources[r.s[0]].label || D.meta.sources[r.s[0]].collection : ""),
+  country: (r) => r.c,
+  date: (r) => r.d,
+};
+function sortIds(ids, key, dir) {
+  const get = SORT_KEYS[key];
+  if (!get) return ids;
+  const keyed = ids.map((i) => [String(get(D.recs[i]) || ""), i]);
+  keyed.sort((x, y) => {
+    if ((x[0] === "") !== (y[0] === "")) return x[0] === "" ? 1 : -1;
+    return dir * collator.compare(x[0], y[0]) || x[1] - y[1];
+  });
+  return keyed.map((k) => k[1]);
+}
+
 function passes(r, f) {
   if (r.g === 1 && !f.internal) return false;
   if (f.typeOnly && r.ty !== "YES") return false;
@@ -145,7 +166,8 @@ onmessage = async (e) => {
     else if (m.type === "search") {
       const t0 = performance.now();
       const { ids, why } = search(m.q, m.filters);
-      const page = ids.slice(m.offset || 0, (m.offset || 0) + PAGE).map((i) => ({ r: D.recs[i], why: why.get(i) }));
+      const sorted = m.sort ? sortIds(ids, m.sort.key, m.sort.dir) : ids;
+      const page = sorted.slice(m.offset || 0, (m.offset || 0) + PAGE).map((i) => ({ r: D.recs[i], why: why.get(i) }));
       postMessage({ type: "results", seq: m.seq, total: ids.length, offset: m.offset || 0, page, textReady, ms: performance.now() - t0,
                     internalHidden: !m.filters.internal ? search(m.q, { ...m.filters, internal: true }).ids.length - ids.length : 0,
                     typeHidden: m.filters.typeOnly ? search(m.q, { ...m.filters, typeOnly: false }).ids.length - ids.length : 0 });
