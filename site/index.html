@@ -18,11 +18,17 @@
     <button type="submit">Search</button>
   </form>
   <div id="filters">
-    <label><input type="checkbox" id="f-fungi" checked> Fungi</label>
-    <label><input type="checkbox" id="f-prokaryote" checked> Prokaryotes</label>
-    <label><input type="checkbox" id="f-patent" checked> Patent deposits</label>
-    <label><input type="checkbox" id="f-type"> Type strains only</label>
-    <label id="internal-label" hidden><input type="checkbox" id="f-internal"> Include NRRL 2014 internal records</label>
+    <div class="fgroup" id="collections-group">
+      <span class="flabel">Collections</span>
+      <label><input type="checkbox" id="f-fungi" checked> Fungi</label>
+      <label><input type="checkbox" id="f-prokaryote" checked> Prokaryotes</label>
+      <label><input type="checkbox" id="f-patent" checked> Patent deposits</label>
+    </div>
+    <div class="fgroup modifiers" id="modifiers-group">
+      <span class="flabel">Limit results</span>
+      <label class="modifier"><input type="checkbox" id="f-type"> Type strains only</label>
+      <label id="internal-label" class="modifier" hidden><input type="checkbox" id="f-internal"> Include NRRL 2014 internal records</label>
+    </div>
   </div>
   <div id="status" role="status" aria-live="polite">Loading data…</div>
   <div id="view"></div>

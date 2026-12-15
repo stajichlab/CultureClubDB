@@ -21,7 +21,7 @@
       COLS.push(s.collection);
       var l = document.createElement("label");
       l.innerHTML = '<input type="checkbox" id="f-' + esc(s.collection) + '" checked> ' + esc(s.label);
-      $("filters").insertBefore(l, $("internal-label"));
+      $("collections-group").appendChild(l);
       $("f-" + s.collection).addEventListener("change", function () { state.off = 0; runSearch(); });
     });
   }
