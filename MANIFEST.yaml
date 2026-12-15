@@ -257,6 +257,22 @@ sources:
     refresh: not started; check each release's license and DOI first
     terms: to be checked before any hosting
 
+  - id: dbvpg
+    label: "DBVPG yeast culture collection (Università di Perugia): not yet crawled"
+    status: pending
+    public: false
+    method: scrape
+    owner: Dipartimento di Scienze Agrarie, Alimentari e Ambientali, Università di Perugia
+    landing: https://dbvpg.unipg.it/en/dbvpg-catalogue/
+    data_file: collections/dbvpg/dbvpg.csv
+    files:
+      - {name: "DBVPG catalogue detail pages, /en/lievito/?id=N for N 1000 to 11999", url: "https://dbvpg.unipg.it/en/lievito/?id=1003", retrieved: "2026-12-15", note: "read politely, one page per request, 1.5 s apart; missing IDs skipped"}
+    command: "python -m cultureclubdb.scrape dbvpg --cache bench/scrape_cache/dbvpg --out collections/dbvpg/dbvpg.csv"
+    cadence: "on demand (run on the HPCC: sbatch -t 06:00:00 jobs/scrape_collection.sh dbvpg)"
+    refresh: rerun the command with --refresh, then python tools/manifest.py update
+    terms: "robots.txt allows all paths. Strain records say some strains need a special agreement for commercial development; the Nagoya protocol does not apply to these records."
+    contact: DBVPG collection staff, Università di Perugia
+    notes: "Yeasts only. Synonyms are truncated on the site. Public flag not yet decided by the owner."
   - id: dsmz
     label: "DSMZ, Leibniz Institute DSMZ, fungi and yeasts catalogue (2915 strains, 2934 products)"
     status: in-use
