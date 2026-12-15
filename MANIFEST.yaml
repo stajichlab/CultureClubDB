@@ -260,7 +260,7 @@ sources:
   - id: dbvpg
     label: "DBVPG yeast culture collection (Università di Perugia): 7,133 strains"
     status: in-use
-    public: false
+    public: true
     method: scrape
     owner: Dipartimento di Scienze Agrarie, Alimentari e Ambientali, Università di Perugia
     landing: https://dbvpg.unipg.it/en/dbvpg-catalogue/
@@ -272,7 +272,7 @@ sources:
     refresh: rerun the command with --refresh (about 240 requests, roughly 35 minutes at 1.5 s), then python tools/manifest.py update
     terms: "robots.txt allows all paths. Strain records say some strains need a special agreement for commercial development; the Nagoya protocol does not apply to these records."
     contact: DBVPG collection staff, Università di Perugia
-    notes: "Yeasts only. Read from the search result cards (accession, taxon name, synonyms). Synonyms are truncated on the site. Form of supply, restrictions, Nagoya conditions, risk group and GMO are on the detail pages and are not in this file yet. Public flag not yet decided by the owner."
+    notes: "Yeasts only. Read from the search result cards (accession, taxon name, synonyms). Synonyms are truncated on the site. Form of supply, restrictions, Nagoya conditions, risk group and GMO are on the detail pages and are not in this file yet. Some strains need a special agreement for commercial use. Owner decided to publish (2026-12-15); can be removed later."
   - id: dsmz
     label: "DSMZ, Leibniz Institute DSMZ, fungi and yeasts catalogue (2915 strains, 2934 products)"
     status: in-use
