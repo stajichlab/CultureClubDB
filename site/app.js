@@ -139,6 +139,7 @@
       rows.push(["NCBI taxon", '<a href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=' + esc(d.taxon.id) + '">' + esc(d.taxon.name) + " (taxid " + esc(d.taxon.id) + ")</a>"]);
       if (syn.length) rows.push(["Taxonomic synonyms", esc(syn.join("; "))]);
     }
+    ncbiRows(r).forEach(function (p) { rows.push(p); });
     [["Type strain", r.ty], ["Risk group", r.rg], ["Source / depositor", r.so], ["Accession date", r.d], ["Substrate", r.su], ["Location", r.lo], ["Country", r.cr && r.cr !== r.c ? r.c + " (catalog: " + r.cr + ")" : r.c], ["Optimum temp (°C)", r.tp && r.tp !== "0" ? r.tp : ""], ["Media", r.me], ["Products", r.pr], ["2014 status", r.st && r.st.join(", ")]]
       .forEach(function (p) { if (p[1]) rows.push([p[0], esc(p[1])]); });
     if (r.al && r.al.length) rows.push(["Other collection numbers", esc(r.al.map(function (a) { return a.replace(":", " "); }).join(", "))]);
@@ -156,6 +157,23 @@
     markRendered();
   }
 
+  // NCBI links for a strain: genome assemblies and BioSamples matched by strain name (fields nc and pb in site.json).
+  function ncbiRows(r) {
+    var out = [];
+    if (r.nc && r.nc.length) {
+      out.push(["NCBI genome (matched by strain name)", '<ul class="plain">' + r.nc.map(function (g) {
+        return '<li><a href="https://www.ncbi.nlm.nih.gov/datasets/genome/' + encodeURIComponent(g.g) + '/">' + esc(g.g) + "</a> " + esc(g.l || "") + (g.o ? " &middot; " + esc(g.o) : "") +
+          (g.b ? ' &middot; <a href="https://www.ncbi.nlm.nih.gov/biosample/' + encodeURIComponent(g.b) + '">' + esc(g.b) + "</a>" : "") + "</li>";
+      }).join("") + "</ul>"]);
+    }
+    if (r.pb && r.pb.length) {
+      out.push(["Sequenced BioSample (PopSeq, matched by strain name)", '<ul class="plain">' + r.pb.map(function (b) {
+        return '<li><a href="https://www.ncbi.nlm.nih.gov/biosample/' + encodeURIComponent(b) + '">' + esc(b) + "</a></li>";
+      }).join("") + "</ul>"]);
+    }
+    return out;
+  }
+
   function showExtraDetail(r, d) {
     var src = d.sources[0] || {};
     var id = r.a.slice(r.a.indexOf(":") + 1);
@@ -163,6 +181,7 @@
     var rows = [["Strain", esc(label(r))], ["Name as listed", '<span class="name">' + esc(r.n) + "</span>"]];
     if (r.gp && !(r.x || []).some(function (p) { return p[1] === r.gp; })) rows.push(["Category", esc(r.gp)]);
     (r.x || []).forEach(function (p) { rows.push([esc(p[0]), esc(p[1])]); });
+    ncbiRows(r).forEach(function (p) { rows.push(p); });
     rows.push(["Collection", esc(src.label || "")]);
     var term = encodeURIComponent('"' + label(r) + '"');
     var links = '<ul class="plain">' + (/^https?:\/\//.test(url) ? '<li><a href="' + esc(url) + '">View this strain at ' + esc(src.label || "the collection") + "</a></li>" : "") +

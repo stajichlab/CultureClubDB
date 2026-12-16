@@ -1,6 +1,6 @@
 """Compact a build directory into the single file the search page loads (site/data/site.json).
 
-    python -m cultureclubdb.export_site BUILD_DIR OUT_DIR [COLLECTIONS_DIR]
+    python -m cultureclubdb.export_site BUILD_DIR OUT_DIR [COLLECTIONS_DIR [NCBI_GENOMES.jsonl [POPSEQ_MATCHES.tsv]]]
 
 Short keys keep the download small. Taxonomy synonyms are flattened per strain (`sy`) so one text index finds old names;
 the full per-taxon tables stay in taxa.json. Other collections (collections/<id>/) are appended as extra
@@ -12,6 +12,7 @@ from pathlib import Path
 
 from .build import load_registry
 from .collections import load_collections, site_rows
+from .ncbi_xref import load_genomes, load_popseq, ncbi_field
 
 ACK = "Microbial strains used in this work were provided by the USDA-ARS Culture Collection (NRRL)."
 COLLECTION = {"nrrl_fungi": "fungi", "nrrl_prokaryote": "prokaryote", "nrrl_patent": "patent"}
@@ -36,8 +37,10 @@ def public_collections(collections_dir):
     return kept
 
 
-def export(build_dir, out_dir, collections_dir=None):
+def export(build_dir, out_dir, collections_dir=None, ncbi_genomes=None, popseq_matches=None):
     b, out = Path(build_dir), Path(out_dir)
+    genome_index = load_genomes(open(ncbi_genomes, encoding="utf-8")) if ncbi_genomes else None
+    popseq = load_popseq(open(popseq_matches, encoding="utf-8")) if popseq_matches else {}
     recs = json.loads((b / "strains.json").read_text())
     manifest = json.loads((b / "manifest.json").read_text())
     taxa_full = json.loads((b / "taxa.json").read_text()) if (b / "taxa.json").exists() else {}
@@ -81,11 +84,18 @@ def export(build_dir, out_dir, collections_dir=None):
             "taxonomy": manifest.get("taxonomy", {}).get("names_dmp", {}), "acknowledgement": ACK,
             "exclude_nonpublic": manifest.get("exclude_nonpublic", False),
             "codes": {c: n for c, n in load_registry()}}
+    for row in rows:
+        nc = ncbi_field(row["a"], genome_index)
+        if nc:
+            row["nc"] = nc
+        if row["a"] in popseq:
+            row["pb"] = popseq[row["a"]]
     out.mkdir(parents=True, exist_ok=True)
     (out / "site.json").write_text(json.dumps({"meta": meta, "taxa": taxa, "recs": rows}, ensure_ascii=False, separators=(",", ":")))
     return meta
 
 
 if __name__ == "__main__":
-    m = export(sys.argv[1], sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else None)
+    m = export(sys.argv[1], sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else None,
+               sys.argv[4] if len(sys.argv) > 4 else None, sys.argv[5] if len(sys.argv) > 5 else None)
     print(f"site.json: {m['records']} records, {m['by_group']}")
