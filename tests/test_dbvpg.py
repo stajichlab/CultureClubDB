@@ -97,3 +97,23 @@ def test_crawl_cards_detects_repeated_pages():
     page = SEARCH.read_text(encoding="utf-8", errors="replace")
     with pytest.raises(RuntimeError):
         dbvpg.crawl_cards(SearchFetcher(page, repeat_first=True))
+
+
+def test_crawl_missing_fetches_only_unknown_ids():
+    page = FIX.read_text(encoding="utf-8", errors="replace")
+    other = page.replace("1003", "1010")
+    fetcher = FakeFetcher({1003: page, 1010: other})
+    found, not_found = dbvpg.crawl_missing(fetcher, {"1003"}, 1002, 1012)
+    assert [r["strain_id"] for r in found] == ["1010"]
+    assert 1003 not in not_found and 1010 not in not_found
+    assert len(not_found) == 9  # 11 IDs in range, minus the known 1003 and the found 1010
+
+
+def test_record_without_taxon_name_is_kept():
+    page = ("<html><body><div>Taxon Name</div><div>Accession number</div> <div>8036</div>"
+            "<div>Restrictions on use</div><div>empty</div><div>GMO</div><div>empty</div>"
+            "<div>Jpapers</div><div>Nessun jpaper collegato.</div></body></html>")
+    rec = dbvpg.parse_record(page, 8036)
+    assert rec["strain_id"] == "8036"
+    assert rec["name"] == ""
+    assert rec["restrictions_on_use"] == "" and rec["gmo"] == ""

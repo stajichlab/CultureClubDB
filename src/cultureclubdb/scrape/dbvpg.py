@@ -1,5 +1,7 @@
 """DBVPG (Dipartimento di Scienze Agrarie, Alimentari e Ambientali, Università di Perugia) yeast catalogue -> collections/dbvpg/dbvpg.csv.
 
+Modes: cards (default); detail; missing (fetch only the IDs the cards do not cover, to add the strains the search misses).
+
 Default mode (cards): the empty-keyword search at https://dbvpg.unipg.it/en/search-results/?pagenumber=N returns the
 result cards, 30 a page (about 240 requests). Each card gives the accession number, taxon name and synonyms, and the record
 link. The other fields (form of supply, restrictions, Nagoya conditions, risk group, GMO) are only on the detail pages, so
@@ -41,7 +43,7 @@ LABELS = {
     "Risk Group": "risk_group",
     "GMO": "gmo",
 }
-PLACEHOLDERS = {"", "-", "n/a", "na", "none", "unknown"}
+PLACEHOLDERS = {"", "-", "n/a", "na", "none", "unknown", "empty"}
 
 
 def _tokens(page):
@@ -70,8 +72,9 @@ def parse_record(page, requested_id):
             i += 2
         else:
             i += 1
-    if "strain_id" not in found or "name" not in found:
-        raise ValueError(f"DBVPG detail page {requested_id}: expected fields missing (layout changed?)")
+    if "strain_id" not in found:
+        raise ValueError(f"DBVPG detail page {requested_id}: no accession number (layout changed?)")
+    found.setdefault("name", "")  # a strain can have no taxon name on the site
     if found["strain_id"] != str(requested_id):
         raise ValueError(f"DBVPG detail page {requested_id} shows accession {found['strain_id']}")
     rec = {c: found.get(c, "") for c in COLUMNS if c != "record_url"}
@@ -164,6 +167,23 @@ def crawl(fetcher, lo=DEFAULT_LO, hi=DEFAULT_HI):
     return rows
 
 
+def crawl_missing(fetcher, known_ids, lo=DEFAULT_LO, hi=DEFAULT_HI):
+    """Fetch the detail page of every ID in lo..hi that is not already known (from the cards). Returns (found, not_found).
+
+    found: full records (every detail field) for IDs that are strains; not_found: the IDs whose page is a "not found" page.
+    """
+    found, not_found = [], []
+    for n in range(lo, hi + 1):
+        if str(n) in known_ids:
+            continue
+        rec = parse_record(fetcher.get(BASE.format(n)), n)
+        if rec:
+            found.append(rec)
+        else:
+            not_found.append(n)
+    return found, not_found
+
+
 def write_csv(rows, path):
     Path(path).parent.mkdir(parents=True, exist_ok=True)
     with open(path, "w", newline="", encoding="utf-8") as fh:
@@ -178,8 +198,9 @@ def main(argv=None):
     ap.add_argument("--out", required=True)
     ap.add_argument("--lo", type=int, default=DEFAULT_LO)
     ap.add_argument("--hi", type=int, default=DEFAULT_HI)
-    ap.add_argument("--mode", choices=["cards", "detail"], default="cards",
-                    help="cards: the search results (about 240 pages, default); detail: every detail page by ID (about 11,000)")
+    ap.add_argument("--mode", choices=["cards", "detail", "missing"], default="cards",
+                    help="cards: the search results (about 240 pages, default); detail: every detail page by ID (about 11,000); "
+                         "missing: detail pages only for IDs in lo..hi that are not in the existing --out file (the card set)")
     ap.add_argument("--refresh", action="store_true", help="ignore cached pages and request them again")
     ap.add_argument("--delay", type=float, default=1.5)
     a = ap.parse_args(argv)
@@ -188,7 +209,14 @@ def main(argv=None):
         for old in Path(a.cache).glob("*.html"):
             old.unlink()
     try:
-        rows = crawl_cards(f) if a.mode == "cards" else crawl(f, a.lo, a.hi)
+        if a.mode == "missing":
+            existing = list(csv.DictReader(open(a.out, encoding="utf-8")))
+            known = {r["strain_id"] for r in existing}
+            found, not_found = crawl_missing(f, known, a.lo, a.hi)
+            print(f"{len(found)} records not in the cards; {len(not_found)} IDs are not-found pages", file=sys.stderr)
+            rows = [{c: r.get(c, "") for c in COLUMNS} for r in existing] + found
+        else:
+            rows = crawl_cards(f) if a.mode == "cards" else crawl(f, a.lo, a.hi)
     except (Blocked, RuntimeError, ValueError) as e:
         print(str(e), file=sys.stderr)
         return 2
