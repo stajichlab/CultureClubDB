@@ -17,6 +17,25 @@ ACK = "Microbial strains used in this work were provided by the USDA-ARS Culture
 COLLECTION = {"nrrl_fungi": "fungi", "nrrl_prokaryote": "prokaryote", "nrrl_patent": "patent"}
 
 
+def public_collections(collections_dir):
+    """The collections whose MANIFEST.yaml entry says public: true. A collection with no entry, or public: false, is left out."""
+    import yaml
+    manifest = Path(collections_dir).parent / "MANIFEST.yaml"
+    flags = {}
+    if manifest.exists():
+        for src in (yaml.safe_load(manifest.read_text()) or {}).get("sources", []):
+            if "id" in src:
+                flags[src["id"]] = bool(src.get("public"))
+    kept = []
+    for coll in load_collections(collections_dir):
+        cid = coll["meta"]["id"]
+        if flags.get(cid):
+            kept.append(coll)
+        else:
+            print(f"not exported (manifest public is not true): {cid}", file=sys.stderr)
+    return kept
+
+
 def export(build_dir, out_dir, collections_dir=None):
     b, out = Path(build_dir), Path(out_dir)
     recs = json.loads((b / "strains.json").read_text())
@@ -49,7 +68,7 @@ def export(build_dir, out_dir, collections_dir=None):
             row["st"] = st
         rows.append(row)
     extra_sources = []
-    for coll in load_collections(collections_dir) if collections_dir else []:
+    for coll in public_collections(collections_dir) if collections_dir else []:
         m = coll["meta"]
         idx = len(srcs) + len(extra_sources)
         rows.extend(site_rows(coll, idx))

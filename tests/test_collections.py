@@ -90,6 +90,7 @@ def test_export_appends_collections(tmp_path):
     from cultureclubdb.export_site import export
     rows = fgsc.crawl(PoliteFetcher(tmp_path / "c", delay=0, opener=opener([])))
     root = make_collection(tmp_path / "coll", rows)
+    (tmp_path / "MANIFEST.yaml").write_text("sources:\n  - id: fgsc\n    public: true\n")
     b = tmp_path / "build"
     b.mkdir()
     (b / "strains.json").write_text(json.dumps([{"accession": "NRRL:1", "prefix": "", "number": 1, "suffix": "", "name": "Absidia anomala", "group": "public", "sources": ["nrrl_fungi"], "aliases": []}]))
