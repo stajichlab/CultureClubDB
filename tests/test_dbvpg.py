@@ -107,3 +107,13 @@ def test_crawl_missing_fetches_only_unknown_ids():
     assert [r["strain_id"] for r in found] == ["1010"]
     assert 1003 not in not_found and 1010 not in not_found
     assert len(not_found) == 9  # 11 IDs in range, minus the known 1003 and the found 1010
+
+
+def test_record_without_taxon_name_is_kept():
+    page = ("<html><body>Yeast card Taxon Name <div>Accession number</div> <div>8036</div>"
+            "<div>Restrictions on use</div><div>empty</div><div>GMO</div><div>empty</div>"
+            "<div>Jpapers</div><div>Nessun jpaper collegato.</div></body></html>")
+    rec = dbvpg.parse_record(page, 8036)
+    assert rec["strain_id"] == "8036"
+    assert rec["name"] == ""
+    assert rec["restrictions_on_use"] == "" and rec["gmo"] == ""

@@ -43,7 +43,7 @@ LABELS = {
     "Risk Group": "risk_group",
     "GMO": "gmo",
 }
-PLACEHOLDERS = {"", "-", "n/a", "na", "none", "unknown"}
+PLACEHOLDERS = {"", "-", "n/a", "na", "none", "unknown", "empty"}
 
 
 def _tokens(page):
@@ -72,8 +72,9 @@ def parse_record(page, requested_id):
             i += 2
         else:
             i += 1
-    if "strain_id" not in found or "name" not in found:
-        raise ValueError(f"DBVPG detail page {requested_id}: expected fields missing (layout changed?)")
+    if "strain_id" not in found:
+        raise ValueError(f"DBVPG detail page {requested_id}: no accession number (layout changed?)")
+    found.setdefault("name", "")  # a strain can have no taxon name on the site
     if found["strain_id"] != str(requested_id):
         raise ValueError(f"DBVPG detail page {requested_id} shows accession {found['strain_id']}")
     rec = {c: found.get(c, "") for c in COLUMNS if c != "record_url"}
