@@ -59,3 +59,24 @@ def test_export_adds_nc_and_pb_to_matched_strains(tmp_path):
     assert recs["NRRL:1"]["nc"][0]["g"] == "GCA_000001.1"
     assert recs["NRRL:1"]["pb"] == ["SAMN9"]
     assert "nc" not in recs["NRRL:2"] and "pb" not in recs["NRRL:2"]
+
+
+def test_run_table_loads_run_accessions_without_strategy():
+    from cultureclubdb.ncbi_xref import load_runs
+    table = ["accession\truns\n", "NRRL:1\tSRR1|WGS;ERR2|WGS\n", "NRRL:2\t\n"]
+    assert load_runs(table) == {"NRRL:1": ["SRR1", "ERR2"]}
+
+
+def test_export_adds_sr_for_strains_with_runs(tmp_path):
+    from cultureclubdb.export_site import export
+    b = tmp_path / "build"
+    b.mkdir()
+    (b / "strains.json").write_text(json.dumps([
+        {"accession": "NRRL:1", "prefix": "", "number": 1, "suffix": "", "name": "Fusarium graminearum", "group": "public", "sources": ["nrrl_fungi"], "aliases": []}]))
+    (b / "manifest.json").write_text(json.dumps({"built_utc": "2026-01-01T00:00:00+00:00", "by_group": {"public": 1},
+                                                 "sources": {"nrrl_fungi": {"file": "f.xlsx", "sha256": "0" * 64, "rows_used": 1}}}))
+    runs = tmp_path / "runs.tsv"
+    runs.write_text("accession\truns\nNRRL:1\tSRR1|WGS\n")
+    export(b, tmp_path / "out", None, None, None, runs)
+    rec = json.loads((tmp_path / "out" / "site.json").read_text())["recs"][0]
+    assert rec["sr"] == ["SRR1"]

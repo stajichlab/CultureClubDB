@@ -4,7 +4,8 @@
     python -m cultureclubdb.ncbi_xref genomes.jsonl           # prints the number of strain names indexed
 
 The PopSeq match table (accession, biosamples; tab-separated, biosamples ';'-joined) comes from a read of PopSeq's
-BioSample shards by the same name rule. It adds a `pb` list to each strain it matches.
+BioSample shards by the same name rule. It adds a `pb` list to each strain it matches. The run table (accession, runs)
+comes from PopSeq's run-info shards and adds an `sr` list of SRA run accessions.
 
 The export (export_site.py) takes the genome summary and the PopSeq table as optional arguments and adds an `nc` list
 to each strain it can match: [{"g": genome accession, "l": assembly level, "o": NCBI organism, "b": BioSample accession}].
@@ -57,6 +58,16 @@ def load_popseq(lines):
         parts = line.rstrip("\n").split("\t")
         if len(parts) == 2 and parts[0] != "accession" and parts[1]:
             out[parts[0]] = parts[1].split(";")
+    return out
+
+
+def load_runs(lines):
+    """-> dict accession -> [SRA run accessions], from the PopSeq run table (accession, runs; 'RUN|STRATEGY' ';'-joined)."""
+    out = {}
+    for line in lines:
+        parts = line.rstrip("\n").split("\t")
+        if len(parts) == 2 and parts[0] != "accession" and parts[1]:
+            out[parts[0]] = [item.split("|")[0] for item in parts[1].split(";")]
     return out
 
 

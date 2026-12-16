@@ -166,6 +166,17 @@
           (g.b ? ' &middot; <a href="https://www.ncbi.nlm.nih.gov/biosample/' + encodeURIComponent(g.b) + '">' + esc(g.b) + "</a>" : "") + "</li>";
       }).join("") + "</ul>"]);
     }
+    if (r.sr && r.sr.length) {
+      out.push(["SRA runs (PopSeq)", '<ul class="plain">' + r.sr.map(function (x) {
+        return '<li><a href="https://www.ncbi.nlm.nih.gov/sra/' + encodeURIComponent(x) + '">' + esc(x) + "</a></li>";
+      }).join("") + "</ul>"]);
+    }
+    if (r.pb && r.pb.length && !(r.sr && r.sr.length)) {
+      // No SRA run in PopSeq: link the BioSample's nucleotide records instead.
+      out.push(["Nucleotide records (BioSample)", r.pb.map(function (b) {
+        return '<a href="https://www.ncbi.nlm.nih.gov/nuccore/?term=' + encodeURIComponent(b) + '">' + esc(b) + "</a>";
+      }).join("; ")]);
+    }
     if (r.pb && r.pb.length) {
       out.push(["Sequenced BioSample (PopSeq, matched by strain name)", '<ul class="plain">' + r.pb.map(function (b) {
         return '<li><a href="https://www.ncbi.nlm.nih.gov/biosample/' + encodeURIComponent(b) + '">' + esc(b) + "</a></li>";
