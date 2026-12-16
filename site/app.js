@@ -35,14 +35,14 @@
     var cols = [];
     COLS.forEach(function (c) { if ($("f-" + c).checked) cols.push(c); });
     var all = cols.length === COLS.length;
-    return { internal: $("f-internal").checked, typeOnly: $("f-type").checked, collections: all ? [] : (cols.length ? cols : ["none"]) };
+    return { internal: $("f-internal").checked, typeOnly: $("f-type").checked, genomeOnly: $("f-genome").checked, collections: all ? [] : (cols.length ? cols : ["none"]) };
   }
   function readHash() {
     var h = location.hash.replace(/^#/, "");
     var m = /^\/strain\/(.+)$/.exec(h);
     if (m) return { view: "strain", slug: decodeURIComponent(m[1]) };
     var qs = new URLSearchParams(h.replace(/^\/?\??/, ""));
-    return { view: "search", q: qs.get("q") || "", off: parseInt(qs.get("o") || "0", 10) || 0, internal: qs.get("int") === "1", type: qs.get("type") === "1", cols: qs.get("col") };
+    return { view: "search", q: qs.get("q") || "", off: parseInt(qs.get("o") || "0", 10) || 0, internal: qs.get("int") === "1", type: qs.get("type") === "1", genome: qs.get("gen") === "1", cols: qs.get("col") };
   }
   function writeHash() {
     var p = new URLSearchParams();
@@ -51,18 +51,19 @@
     var f = filters();
     if (f.internal) p.set("int", "1");
     if (f.typeOnly) p.set("type", "1");
+    if (f.genomeOnly) p.set("gen", "1");
     if (f.collections.length) p.set("col", f.collections.join(","));
     var h = "#/?" + p.toString();
     if (location.hash !== h) history.replaceState(null, "", h);
   }
   function applyFromHash(h) {
     $("q").value = h.q; state.q = h.q; state.off = h.off;
-    $("f-internal").checked = h.internal; $("f-type").checked = h.type;
+    $("f-internal").checked = h.internal; $("f-type").checked = h.type; $("f-genome").checked = h.genome;
     var cols = h.cols ? h.cols.split(",") : COLS;
     COLS.forEach(function (c) { $("f-" + c).checked = cols.indexOf(c) >= 0; });
   }
 
-  var TCOLS = [["acc", "Accession"], ["name", "Name"], ["type", "Type strain"], ["source", "Source collection"], ["country", "Country"], ["date", "Accession date"]];
+  var TCOLS = [["acc", "Accession"], ["name", "Name"], ["type", "Type strain"], ["genome", "Genome"], ["source", "Source collection"], ["country", "Country"], ["date", "Accession date"]];
   function sourceLabel(x) {
     var src = meta && meta.sources && meta.sources[x];
     return src ? (src.label || src.collection) : "";
@@ -72,7 +73,7 @@
     var acc = '<a class="acc" href="#/strain/' + slugOf(r) + '"' + (item.why && item.why !== "name/text" ? ' title="' + esc(item.why) + '"' : "") + ">" + esc(label(r)) + "</a>";
     if (r.g) acc += ' <span class="chip internal">NRRL 2014 internal</span>';
     var src = (r.s || []).map(sourceLabel).filter(Boolean).join(", ");
-    return "<tr><td>" + acc + "</td><td>" + esc(r.n || "") + "</td><td>" + (r.ty === "YES" ? "Yes" : "") + "</td><td>" +
+    return "<tr><td>" + acc + "</td><td>" + esc(r.n || "") + "</td><td>" + (r.ty === "YES" ? "Yes" : "") + "</td><td>" + (r.nc && r.nc.length ? "Yes" : "") + "</td><td>" +
       esc(src) + "</td><td>" + esc(r.c || "") + "</td><td>" + esc(r.d || "") + "</td></tr>";
   }
   function tableHtml(page) {
@@ -241,7 +242,7 @@
   window.addEventListener("hashchange", function () { if (ready) route(); });
   $("searchform").addEventListener("submit", function (ev) { ev.preventDefault(); state.q = $("q").value; state.off = 0; runSearch(); });
   ["f-fungi", "f-prokaryote", "f-patent"].forEach(function (id) { $(id).addEventListener("change", function () { updateSourceSummary(); state.off = 0; runSearch(); }); });
-  ["f-type", "f-internal"].forEach(function (id) { $(id).addEventListener("change", function () { state.off = 0; runSearch(); }); });
+  ["f-type", "f-genome", "f-internal"].forEach(function (id) { $(id).addEventListener("change", function () { state.off = 0; runSearch(); }); });
   updateSourceSummary();
   var t; $("q").addEventListener("input", function () { clearTimeout(t); t = setTimeout(function () { state.q = $("q").value; state.off = 0; runSearch(); }, 150); });
   worker.postMessage({ type: "init", url: DATA_URL });

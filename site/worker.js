@@ -73,6 +73,7 @@ const SORT_KEYS = {
   acc: (r) => r.a,
   name: (r) => r.n,
   type: (r) => (r.ty === "YES" ? "1" : "0"),
+  genome: (r) => (r.nc && r.nc.length ? "1" : "0"),
   source: (r) => (r.s && r.s.length && D.meta.sources[r.s[0]] ? D.meta.sources[r.s[0]].label || D.meta.sources[r.s[0]].collection : ""),
   country: (r) => r.c,
   date: (r) => r.d,
@@ -91,6 +92,7 @@ function sortIds(ids, key, dir) {
 function passes(r, f) {
   if (r.g === 1 && !f.internal) return false;
   if (f.typeOnly && r.ty !== "YES") return false;
+  if (f.genomeOnly && !(r.nc && r.nc.length)) return false;
   if (f.collections && f.collections.length) {
     const cs = r.s.map((i) => sourceCollection[i]);
     if (!cs.some((c) => f.collections.includes(c))) return false;
@@ -133,7 +135,7 @@ function search(q, f) {
 
 const tsv = (v) => String(v ?? "").replace(/[\t\r\n]+/g, " ");
 function exportTsv(ids) {
-  const cols = ["accession", "name", "old_names", "taxonomy_synonyms", "aliases", "type_strain", "risk_group", "source", "accession_date", "substrate", "location_detail", "country", "optimum_temp", "media", "collections", "group"];
+  const cols = ["accession", "name", "old_names", "taxonomy_synonyms", "aliases", "type_strain", "risk_group", "source", "accession_date", "substrate", "location_detail", "country", "optimum_temp", "media", "collections", "group", "ncbi_genome_accessions"];
   const lines = [
     "# CultureClubDB export. Built " + D.meta.built_utc + ". " + D.meta.acknowledgement,
     "# Source catalogs: " + D.meta.sources.filter((s) => s.public).map((s) => s.file + " sha256:" + s.sha256.slice(0, 12)).join("; "),
@@ -143,7 +145,7 @@ function exportTsv(ids) {
     const r = D.recs[i];
     const syn = r.t && D.taxa[r.t] ? D.taxa[r.t][1] : [];
     lines.push([r.a, r.n, (r.o || []).join(";"), syn.join(";"), (r.al || []).join(";"), r.ty, r.rg, r.so, r.d, r.su, r.lo, r.c, r.tp, r.me,
-      [...new Set(r.s.map((x) => sourceCollection[x]))].join(";"), r.g ? "internal" : "public"].map(tsv).join("\t"));
+      [...new Set(r.s.map((x) => sourceCollection[x]))].join(";"), r.g ? "internal" : "public", (r.nc || []).map((x) => x.g).join(";")].map(tsv).join("\t"));
   }
   return lines.join("\n") + "\n";
 }
