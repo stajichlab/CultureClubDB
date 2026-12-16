@@ -110,7 +110,7 @@ def test_crawl_missing_fetches_only_unknown_ids():
 
 
 def test_record_without_taxon_name_is_kept():
-    page = ("<html><body>Yeast card Taxon Name <div>Accession number</div> <div>8036</div>"
+    page = ("<html><body><div>Taxon Name</div><div>Accession number</div> <div>8036</div>"
             "<div>Restrictions on use</div><div>empty</div><div>GMO</div><div>empty</div>"
             "<div>Jpapers</div><div>Nessun jpaper collegato.</div></body></html>")
     rec = dbvpg.parse_record(page, 8036)
