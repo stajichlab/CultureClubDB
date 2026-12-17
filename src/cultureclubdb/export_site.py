@@ -12,7 +12,7 @@ from pathlib import Path
 
 from .build import load_registry
 from .collections import load_collections, site_rows
-from .ncbi_xref import load_genomes, load_popseq, load_runs, ncbi_field
+from .ncbi_xref import load_genomes, load_popseq, load_runs, ncbi_field, norm
 
 ACK = "Microbial strains used in this work were provided by the USDA-ARS Culture Collection (NRRL)."
 COLLECTION = {"nrrl_fungi": "fungi", "nrrl_prokaryote": "prokaryote", "nrrl_patent": "patent"}
@@ -85,14 +85,22 @@ def export(build_dir, out_dir, collections_dir=None, ncbi_genomes=None, popseq_m
             "taxonomy": manifest.get("taxonomy", {}).get("names_dmp", {}), "acknowledgement": ACK,
             "exclude_nonpublic": manifest.get("exclude_nonpublic", False),
             "codes": {c: n for c, n in load_registry()}}
+    dropped = renamed = 0
     for row in rows:
-        nc = ncbi_field(row["a"], genome_index)
+        nc = ncbi_field(row["a"], genome_index, row.get("t"), row.get("n", ""))
+        raw = (genome_index or {}).get(norm(row["a"])) or []
+        if raw and not nc:
+            dropped += 1
         if nc:
+            renamed += sum(1 for g in nc if g.get("tc") == "renamed")
             row["nc"] = nc
         if row["a"] in popseq:
             row["pb"] = popseq[row["a"]]
         if runs.get(row["a"]):
             row["sr"] = runs[row["a"]]
+    if genome_index is not None:
+        print(f"genome matches: {dropped} strain(s) had only different-genus genomes and were not linked; "
+              f"{renamed} genome link(s) have a renamed species (tc=renamed) for review", file=sys.stderr)
     out.mkdir(parents=True, exist_ok=True)
     (out / "site.json").write_text(json.dumps({"meta": meta, "taxa": taxa, "recs": rows}, ensure_ascii=False, separators=(",", ":")))
     return meta

@@ -80,3 +80,37 @@ def test_export_adds_sr_for_strains_with_runs(tmp_path):
     export(b, tmp_path / "out", None, None, None, runs)
     rec = json.loads((tmp_path / "out" / "site.json").read_text())["recs"][0]
     assert rec["sr"] == ["SRR1"]
+
+
+def test_dot_in_cbs_number_is_part_of_the_name():
+    assert norm("CBS 109.27") != norm("CBS 10927")
+    index = load_genomes([json.dumps({"accession": "GCA_9.1", "organism": {"organism_name": "Pseudozyma thailandica",
+                                                                     "infraspecific_names": {"strain": "CBS 10006"}},
+                                       "assembly_info": {"assembly_level": "Scaffold"}}) + "\n"])
+    assert ncbi_field("CBS:100.06", index) is None
+    assert ncbi_field("CBS:10006", index) is not None
+    assert norm("NRRL Y-1234") == norm("NRRL_Y1234") == norm("NRRL:Y-1234")
+
+
+def test_taxon_check_outcomes():
+    from cultureclubdb.ncbi_xref import taxon_check
+    assert taxon_check("4932", "4932", "Saccharomyces cerevisiae") == "ok"
+    assert taxon_check("", "4932", "Saccharomyces cerevisiae", "Saccharomyces cerevisiae") == "unknown"
+    # same genus, different taxid: a renamed or merged species, flagged for review
+    assert taxon_check("111", "222", "Candida albicans", "Candida albicans old") == "renamed"
+    # different genus: the name match is wrong
+    assert taxon_check("111", "222", "Aspergillus niger", "Penicillium chrysogenum") == "mismatch"
+
+
+def test_mismatched_genus_is_not_linked_and_renamed_is_flagged():
+    index = load_genomes([json.dumps({"accession": "GCA_7.1", "organism": {"organism_name": "Pseudozyma thailandica", "tax_id": 555,
+                                                                     "infraspecific_names": {"strain": "CBS 10006"}},
+                                       "assembly_info": {"assembly_level": "Scaffold"}}) + "\n",
+                          json.dumps({"accession": "GCA_8.1", "organism": {"organism_name": "Candida albicans", "tax_id": 900,
+                                                                     "infraspecific_names": {"strain": "NRRL 5"}},
+                                       "assembly_info": {"assembly_level": "Scaffold"}}) + "\n"])
+    # a record named Pseudozyma with a different taxid: its genome is a different genus, so not linked
+    assert ncbi_field("CBS:10006", index, "111", "Absidia glauca") is None
+    hits = ncbi_field("NRRL:5", index, "123", "Candida parapsilosis")
+    assert hits and hits[0]["tc"] == "renamed"
+    assert ncbi_field("NRRL:5", index, "900", "Candida albicans")[0]["tc"] == "ok"
