@@ -80,3 +80,13 @@ def test_export_adds_sr_for_strains_with_runs(tmp_path):
     export(b, tmp_path / "out", None, None, None, runs)
     rec = json.loads((tmp_path / "out" / "site.json").read_text())["recs"][0]
     assert rec["sr"] == ["SRR1"]
+
+
+def test_dot_in_cbs_number_is_part_of_the_name():
+    assert norm("CBS 109.27") != norm("CBS 10927")
+    index = load_genomes([json.dumps({"accession": "GCA_9.1", "organism": {"organism_name": "Pseudozyma thailandica",
+                                                                     "infraspecific_names": {"strain": "CBS 10006"}},
+                                       "assembly_info": {"assembly_level": "Scaffold"}}) + "\n"])
+    assert ncbi_field("CBS:100.06", index) is None
+    assert ncbi_field("CBS:10006", index) is not None
+    assert norm("NRRL Y-1234") == norm("NRRL_Y1234") == norm("NRRL:Y-1234")

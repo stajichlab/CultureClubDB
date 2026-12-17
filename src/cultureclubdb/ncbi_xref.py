@@ -10,8 +10,9 @@ comes from PopSeq's run-info shards and adds an `sr` list of SRA run accessions.
 The export (export_site.py) takes the genome summary and the PopSeq table as optional arguments and adds an `nc` list
 to each strain it can match: [{"g": genome accession, "l": assembly level, "o": NCBI organism, "b": BioSample accession}].
 
-Matching is by name only. The collection code and number are joined and normalised (spaces, underscores, colons
-and other punctuation removed, upper case), so "NRRL 1", "NRRL_1" and "NRRL:1" all match. A number on its own never
+Matching is by name only. The collection code and number are joined and normalised (spaces, underscores, colons and
+hyphens removed, upper case; dots kept), so "NRRL 1", "NRRL_1" and "NRRL:1" all match, but "CBS 109.27" and "CBS 10927"
+do not. A number on its own never
 matches: that gave many false hits for FGSC, ARSEF and DBVPG. A match means the NCBI record names that strain; it
 does not confirm the sequence is from the same culture.
 """
@@ -22,7 +23,9 @@ from collections import defaultdict
 
 
 def norm(s):
-    return re.sub(r"[^A-Z0-9]", "", str(s).upper())
+    """Upper case, with spaces, underscores, colons and hyphens removed. Dots are kept: in CBS numbers 'CBS 109.27' and
+    'CBS 10927' are different strains (NCBI has 'CBS 10006' for Pseudozyma thailandica, not for Absidia glauca 100.06)."""
+    return re.sub(r"[\s_:\-]", "", str(s).upper())
 
 
 def load_genomes(lines):
