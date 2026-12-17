@@ -1,4 +1,4 @@
-"""Phaff Yeast Culture Collection (UC Davis) online catalogue via its public API -> collections/phaff_online/phaff_online.csv.
+"""Phaff Yeast Culture Collection (UC Davis) online catalogue via its public API -> collections/phaff/sources/online_catalogue.csv.
 
 The search page at https://phaffcollection.ucdavis.edu/search-online-ordering uses a client-side Vue app that loads the full
 collection via a single public GET request to https://web.bftv.ucdavis.edu/phaff/get-records.php. This fetcher retrieves the
@@ -6,7 +6,7 @@ JSON dataset politely (one single request, cached, with an identifying User-Agen
 (which are tracked separately in collections/phaff from the collection's spreadsheet), cleans whitespace and placeholders,
 merges duplicate strain entries, and outputs sorted CSV.
 
-    python -m cultureclubdb.scrape phaff_fetch --cache raw/phaff --out collections/phaff_online/phaff_online.csv
+    python -m cultureclubdb.scrape phaff_fetch --cache raw/phaff --out collections/phaff/sources/online_catalogue.csv
 """
 import argparse
 import csv

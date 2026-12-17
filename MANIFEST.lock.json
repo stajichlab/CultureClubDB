@@ -56,11 +56,7 @@
   "sha256": "7a2ac609aa19e0fcbc707edf21f09041e03e00212a43c92a865b41a3e9c33ba1"
  },
  "phaff": {
-  "rows": 760,
-  "sha256": "d5184b0b2f423b428e134b2b853cfcc37331bb8e0ef5435e81080dbd8eefca86"
- },
- "phaff_online": {
-  "rows": 9745,
-  "sha256": "5039b32123bdf6a6becf0f1119092145703897c3fbaa7afefd87bab84526cc37"
+  "rows": 10505,
+  "sha256": "93d94d838e38fc40402afae3d2cc3b696330ba8b29090caa5fb9269865533e06"
  }
 }

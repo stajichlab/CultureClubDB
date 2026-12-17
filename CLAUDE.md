@@ -3,7 +3,7 @@
 Project conventions for working in this repo. The user's global rules (`~/.claude/CLAUDE.md`) also apply: heavy compute goes to the HPCC, one-off work goes in a named folder, temp files go to `$SCRATCH`, and metadata for public sequencing data lives in PopSeq.
 
 ## What the repo holds
-- `collections/<id>/`: one directory per culture collection, with `collection.yaml` (id, label, links, column roles, `extra` labels, a `source` line) and the collection CSV. Current: `arsef`, `czeum`, `fgsc`, `ginco`, `phaff` (Saccharomyces spreadsheet), `phaff_online` (Phaff online-ordering results, Rhodotorula so far), `cbs` (config only).
+- `collections/<id>/`: one directory per culture collection, with `collection.yaml` (id, label, links, column roles, `extra` labels, a `source` line) and the collection CSV. Current: `arsef`, `czeum`, `fgsc`, `ginco`, `phaff` (all genera: Saccharomyces spreadsheet + online catalogue, merged by `phaff_combine`), `cbs` (config only).
 - `MANIFEST.yaml`: hand-edited record of every source (method, owner, landing page, files and retrieval dates, refresh steps, terms, contact, notes). `MANIFEST.lock.json`: row count and sha256 of each collection CSV, written by a program.
 - `src/cultureclubdb/scrape/`: one module per source. `python -m cultureclubdb.scrape <module> ...` dispatches to them.
 - `tests/`: pytest. Fixtures are small and in `tests/fixtures/`; tests never depend on files on the laptop Desktop or the HPCC.

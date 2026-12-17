@@ -182,38 +182,22 @@ sources:
     contact: Westerdijk Institute collection staff
     notes: "Same route and headers as cbs (filamentous). Organism filter Yeast = StateIndex 2 in the search payload. Every export column is kept."
   - id: phaff
-    label: Phaff Yeast Culture Collection (UC Davis), Saccharomyces strains in UCDFST
-    status: in-use
-    public: true
-    method: spreadsheet
-    owner: Phaff Yeast Culture Collection, University of California Davis
-    landing: https://phaffcollection.ucdavis.edu/
-    data_file: collections/phaff/phaff.csv
-    files:
-      - {name: "Saccharomyces in UCDFST Jan 2026 v2.xlsx", url: "https://phaffcollection.ucdavis.edu/sites/g/files/dgvnsk7181/files/media/documents/Saccharomyces%20in%20UCDFST%20Jan%202026%20v2.xlsx", published: "2026-01-21", retrieved: "2026-12-02", note: "published date = server Last-Modified"}
-    command: python -m cultureclubdb.scrape phaff_xlsx --xlsx FILE --out collections/phaff/phaff.csv
-    cadence: on demand (the file name carries its month, so check the landing page for a newer version)
-    refresh: download the new spreadsheet (one request), run the command, python tools/manifest.py update
-    terms: not stated on the file page; owner requested inclusion (2026-12-02). The sheet's Ownership column (owned or not owned by UCD/UC) is shown on each strain.
-    contact: Phaff Collection curators
-    notes: only Saccharomyces is in this file; other genera of the collection are in the phaff_online source.
-
-  - id: phaff_online
-    label: "Phaff Yeast Culture Collection (UC Davis), online catalogue, non-Saccharomyces strains (9745 strains)"
+    label: "Phaff Yeast Culture Collection (UC Davis), all genera (10,505 strains: Saccharomyces and non-Saccharomyces)"
     status: in-use
     public: true
     method: scrape
     owner: Phaff Yeast Culture Collection, University of California Davis
-    landing: https://phaffcollection.ucdavis.edu/search-online-ordering
-    data_file: collections/phaff_online/phaff_online.csv
+    landing: https://phaffcollection.ucdavis.edu/
+    data_file: collections/phaff/phaff.csv
     files:
-      - {name: "Phaff online database records JSON", url: "https://web.bftv.ucdavis.edu/phaff/get-records.php", retrieved: "2026-12-14", note: "public REST endpoint queried by the search page; fetched politely in a single request"}
-    command: python -m cultureclubdb.scrape phaff_fetch --cache raw/phaff --out collections/phaff_online/phaff_online.csv
-    cadence: on demand (the database updates periodically; rerun with --refresh)
-    refresh: rerun the command with --refresh, then python tools/manifest.py update
-    terms: not stated on the search page. Owner requested inclusion (2026-12-02).
+      - {name: "Saccharomyces in UCDFST Jan 2026 v2.xlsx", url: "https://phaffcollection.ucdavis.edu/sites/g/files/dgvnsk7181/files/media/documents/Saccharomyces%20in%20UCDFST%20Jan%202026%20v2.xlsx", published: "2026-01-21", retrieved: "2026-12-02", note: "published date = server Last-Modified; stored as collections/phaff/sources/saccharomyces_spreadsheet.csv"}
+      - {name: "Phaff online database records JSON", url: "https://web.bftv.ucdavis.edu/phaff/get-records.php", retrieved: "2026-12-14", note: "public REST endpoint queried by the search page; one request; stored as collections/phaff/sources/online_catalogue.csv"}
+    command: python -m cultureclubdb.scrape phaff_xlsx --xlsx FILE --out collections/phaff/sources/saccharomyces_spreadsheet.csv; python -m cultureclubdb.scrape phaff_fetch --cache raw/phaff --out collections/phaff/sources/online_catalogue.csv; python -m cultureclubdb.scrape phaff_combine --saccharomyces collections/phaff/sources/saccharomyces_spreadsheet.csv --online collections/phaff/sources/online_catalogue.csv --out collections/phaff/phaff.csv
+    cadence: on demand (the spreadsheet file name carries its month; the online database updates periodically)
+    refresh: fetch the new spreadsheet and/or rerun phaff_fetch --refresh, then rerun phaff_combine, then python tools/manifest.py update
+    terms: "owner requested inclusion (2026-12-02); not stated on the file or search pages. The sheet's Ownership column is shown on each strain."
     contact: Phaff Collection curators
-    notes: 9745 strains in 268 genera. Saccharomyces is excluded here because the spreadsheet source has it. Fetched from the collection's public records API (web.bftv.ucdavis.edu/phaff/get-records.php) that powers the search page. All 16 fields including origin, habitat, deposit history, and dates are preserved.
+    notes: "Saccharomyces strains come from the spreadsheet; other genera from the online catalogue. Each strain row has a catalogue column saying which source it came from. Formerly two sources (phaff, phaff_online), merged into one collection."
   - id: ginco
     label: Canadian Collection of Arbuscular Mycorrhizal Fungi (CCAMF), GINCO in vitro collection (DAOMC numbers)
     status: in-use

@@ -1,7 +1,7 @@
-"""Phaff Yeast Culture Collection (UC Davis, UCDFST) from its published spreadsheet -> collections/phaff/phaff.csv.
+"""Phaff Yeast Culture Collection (UC Davis, UCDFST) from its published spreadsheet -> collections/phaff/sources/saccharomyces_spreadsheet.csv.
 
 The collection publishes "Saccharomyces in UCDFST <month year>.xlsx" on https://phaffcollection.ucdavis.edu/ . Download it by hand or
-with curl (one file), then:  python -m cultureclubdb.scrape phaff_xlsx --xlsx FILE --out collections/phaff/phaff.csv
+with curl (one file), then:  python -m cultureclubdb.scrape phaff_xlsx --xlsx FILE --out collections/phaff/sources/saccharomyces_spreadsheet.csv
 """
 import argparse
 import csv
