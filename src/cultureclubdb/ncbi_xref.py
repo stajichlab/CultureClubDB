@@ -38,7 +38,8 @@ def load_genomes(lines):
         org = r.get("organism") or {}
         info = org.get("infraspecific_names") or {}
         genome = {"g": r.get("accession", ""), "l": (r.get("assembly_info") or {}).get("assembly_level", ""),
-                  "o": org.get("organism_name", ""), "b": ((r.get("assembly_info") or {}).get("biosample") or {}).get("accession", "")}
+                  "o": org.get("organism_name", ""), "t": str(org.get("tax_id", "")),
+                  "b": ((r.get("assembly_info") or {}).get("biosample") or {}).get("accession", "")}
         keys = {norm(info[k]) for k in ("strain", "isolate") if info.get(k)}
         for k in keys:
             if genome not in index[k]:
@@ -46,12 +47,39 @@ def load_genomes(lines):
     return dict(index)
 
 
-def ncbi_field(accession, index):
-    """The `nc` list for one strain accession (e.g. 'CBS:100.06'), or None when nothing matches."""
+def taxon_check(record_taxid, genome_taxid, genome_name, record_name=""):
+    """Compare a strain's taxid with the genome's NCBI taxid.
+
+    'ok': same taxid. 'unknown': the record has no taxid. 'renamed': a different taxid but the same genus, so the
+    species may have been renamed or merged (review it). 'mismatch': different genus, so the name match is wrong.
+    NCBI taxids stay stable when a name changes, which is why the taxid is compared first.
+    """
+    if not record_taxid:
+        return "unknown"
+    if str(record_taxid) == str(genome_taxid):
+        return "ok"
+    rec_genus = (record_name or "").split(" ")[0].lower()
+    gen_genus = (genome_name or "").split(" ")[0].lower()
+    if rec_genus and gen_genus and rec_genus == gen_genus:
+        return "renamed"
+    return "mismatch"
+
+
+def ncbi_field(accession, index, taxid=None, name=""):
+    """The `nc` list for one strain accession (e.g. 'CBS:100.06'), or None when nothing matches.
+
+    With the strain's taxid, genomes whose taxon is a different genus are dropped (counted in the export) and the
+    others carry a `tc` flag: ok, renamed or unknown.
+    """
     if not index:
         return None
-    hits = index.get(norm(accession))
-    return list(hits) if hits else None
+    hits = []
+    for g in index.get(norm(accession)) or []:
+        tc = taxon_check(taxid, g["t"], g["o"], name)
+        if tc == "mismatch":
+            continue
+        hits.append({**g, "tc": tc})
+    return hits or None
 
 
 def load_popseq(lines):
