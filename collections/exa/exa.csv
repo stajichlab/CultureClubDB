@@ -1,0 +1,3 @@
+strain_id,exa_number,name,genus,species,full_name,biosafety_level,taxonomic_status,collected_by_date,isolation_source,locality,sample,species_page,record_url
+46,EXA-46,Halobacterium sp.,Halobacterium,sp.,Halobacterium sp. Elazari-Volcani 1957,1,,,Dead Sea water,IL,,Halobacterium_sp..html,https://catalogue.ex-genebank.com/bt/Halobacterium_sp..html
+47,EXA-47,Haloarcula marismortui,Haloarcula,marismortui,Haloarcula marismortui (ex Volcani 1940) Oren et al. 1990,1,,,Dead Sea water,IL,,Haloarcula_marismortui.html,https://catalogue.ex-genebank.com/bt/Haloarcula_marismortui.html

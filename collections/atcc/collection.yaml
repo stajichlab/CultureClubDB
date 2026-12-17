@@ -1,0 +1,10 @@
+id: atcc
+code: ATCC
+label: American Type Culture Collection (ATCC) Mycology Collection
+home: https://www.atcc.org/microbe-products/mycology
+link: https://www.atcc.org/products/{id}
+csv: atcc.csv
+id_col: strain_id
+name_col: name
+extra: {strain_designation: Strain designation, type_strain: Type strain, biosafety_level: Biosafety level, product_format: Product format, product_type: Product type, depositor: Depositor, isolation_source: Isolation source, country: Country of isolation, derived_from: Derived from, record_url: Record URL}
+source: "the ATCC mycology catalogue (53,000+ products), read from ATCC's Coveo search endpoint by `python -m cultureclubdb.scrape atcc`."

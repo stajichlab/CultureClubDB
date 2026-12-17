@@ -323,3 +323,71 @@ sources:
     terms: "public research catalogue; owner approved public release"
     contact: "Microbial Culture Collection Ex (ex@bf.uni-lj.si, https://www.ex-genebank.com/index.php/en/contact-data-2)"
     notes: "extremophilic fungi collection (salterns, glaciers, deep sea, household appliances). Strains are keyed EXF:ID."
+
+  - id: exb
+    label: "Microbial Culture Collection Ex - Bacteria (EXB), University of Ljubljana (401 strains)"
+    status: in-use
+    public: true
+    method: scrape
+    owner: "Microbial Culture Collection Ex (EXB), University of Ljubljana, Biotechnical Faculty, Slovenia"
+    landing: https://www.ex-genebank.com/index.php/en/bacteria-2
+    data_file: collections/exb/exb.csv
+    files:
+      - {name: "EXB bacteria catalogue (bt_exb_index.html, 107 species pages)", url: "https://catalogue.ex-genebank.com/bt_exb_index.html", retrieved: "2026-12-16", note: "index embedded at ex-genebank.com/index.php/en/bacteria-2; pages cached under --cache"}
+    command: python -m cultureclubdb.scrape exb --cache bench/scrape_cache/exb --out collections/exb/exb.csv
+    cadence: on demand
+    refresh: python -m cultureclubdb.scrape exb --cache bench/scrape_cache/exb --out collections/exb/exb.csv --refresh, then python tools/manifest.py update
+    terms: "public research catalogue; owner approved public release"
+    contact: "Microbial Culture Collection Ex (ex@bf.uni-lj.si, https://www.ex-genebank.com/index.php/en/contact-data-2)"
+    notes: "extremophilic bacteria collection. Strains are keyed EXB:ID. Providencia_sp: link in index is broken on S3 and skipped."
+
+  - id: exa
+    label: "Microbial Culture Collection Ex - Archaea (EXA), University of Ljubljana (2 strains)"
+    status: in-use
+    public: true
+    method: scrape
+    owner: "Microbial Culture Collection Ex (EXA), University of Ljubljana, Biotechnical Faculty, Slovenia"
+    landing: https://www.ex-genebank.com/index.php/en/archeae-2
+    data_file: collections/exa/exa.csv
+    files:
+      - {name: "EXA archaea catalogue (bt_exa_index.html, 2 species pages)", url: "https://catalogue.ex-genebank.com/bt_exa_index.html", retrieved: "2026-12-16", note: "index embedded at ex-genebank.com/index.php/en/archeae-2; pages cached under --cache"}
+    command: python -m cultureclubdb.scrape exa --cache bench/scrape_cache/exa --out collections/exa/exa.csv
+    cadence: on demand
+    refresh: python -m cultureclubdb.scrape exa --cache bench/scrape_cache/exa --out collections/exa/exa.csv --refresh, then python tools/manifest.py update
+    terms: "public research catalogue; owner approved public release"
+    contact: "Microbial Culture Collection Ex (ex@bf.uni-lj.si, https://www.ex-genebank.com/index.php/en/contact-data-2)"
+    notes: "extremophilic archaea collection (Dead Sea water). Strains are keyed EXA:ID."
+
+  - id: exo
+    label: "Microbial Culture Collection Ex - Algae (EXO), University of Ljubljana (4 strains)"
+    status: in-use
+    public: true
+    method: scrape
+    owner: "Microbial Culture Collection Ex (EXO), University of Ljubljana, Biotechnical Faculty, Slovenia"
+    landing: https://www.ex-genebank.com/index.php/en/algae
+    data_file: collections/exo/exo.csv
+    files:
+      - {name: "EXO algae catalogue (HTML page)", url: "https://www.ex-genebank.com/index.php/en/algae", retrieved: "2026-12-16", note: "catalogue table on algae article page; cached under --cache"}
+    command: python -m cultureclubdb.scrape exo --cache bench/scrape_cache/exo --out collections/exo/exo.csv
+    cadence: on demand
+    refresh: python -m cultureclubdb.scrape exo --cache bench/scrape_cache/exo --out collections/exo/exo.csv --refresh, then python tools/manifest.py update
+    terms: "public research catalogue; owner approved public release"
+    contact: "Microbial Culture Collection Ex (ex@bf.uni-lj.si, https://www.ex-genebank.com/index.php/en/contact-data-2)"
+    notes: "extremophilic algae collection (Dunaliella, Klebsormidium, Prototheca). Strains are keyed EXO:ID."
+
+  - id: atcc
+    label: "American Type Culture Collection (ATCC) Mycology Collection"
+    status: in-use
+    public: true
+    method: scrape
+    owner: American Type Culture Collection (ATCC)
+    landing: https://www.atcc.org/microbe-products/mycology
+    data_file: collections/atcc/atcc.csv
+    files:
+      - {name: "ATCC mycology products (Coveo for Sitecore search endpoint, 57 path buckets)", url: "https://www.atcc.org/microbe-products/mycology#t=productTab&numberOfResults=48", retrieved: "2026-12-16", note: "polite search crawl across prefix buckets, cached under --cache"}
+    command: sbatch jobs/scrape_collection.sh atcc
+    cadence: on demand
+    refresh: sbatch jobs/scrape_collection.sh atcc (add --refresh to ignore cache), then python tools/manifest.py update
+    terms: "public product catalogue for research reference; to be reviewed by owner before public hosting"
+    contact: "ATCC (https://www.atcc.org/)"
+    notes: "53,000+ fungal products (cultures, freeze-dried vials, nucleic acids, knockouts). Sourced via ATCC's Coveo search endpoint partitioned by Sitecore product path prefixes."

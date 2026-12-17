@@ -17,6 +17,7 @@ Every source has `command` and `refresh` in the manifest. In short:
 |---|---|---|
 | download | NRRL Fungi, Prokaryote, Patent | `jobs/phase0_schema_discovery.sh` finds the current links by text and archives them under `raw/<date>/` on the HPCC |
 | scrape | FGSC | `sbatch jobs/scrape_collection.sh fgsc` (polite, cached) |
+| scrape (API) | ATCC | `sbatch jobs/scrape_collection.sh atcc` (polite, cached, 57 path buckets) |
 | spreadsheet | Phaff (Saccharomyces) | download the file once, run its `scrape.<name>` command |
 | scrape (API) | Phaff (online) | `python -m cultureclubdb.scrape phaff_fetch --cache raw/phaff --out collections/phaff_online/phaff_online.csv` |
 | scrape (API) | CBS | `cbs_fetch` per organism (Filamentous fungi, Yeast), then `cbs_process_downloads`; official route, 10 s delay |

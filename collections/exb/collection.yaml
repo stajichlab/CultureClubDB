@@ -1,0 +1,12 @@
+id: exb
+code: EXB
+label: Microbial Culture Collection Ex - Bacteria (EXB), University of Ljubljana
+home: https://www.ex-genebank.com/index.php/en/bacteria-2
+link: https://catalogue.ex-genebank.com/bt/{rid}
+csv: exb.csv
+id_col: strain_id
+name_col: name
+record_id_col: species_page
+group_col: genus
+extra: {full_name: Taxon name, exb_number: EXB number, biosafety_level: Biosafety level, taxonomic_status: Taxonomic status, collected_by_date: Collected by / Date, isolation_source: Isolation source, locality: Locality, sample: Sample}
+source: "the Microbial Culture Collection Ex bacteria catalogue (https://catalogue.ex-genebank.com/bt_exb_index.html) embedded at https://www.ex-genebank.com/index.php/en/bacteria-2; read by `python -m cultureclubdb.scrape exb`."

@@ -1,0 +1,12 @@
+id: exa
+code: EXA
+label: Microbial Culture Collection Ex - Archaea (EXA), University of Ljubljana
+home: https://www.ex-genebank.com/index.php/en/archeae-2
+link: https://catalogue.ex-genebank.com/bt/{rid}
+csv: exa.csv
+id_col: strain_id
+name_col: name
+record_id_col: species_page
+group_col: genus
+extra: {full_name: Taxon name, exa_number: EXA number, biosafety_level: Biosafety level, taxonomic_status: Taxonomic status, collected_by_date: Collected by / Date, isolation_source: Isolation source, locality: Locality, sample: Sample}
+source: "the Microbial Culture Collection Ex archaea catalogue (https://catalogue.ex-genebank.com/bt_exa_index.html) embedded at https://www.ex-genebank.com/index.php/en/archeae-2; read by `python -m cultureclubdb.scrape exa`."
