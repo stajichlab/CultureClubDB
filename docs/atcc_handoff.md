@@ -1,54 +1,29 @@
-# Handoff: ATCC Mycology Catalog Scraper
+# ATCC Mycology Catalogue Scraper: handoff
 
-## Context & Status
-- **Git branch**: `atcc-scraper`
-- **Status in manifest**: `pending` (scraper module and collection schema ready; waiting for full scrape run on the HPCC).
-- **Validation**:
-  - Full test suite passes: `uv run pytest` (174 tests, including 9 in `tests/test_atcc.py`).
-  - Manifest validation passes: `uv run python tools/manifest.py check`.
+## Status
+- **Done.** Full crawl ran on the HPCC on 2026-12-17 (SLURM job 33218242, partition `stajichlab`). Result: 53,011 strains, matching the catalogue count.
+- **Manifest:** `atcc` is `status: in-use`, `public: true`. Its terms line still says "to be reviewed by owner before public hosting". Update it once the owner confirms the wording.
+- **Public site:** included in the public data release 2026-12-17b (PR #27, merged 2026-12-19).
+- **Code:** merged to `main` in PR #26.
 
----
+## Files
+- `src/cultureclubdb/scrape/atcc.py`: scraper for ATCC's Coveo for Sitecore REST search endpoint.
+- `collections/atcc/collection.yaml`, `collections/atcc/atcc.csv`: collection config and data (53,011 rows).
+- `tests/test_atcc.py`: parsing, placeholder cleanup, template skipping, sorting, multi-bucket deduplication with blank-merge, layout-change error, CLI exit codes.
+- `MANIFEST.yaml` and `MANIFEST.lock.json`: entry and row count / sha256.
+- `docs/data_sources.md`: ATCC row in the source table.
 
-## Files Created & Modified
-- `src/cultureclubdb/scrape/atcc.py`: Scraper module for ATCC's Coveo for Sitecore REST search endpoint.
-- `collections/atcc/collection.yaml`: Collection metadata, field roles, and link template.
-- `tests/test_atcc.py`: Unit tests covering record parsing, HTML/placeholder cleanup, template skipping, natural sorting, multi-bucket deduplication and blank-merging, layout change detection, and CLI exit codes.
-- `MANIFEST.yaml`: Registered `atcc` entry under sources.
-- `docs/data_sources.md`: Documented ATCC under scraping sources.
-- `docs/atcc_handoff.md`: This handoff document.
+## Key details
+- **Endpoint:** `https://www.atcc.org/coveo/rest/search/v2`.
+- **Pagination:** Coveo caps results at 5,000 per query (`firstResult < 5000`). The crawl splits the fungal catalogue (53,011 products) into 57 Sitecore path-prefix buckets, each under 4,500 records.
+- **Politeness:** `PoliteFetcher` with disk caching and a 1.5 s delay between requests.
+- **Fields:** `strain_id`, `name`, `strain_designation`, `type_strain`, `biosafety_level`, `product_format`, `product_type`, `depositor`, `isolation_source`, `country`, `derived_from`, `record_url`.
 
----
-
-## Key Technical Details
-- **Endpoint**: ATCC's Coveo REST search endpoint (`https://www.atcc.org/coveo/rest/search/v2`).
-- **Pagination Strategy**: Coveo enforces a 5,000-result window ceiling (`firstResult < 5000`). ATCC's fungal catalog has 53,011 products. The crawler partitions queries across 57 Sitecore path prefix buckets under `*/products/*` (each bucket containing < 4,500 records).
-- **Politeness & Caching**: Uses `PoliteFetcher` with disk caching and a default 1.5s delay between requests.
-- **Fields Extracted**: `strain_id`, `name`, `strain_designation`, `type_strain`, `biosafety_level`, `product_format`, `product_type`, `depositor`, `isolation_source`, `country`, `derived_from`, `record_url`.
-
----
-
-## Running the Full Crawl on the HPCC
-Per repository conventions, the full crawl is executed on the HPCC via SLURM:
-
+## Rerunning the crawl (on the HPCC)
 ```bash
-# On HPCC:
-cd ~/projects/NRRL/repo
-git checkout atcc-scraper
-sbatch jobs/scrape_collection.sh atcc
+sbatch -p stajichlab jobs/scrape_collection.sh atcc            # uses the cache
+sbatch -p stajichlab jobs/scrape_collection.sh atcc --refresh  # ignores the cache
 ```
+Output goes to `collections/atcc/atcc.csv`. The cache is `bench/scrape_cache/atcc` (purgeable).
 
-- Output writes to `collections/atcc/atcc.csv`.
-- Cache writes to `bench/scrape_cache/atcc` (purgeable).
-
----
-
-## Steps After Crawl Completion
-1. Copy `collections/atcc/atcc.csv` back to the laptop repository.
-2. In `MANIFEST.yaml`, update `status: pending` to `status: in-use`.
-3. Update the lockfile:
-   ```bash
-   uv run python tools/manifest.py update
-   uv run python tools/manifest.py check
-   ```
-4. Verify the row count and sha256 diff in `MANIFEST.lock.json`.
-5. Commit the changes and open a pull request.
+After a rerun: copy the CSV back to the laptop, then run `uv run python tools/manifest.py update` and `uv run python tools/manifest.py check`.

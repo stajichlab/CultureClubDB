@@ -150,7 +150,7 @@ sources:
     notes: a "live search" of ARSEF is mentioned on the landing page but not linked; ask the curator if a database export exists.
 
   - id: cbs
-    label: "CBS-KNAW culture collection (Westerdijk Fungal Biodiversity Institute): filamentous fungi (50,935 strains), yeasts to be added"
+    label: "CBS-KNAW culture collection (Westerdijk Fungal Biodiversity Institute): filamentous fungi (50,935 strains); yeasts are in cbs_yeast"
     status: in-use
     public: true
     method: scrape
