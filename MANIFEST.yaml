@@ -182,38 +182,22 @@ sources:
     contact: Westerdijk Institute collection staff
     notes: "Same route and headers as cbs (filamentous). Organism filter Yeast = StateIndex 2 in the search payload. Every export column is kept."
   - id: phaff
-    label: Phaff Yeast Culture Collection (UC Davis), Saccharomyces strains in UCDFST
-    status: in-use
-    public: true
-    method: spreadsheet
-    owner: Phaff Yeast Culture Collection, University of California Davis
-    landing: https://phaffcollection.ucdavis.edu/
-    data_file: collections/phaff/phaff.csv
-    files:
-      - {name: "Saccharomyces in UCDFST Jan 2026 v2.xlsx", url: "https://phaffcollection.ucdavis.edu/sites/g/files/dgvnsk7181/files/media/documents/Saccharomyces%20in%20UCDFST%20Jan%202026%20v2.xlsx", published: "2026-01-21", retrieved: "2026-12-02", note: "published date = server Last-Modified"}
-    command: python -m cultureclubdb.scrape phaff_xlsx --xlsx FILE --out collections/phaff/phaff.csv
-    cadence: on demand (the file name carries its month, so check the landing page for a newer version)
-    refresh: download the new spreadsheet (one request), run the command, python tools/manifest.py update
-    terms: not stated on the file page; owner requested inclusion (2026-12-02). The sheet's Ownership column (owned or not owned by UCD/UC) is shown on each strain.
-    contact: Phaff Collection curators
-    notes: only Saccharomyces is in this file; other genera of the collection are in the phaff_online source.
-
-  - id: phaff_online
-    label: "Phaff Yeast Culture Collection (UC Davis), online catalogue, non-Saccharomyces strains (9745 strains)"
+    label: "Phaff Yeast Culture Collection (UC Davis), all genera (10,505 strains: Saccharomyces and non-Saccharomyces)"
     status: in-use
     public: true
     method: scrape
     owner: Phaff Yeast Culture Collection, University of California Davis
-    landing: https://phaffcollection.ucdavis.edu/search-online-ordering
-    data_file: collections/phaff_online/phaff_online.csv
+    landing: https://phaffcollection.ucdavis.edu/
+    data_file: collections/phaff/phaff.csv
     files:
-      - {name: "Phaff online database records JSON", url: "https://web.bftv.ucdavis.edu/phaff/get-records.php", retrieved: "2026-12-14", note: "public REST endpoint queried by the search page; fetched politely in a single request"}
-    command: python -m cultureclubdb.scrape phaff_fetch --cache raw/phaff --out collections/phaff_online/phaff_online.csv
-    cadence: on demand (the database updates periodically; rerun with --refresh)
-    refresh: rerun the command with --refresh, then python tools/manifest.py update
-    terms: not stated on the search page. Owner requested inclusion (2026-12-02).
+      - {name: "Saccharomyces in UCDFST Jan 2026 v2.xlsx", url: "https://phaffcollection.ucdavis.edu/sites/g/files/dgvnsk7181/files/media/documents/Saccharomyces%20in%20UCDFST%20Jan%202026%20v2.xlsx", published: "2026-01-21", retrieved: "2026-12-02", note: "published date = server Last-Modified; stored as collections/phaff/sources/saccharomyces_spreadsheet.csv"}
+      - {name: "Phaff online database records JSON", url: "https://web.bftv.ucdavis.edu/phaff/get-records.php", retrieved: "2026-12-14", note: "public REST endpoint queried by the search page; one request; stored as collections/phaff/sources/online_catalogue.csv"}
+    command: python -m cultureclubdb.scrape phaff_xlsx --xlsx FILE --out collections/phaff/sources/saccharomyces_spreadsheet.csv; python -m cultureclubdb.scrape phaff_fetch --cache raw/phaff --out collections/phaff/sources/online_catalogue.csv; python -m cultureclubdb.scrape phaff_combine --saccharomyces collections/phaff/sources/saccharomyces_spreadsheet.csv --online collections/phaff/sources/online_catalogue.csv --out collections/phaff/phaff.csv
+    cadence: on demand (the spreadsheet file name carries its month; the online database updates periodically)
+    refresh: fetch the new spreadsheet and/or rerun phaff_fetch --refresh, then rerun phaff_combine, then python tools/manifest.py update
+    terms: "owner requested inclusion (2026-12-02); not stated on the file or search pages. The sheet's Ownership column is shown on each strain."
     contact: Phaff Collection curators
-    notes: 9745 strains in 268 genera. Saccharomyces is excluded here because the spreadsheet source has it. Fetched from the collection's public records API (web.bftv.ucdavis.edu/phaff/get-records.php) that powers the search page. All 16 fields including origin, habitat, deposit history, and dates are preserved.
+    notes: "Saccharomyces strains come from the spreadsheet; other genera from the online catalogue. Each strain row has a catalogue column saying which source it came from. Formerly two sources (phaff, phaff_online), merged into one collection."
   - id: ginco
     label: Canadian Collection of Arbuscular Mycorrhizal Fungi (CCAMF), GINCO in vitro collection (DAOMC numbers)
     status: in-use
@@ -323,3 +307,71 @@ sources:
     terms: "public research catalogue; owner approved public release"
     contact: "Microbial Culture Collection Ex (ex@bf.uni-lj.si, https://www.ex-genebank.com/index.php/en/contact-data-2)"
     notes: "extremophilic fungi collection (salterns, glaciers, deep sea, household appliances). Strains are keyed EXF:ID."
+
+  - id: exb
+    label: "Microbial Culture Collection Ex - Bacteria (EXB), University of Ljubljana (401 strains)"
+    status: in-use
+    public: true
+    method: scrape
+    owner: "Microbial Culture Collection Ex (EXB), University of Ljubljana, Biotechnical Faculty, Slovenia"
+    landing: https://www.ex-genebank.com/index.php/en/bacteria-2
+    data_file: collections/exb/exb.csv
+    files:
+      - {name: "EXB bacteria catalogue (bt_exb_index.html, 107 species pages)", url: "https://catalogue.ex-genebank.com/bt_exb_index.html", retrieved: "2026-12-16", note: "index embedded at ex-genebank.com/index.php/en/bacteria-2; pages cached under --cache"}
+    command: python -m cultureclubdb.scrape exb --cache bench/scrape_cache/exb --out collections/exb/exb.csv
+    cadence: on demand
+    refresh: python -m cultureclubdb.scrape exb --cache bench/scrape_cache/exb --out collections/exb/exb.csv --refresh, then python tools/manifest.py update
+    terms: "public research catalogue; owner approved public release"
+    contact: "Microbial Culture Collection Ex (ex@bf.uni-lj.si, https://www.ex-genebank.com/index.php/en/contact-data-2)"
+    notes: "extremophilic bacteria collection. Strains are keyed EXB:ID. Providencia_sp: link in index is broken on S3 and skipped."
+
+  - id: exa
+    label: "Microbial Culture Collection Ex - Archaea (EXA), University of Ljubljana (2 strains)"
+    status: in-use
+    public: true
+    method: scrape
+    owner: "Microbial Culture Collection Ex (EXA), University of Ljubljana, Biotechnical Faculty, Slovenia"
+    landing: https://www.ex-genebank.com/index.php/en/archeae-2
+    data_file: collections/exa/exa.csv
+    files:
+      - {name: "EXA archaea catalogue (bt_exa_index.html, 2 species pages)", url: "https://catalogue.ex-genebank.com/bt_exa_index.html", retrieved: "2026-12-16", note: "index embedded at ex-genebank.com/index.php/en/archeae-2; pages cached under --cache"}
+    command: python -m cultureclubdb.scrape exa --cache bench/scrape_cache/exa --out collections/exa/exa.csv
+    cadence: on demand
+    refresh: python -m cultureclubdb.scrape exa --cache bench/scrape_cache/exa --out collections/exa/exa.csv --refresh, then python tools/manifest.py update
+    terms: "public research catalogue; owner approved public release"
+    contact: "Microbial Culture Collection Ex (ex@bf.uni-lj.si, https://www.ex-genebank.com/index.php/en/contact-data-2)"
+    notes: "extremophilic archaea collection (Dead Sea water). Strains are keyed EXA:ID."
+
+  - id: exo
+    label: "Microbial Culture Collection Ex - Algae (EXO), University of Ljubljana (4 strains)"
+    status: in-use
+    public: true
+    method: scrape
+    owner: "Microbial Culture Collection Ex (EXO), University of Ljubljana, Biotechnical Faculty, Slovenia"
+    landing: https://www.ex-genebank.com/index.php/en/algae
+    data_file: collections/exo/exo.csv
+    files:
+      - {name: "EXO algae catalogue (HTML page)", url: "https://www.ex-genebank.com/index.php/en/algae", retrieved: "2026-12-16", note: "catalogue table on algae article page; cached under --cache"}
+    command: python -m cultureclubdb.scrape exo --cache bench/scrape_cache/exo --out collections/exo/exo.csv
+    cadence: on demand
+    refresh: python -m cultureclubdb.scrape exo --cache bench/scrape_cache/exo --out collections/exo/exo.csv --refresh, then python tools/manifest.py update
+    terms: "public research catalogue; owner approved public release"
+    contact: "Microbial Culture Collection Ex (ex@bf.uni-lj.si, https://www.ex-genebank.com/index.php/en/contact-data-2)"
+    notes: "extremophilic algae collection (Dunaliella, Klebsormidium, Prototheca). Strains are keyed EXO:ID."
+
+  - id: atcc
+    label: "American Type Culture Collection (ATCC) Mycology Collection"
+    status: in-use
+    public: true
+    method: scrape
+    owner: American Type Culture Collection (ATCC)
+    landing: https://www.atcc.org/microbe-products/mycology
+    data_file: collections/atcc/atcc.csv
+    files:
+      - {name: "ATCC mycology products (Coveo for Sitecore search endpoint, 57 path buckets)", url: "https://www.atcc.org/microbe-products/mycology#t=productTab&numberOfResults=48", retrieved: "2026-12-16", note: "polite search crawl across prefix buckets, cached under --cache"}
+    command: sbatch jobs/scrape_collection.sh atcc
+    cadence: on demand
+    refresh: sbatch jobs/scrape_collection.sh atcc (add --refresh to ignore cache), then python tools/manifest.py update
+    terms: "public product catalogue for research reference; to be reviewed by owner before public hosting"
+    contact: "ATCC (https://www.atcc.org/)"
+    notes: "53,000+ fungal products (cultures, freeze-dried vials, nucleic acids, knockouts). Sourced via ATCC's Coveo search endpoint partitioned by Sitecore product path prefixes."

@@ -1,4 +1,4 @@
-"""Phaff Yeast Culture Collection online-ordering search (UC Davis) from result pages saved by hand as .mhtml -> collections/phaff_online/phaff_online.csv.
+"""Phaff Yeast Culture Collection online-ordering search (UC Davis) from result pages saved by hand as .mhtml -> collections/phaff/sources/online_catalogue.csv.
 
 The site answers automated requests with a bot block (HTTP 403), so it is never fetched here. A person opens
 https://phaffcollection.ucdavis.edu/search-online-ordering, runs the search, saves each result page as MHTML, and this reads those
@@ -8,7 +8,7 @@ to cart" column is ignored). The per-strain detail sections are not in the table
 Several files can be given (the results are paged); a strain listed on more than one page is kept once, with the first non-empty
 value for each column.
 
-    python -m cultureclubdb.scrape phaff_mhtml --mhtml PAGE1.mhtml PAGE2.mhtml ... --out collections/phaff_online/phaff_online.csv
+    python -m cultureclubdb.scrape phaff_mhtml --mhtml PAGE1.mhtml PAGE2.mhtml ... --out collections/phaff/sources/online_catalogue.csv
 """
 import argparse
 import csv

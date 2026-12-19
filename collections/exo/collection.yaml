@@ -1,0 +1,12 @@
+id: exo
+code: EXO
+label: Microbial Culture Collection Ex - Algae (EXO), University of Ljubljana
+home: https://www.ex-genebank.com/index.php/en/algae
+link: https://www.ex-genebank.com/index.php/en/algae
+csv: exo.csv
+id_col: strain_id
+name_col: name
+record_id_col: species_page
+group_col: genus
+extra: {full_name: Taxon name, exo_number: EXO number, biosafety_level: Biosafety level, taxonomic_status: Taxonomic status, collected_by_date: Collected by / Date, isolation_source: Isolation source, locality: Locality, sample: Sample}
+source: "the Microbial Culture Collection Ex algae catalogue at https://www.ex-genebank.com/index.php/en/algae; read by `python -m cultureclubdb.scrape exo`."

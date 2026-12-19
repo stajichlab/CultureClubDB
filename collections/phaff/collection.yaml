@@ -1,11 +1,11 @@
 id: phaff
 code: UCDFST
-label: Phaff Yeast Culture Collection (UC Davis), Saccharomyces strains
+label: Phaff Yeast Culture Collection (UC Davis), all genera
 home: https://phaffcollection.ucdavis.edu/
 link: https://phaffcollection.ucdavis.edu/
 csv: phaff.csv
 id_col: strain_id
 name_col: name
 group_col: host_category
-extra: {other_numbers: Other collection numbers, host_category: Source category, isolated_from: Isolated from, origin: Origin, date: Date of isolation, citations: Genome sequencing citations, ownership: Ownership}
-source: spreadsheet "Saccharomyces in UCDFST Jan 2026 v2.xlsx" published by the collection; read by `python -m cultureclubdb.scrape phaff_xlsx`. Only Saccharomyces strains are listed in that file.
+extra: {genus: Genus, species: Species, catalogue: Source list, other_numbers: Other collection numbers, isolated_from: Isolated from, origin: Origin, source_country: Source country, date: Date of isolation, citations: Genome sequencing citations, ownership: Ownership, cbs_number: CBS number, atcc_number: ATCC number, nrrl_number: NRRL number, synonym: Synonym, species_name_change: Species name change, source_name: History of deposit}
+source: "two sources merged by `python -m cultureclubdb.scrape phaff_combine`: the Saccharomyces spreadsheet \"Saccharomyces in UCDFST Jan 2026 v2.xlsx\" (collections/phaff/sources/saccharomyces_spreadsheet.csv, from phaff_xlsx) and the online ordering catalogue (collections/phaff/sources/online_catalogue.csv, from phaff_fetch). The two do not overlap by strain. The `catalogue` column says which source each strain came from."
