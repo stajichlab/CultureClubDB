@@ -150,7 +150,7 @@ sources:
     notes: a "live search" of ARSEF is mentioned on the landing page but not linked; ask the curator if a database export exists.
 
   - id: cbs
-    label: "CBS-KNAW culture collection (Westerdijk Fungal Biodiversity Institute): filamentous fungi (50,935 strains), yeasts to be added"
+    label: "CBS-KNAW culture collection (Westerdijk Fungal Biodiversity Institute): filamentous fungi (50,935 strains); yeasts are in cbs_yeast"
     status: in-use
     public: true
     method: scrape
@@ -372,6 +372,6 @@ sources:
     command: sbatch jobs/scrape_collection.sh atcc
     cadence: on demand
     refresh: sbatch jobs/scrape_collection.sh atcc (add --refresh to ignore cache), then python tools/manifest.py update
-    terms: "public product catalogue for research reference; to be reviewed by owner before public hosting"
+    terms: "public product catalogue for research reference; owner approved public hosting (2026-12-19)"
     contact: "ATCC (https://www.atcc.org/)"
     notes: "53,000+ fungal products (cultures, freeze-dried vials, nucleic acids, knockouts). Sourced via ATCC's Coveo search endpoint partitioned by Sitecore product path prefixes."
