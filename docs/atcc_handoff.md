@@ -2,7 +2,7 @@
 
 ## Status
 - **Done.** Full crawl ran on the HPCC on 2026-12-17 (SLURM job 33218242, partition `stajichlab`). Result: 53,011 strains, matching the catalogue count.
-- **Manifest:** `atcc` is `status: in-use`, `public: true`. Its terms line still says "to be reviewed by owner before public hosting". Update it once the owner confirms the wording.
+- **Manifest:** `atcc` is `status: in-use`, `public: true`. The owner approved public hosting on 2026-12-19.
 - **Public site:** included in the public data release 2026-12-17b (PR #27, merged 2026-12-19).
 - **Code:** merged to `main` in PR #26.
 
